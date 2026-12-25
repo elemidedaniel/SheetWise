@@ -1,0 +1,1600 @@
+order_id,order_date,customer_name,region,product,category,quantity,unit_price,sales_amount,profit
+10001,2024-01-01,Zainab Ogunleye,East,USB-C Hub,Electronics,3,41.88,125.64,29.35
+10002,2024-01-01,Emeka Nwosu,South,Ergonomic Chair,Furniture,3,280.04,840.12,205.17
+10003,2024-01-01,Yusuf Nwosu,East,Standing Desk,Furniture,2,556.07,1112.14,246.56
+10004,2024-01-02,Ada Ibrahim,South,Bookshelf,Furniture,1,121.55,121.55,28.26
+10005,2024-01-02,Amara Ibrahim,North,Stapler,Office Supplies,7,14.03,98.21,25.42
+10006,2024-01-04,Ada Okafor,North,Noise-Cancelling Headphones,Electronics,2,219.7,439.4,68.83
+10007,2024-01-04,Yusuf Adeyemi,East,Gel Pens (12 pack),Office Supplies,2,9.96,19.92,6.44
+10008,2024-01-06,Ada Lawal,North,Bookshelf,Furniture,1,127.95,127.95,33.66
+10009,2024-01-06,Ngozi Ibrahim,East,Printer Paper (box),Office Supplies,4,30.94,123.76,46.72
+10010,2024-01-06,Kemi Adeyemi,North,Bookshelf,Furniture,5,123.64,618.2,119.01
+10011,2024-01-07,Chioma Ibrahim,West,Stapler,Office Supplies,8,14.34,114.72,39.68
+10012,2024-01-08,Ifeanyi Eze,North,Gel Pens (12 pack),Office Supplies,4,10.04,40.16,12.26
+10013,2024-01-09,Zainab Nwosu,South,4K Monitor,Electronics,2,346.74,693.48,93.92
+10014,2024-01-09,Chioma Balogun,South,Noise-Cancelling Headphones,Electronics,1,196.42,196.42,35.17
+10015,2024-01-10,Ada Eze,East,Noise-Cancelling Headphones,Electronics,3,198.91,596.73,58.83
+10016,2024-01-10,Yusuf Bello,East,Ergonomic Chair,Furniture,1,304.08,304.08,62.86
+10017,2024-01-10,Ngozi Bello,West,Desk Lamp,Furniture,7,38.1,266.7,61.81
+10018,2024-01-11,Femi Lawal,East,Printer Paper (box),Office Supplies,6,27.53,165.18,47.19
+10019,2024-01-11,Amara Ibrahim,East,Laptop Pro 14,Electronics,3,1197.18,3591.54,629.44
+10020,2024-01-12,Chioma Adeyemi,East,Noise-Cancelling Headphones,Electronics,1,205.47,205.47,43.2
+10021,2024-01-13,Bola Eze,South,Stapler,Office Supplies,2,14.94,29.88,9.48
+10022,2024-01-14,Ada Balogun,West,Stapler,Office Supplies,1,13.86,13.86,4.35
+10023,2024-01-14,Femi Nwosu,East,USB-C Hub,Electronics,7,46.11,322.77,50.87
+10024,2024-01-14,Emeka Okeke,North,Stapler,Office Supplies,3,13.8,41.4,10.97
+10025,2024-01-14,Zainab Okeke,South,4K Monitor,electronics,1,356.19,356.19,68.92
+10026,2024-01-14,Amara Okeke,South,Bookshelf,Furniture,4,126.48,505.92,85.78
+10027,2024-01-15,Ngozi Okeke,East,Laptop Pro 14,Electronics,3,1192.51,3577.53,485.36
+10028,2024-01-15,Zainab Okeke,South,Wireless Mouse,Electronics,8,25.01,200.08,35.74
+10029,2024-01-16,Ada Bello,North,Laptop Pro 14,Electronics,2,1110.2,2220.4,504.16
+10030,2024-01-17,Tunde Okeke,North,Bookshelf,Furniture,1,133.24,133.24,31.23
+10031,2024-01-18,Ada Ogunleye,West,Standing Desk,Furniture,2,541.96,1083.92,341.61
+10032,2024-01-18,Ngozi Okafor,East,Laptop Pro 14,Electronics,2,1120.7,2241.4,312.45
+10032,2024-01-18,Ngozi Okafor,East,Laptop Pro 14,Electronics,2,1120.7,2241.4,312.45
+10033,2024-01-18,Emeka Lawal,North,Printer Paper (box),Office Supplies,3,30.47,91.41,30.2
+10034,2024-01-18,Zainab Ibrahim,East,Printer Paper (box),Office Supplies,7,27.77,194.39,50.44
+10035,2024-01-18,,East,Bookshelf,Furniture,7,132.93,930.51,221.04
+10036,2024-01-19,Amara Balogun,West,Laptop Pro 14,Electronics,2,1104.06,2208.12,274.44
+10037,2024-01-19,Emeka Okafor,North,Noise-Cancelling Headphones,Electronics,1,208.72,208.72,33.73
+10038,2024-01-19,Tunde Nwosu,South,Noise-Cancelling Headphones,Electronics,3,214.78,644.34,145.74
+10039,2024-01-19,Yusuf Ogunleye,South,Noise-Cancelling Headphones,Electronics,2,201.62,403.24,20.14
+10040,2024-01-19,Femi Okafor,North,Laptop Pro 14,Electronics,2,1162.73,2325.46,331.08
+10041,2024-01-20,Tunde Ibrahim,North,Wireless Mouse,Electronics,7,22.59,158.13,31.96
+10042,2024-01-21,Zainab Nwosu,North,Ergonomic Chair,Furniture,1,283.96,283.96,53.1
+10043,2024-01-21,Femi Eze,South,Desk Lamp,Furniture,1,39.73,39.73,10.14
+10044,2024-01-21,Yusuf Bello,North,Laptop Pro 14,Electronics,1,1191.45,1191.45,163.14
+10045,2024-01-22,Femi Ibrahim,West,4K Monitor,Electronics,1,346.88,346.88,37.23
+10046,2024-01-22,Zainab Adeyemi,East,Stapler,Office Supplies,7,14.54,101.78,33.02
+10047,2024-01-22,Femi Adeyemi,South,4K Monitor,Electronics,3,352.27,1056.81,254.13
+10048,2024-01-23,Yusuf Ibrahim,East,Gel Pens (12 pack),Office Supplies,4,9.35,37.4,11.45
+10049,2024-01-23,Femi Okeke,North,Noise-Cancelling Headphones,Electronics,1,222.33,222.33,38.0
+10050,2024-01-24,Femi Okeke,West,Desk Lamp,Furniture,8,40.24,321.92,84.69
+10051,2024-01-24,Chioma Adeyemi,East,Wireless Mouse,Electronics,2,24.25,48.5,9.1
+10052,2024-01-25,Ada Balogun,North,Printer Paper (box),Office Supplies,2,28.89,57.78,19.23
+10053,2024-01-25,Kemi Nwosu,West ,USB-C Hub,Electronics,4,44.72,178.88,39.94
+10054,2024-01-26,Tunde Ogunleye,North,4K Monitor,Electronics,2,317.77,635.54,115.46
+10055,2024-01-26,Zainab Eze,East,4K Monitor,Electronics,2,339.25,678.5,108.45
+10056,2024-01-26,,East,USB-C Hub,Electronics,3,43.63,130.89,22.0
+10057,2024-01-27,Tunde Eze,North,Wireless Mouse,Electronics,3,25.61,76.83,7.85
+10058,2024-01-27,Chioma Ogunleye,West,Stapler,Office Supplies,7,14.01,98.07,24.67
+10059,2024-01-27,Emeka Lawal,North,Laptop Pro 14,Electronics,3,1166.1,3498.3,660.05
+10060,2024-01-27,Zainab Ibrahim,East,Ergonomic Chair,Furniture,3,299.56,898.68,174.29
+10061,2024-01-28,Femi Okafor,East,4K Monitor,Electronics,1,324.09,324.09,53.94
+10062,2024-01-28,Ifeanyi Bello,North,USB-C Hub,Electronics,7,42.83,299.81,56.56
+10063,2024-01-28,Yusuf Okeke,East,Stapler,Office Supplies,4,14.6,58.4,19.6
+10064,2024-01-28,Amara Lawal,South,Desk Lamp,Furniture,7,40.4,282.8,57.34
+10065,2024-01-29,Yusuf Nwosu,East,4K Monitor,Electronics,1,352.81,352.81,47.61
+10066,2024-01-29,Ifeanyi Ibrahim,East,Laptop Pro 14,Electronics,2,1144.96,2289.92,427.19
+10067,2024-01-29,Kemi Lawal,South,Standing Desk,Furniture,3,489.77,1469.31,415.65
+10068,2024-01-30,Amara Ibrahim,East,Ergonomic Chair,Furniture,1,291.05,291.05,60.22
+10069,2024-01-31,Chioma Eze,East,Gel Pens (12 pack),Office Supplies,5,9.44,47.2,15.11
+10070,2024-02-01,Ngozi Balogun,East,Bookshelf,Furniture,4,131.06,524.24,122.57
+10071,2024-02-01,Bola Ibrahim,North,Noise-Cancelling Headphones,Electronics,2,217.51,435.02,79.21
+10072,2024-02-01,Ngozi Ibrahim,South,Printer Paper (box),Office Supplies,7,30.4,212.8,73.64
+10073,2024-02-01,Ada Ogunleye,East,Desk Lamp,Furniture,8,37.41,299.28,85.06
+10074,2024-02-01,Amara Okeke,South,Standing Desk,Furniture,3,532.93,1598.79,407.97
+10075,2024-02-02,Bola Adeyemi,South,USB-C Hub,Electronics,2,48.14,96.28,11.1
+10076,2024-02-03,Zainab Nwosu,North,USB-C Hub,Electronics,3,44.96,134.88,18.67
+10077,2024-02-03,Emeka Lawal,South,Gel Pens (12 pack),Office Supplies,2,9.49,18.98,5.06
+10078,2024-02-03,Femi Okeke,South,Printer Paper (box),Office Supplies,4,28.89,115.56,35.34
+10079,2024-02-03,Yusuf Ibrahim,East,Noise-Cancelling Headphones,Electronics,2,201.22,402.44,89.19
+10080,2024-02-04,Femi Balogun,East,Desk Lamp,Furniture,5,37.71,188.55,42.22
+10081,2024-02-05,Emeka Okafor,East,Bookshelf,Furniture,8,129.57,1036.56,246.03
+10082,2024-02-05,Ifeanyi Ibrahim,North,4K Monitor,Electronics,1,329.96,329.96,49.28
+10083,2024-02-07,Emeka Balogun,West,Wireless Mouse,Electronics,1,24.9,24.9,3.76
+10084,2024-02-07,Amara Ogunleye,South,Bookshelf,Furniture,5,134.87,674.35,161.72
+10085,2024-02-07,Bola Bello,South,USB-C Hub,Electronics,8,44.93,359.44,60.47
+10086,2024-02-08,Chioma Okafor,North,Wireless Mouse,Electronics,3,23.27,69.81,9.84
+10087,2024-02-09,Ada Adeyemi,North,Ergonomic Chair,Furniture,3,287.31,861.93,221.59
+10088,2024-02-10,Bola Okafor,West,Noise-Cancelling Headphones,Electronics,3,219.32,657.96,128.52
+10089,2024-02-10,Kemi Okafor,East,Gel Pens (12 pack),Office Supplies,5,8.9,44.5,14.61
+10090,2024-02-11,Ada Eze,West,USB-C Hub,Electronics,3,47.08,141.24,27.55
+10091,2024-02-11,Amara Okeke,West,Bookshelf,Furniture,7,133.25,932.75,210.02
+10092,2024-02-11,Ngozi Okafor,East,Bookshelf,Furniture,7,130.23,911.61,209.98
+10093,2024-02-11,Bola Okafor,North,Desk Lamp,Furniture,5,39.87,199.35,48.72
+10094,2024-02-13,Bola Eze,West ,USB-C Hub,Electronics,8,47.7,381.6,63.97
+10095,2024-02-14,Chioma Okeke,East,Printer Paper (box),Office Supplies,8,27.55,220.4,65.24
+10096,2024-02-14,Emeka Bello,East,4K Monitor,Electronics,1,360.91,360.91,70.46
+10097,2024-02-14,Femi Lawal,North,Wireless Mouse,Electronics,3,22.72,68.16,11.93
+10098,2024-02-15,Femi Adeyemi,East,USB-C Hub,Electronics,6,45.68,274.08,43.42
+10099,2024-02-15,Zainab Eze,East,Ergonomic Chair,Furniture,3,280.62,841.86,200.42
+10100,2024-02-16,Ifeanyi Ibrahim,East,Laptop Pro 14,Electronics,1,1184.39,1184.39,141.68
+10101,2024-02-16,Bola Nwosu,North,USB-C Hub,Electronics,7,47.27,330.89,73.31
+10102,2024-02-16,Ada Okeke,North,USB-C Hub,Electronics,5,43.23,216.15,36.83
+10103,2024-02-16,Bola Ibrahim,West,Laptop Pro 14,Electronics,3,1104.02,3312.06,503.12
+10104,2024-02-17,Tunde Ogunleye,East,Laptop Pro 14,Electronics,2,1211.95,2423.9,525.1
+10105,2024-02-17,,North,Laptop Pro 14,Electronics,3,1208.82,3626.46,942.74
+10106,2024-02-18,Femi Lawal,West,USB-C Hub,Electronics,3,44.81,134.43,15.35
+10107,2024-02-18,Ada Ibrahim,North,USB-C Hub,Electronics,4,44.32,177.28,33.42
+10108,2024-02-18,Ifeanyi Ogunleye,North,Standing Desk,Furniture,1,525.78,525.78,118.58
+10109,2024-02-19,Bola Balogun,East,Standing Desk,Furniture,3,495.68,1487.04,507.52
+10110,2024-02-19,Yusuf Ibrahim,North,Wireless Mouse,Electronics,7,24.79,173.53,29.61
+10111,2024-02-19,Yusuf Ibrahim,North,Noise-Cancelling Headphones,Electronics,3,215.49,646.47,103.22
+10112,2024-02-19,Ifeanyi Okafor,West,Printer Paper (box),Office Supplies,6,27.38,164.28,39.25
+10113,2024-02-19,Ada Ibrahim,South,Gel Pens (12 pack),Office Supplies,6,9.28,55.68,17.06
+10113,2024-02-19,Ada Ibrahim,South,Gel Pens (12 pack),Office Supplies,6,9.28,55.68,17.06
+10114,2024-02-20,Bola Balogun,South,4K Monitor,Electronics,1,341.14,341.14,29.89
+10115,2024-02-21,Femi Okafor,North,Stapler,Office Supplies,7,13.25,92.75,26.36
+10116,2024-02-22,Tunde Okeke,South,Gel Pens (12 pack),Office Supplies,5,9.44,47.2,15.67
+10117,2024-02-23,Ada Nwosu,South,USB-C Hub,electronics,8,43.21,345.68,61.81
+10118,2024-02-24,Emeka Okeke,South,Laptop Pro 14,electronics,1,1191.08,1191.08,211.11
+10119,2024-02-24,Ngozi Balogun,North,Printer Paper (box),Office Supplies,7,30.57,213.99,59.19
+10120,2024-02-25,Amara Bello,East,Ergonomic Chair,Furniture,1,306.62,306.62,71.05
+10121,2024-02-25,Tunde Ibrahim,North,Ergonomic Chair,Furniture,3,308.12,924.36,196.79
+10122,2024-02-26,Emeka Okeke,West,Wireless Mouse,Electronics,7,25.47,178.29,36.82
+10123,2024-02-27,Bola Ibrahim,East,Standing Desk,Furniture,3,524.66,1573.98,411.73
+10124,2024-02-28,Zainab Lawal,South,Printer Paper (box),Office Supplies,6,31.0,186.0,58.03
+10125,2024-02-28,Ifeanyi Eze,South,Stapler,Office Supplies,4,13.75,55.0,18.56
+10126,2024-02-28,Femi Okafor,South,Noise-Cancelling Headphones,Electronics,1,209.15,209.15,43.48
+10127,2024-02-29,Femi Okafor,East,Laptop Pro 14,Electronics,3,1160.38,3481.14,685.78
+10128,2024-03-01,Emeka Nwosu,North,USB-C Hub,Electronics,4,46.64,186.56,23.44
+10129,2024-03-02,Femi Okafor,North,Desk Lamp,Furniture,2,36.92,73.84,17.99
+10130,2024-03-02,Yusuf Okeke,East,Noise-Cancelling Headphones,Electronics,3,202.75,608.25,133.3
+10131,2024-03-03,Ifeanyi Nwosu,North,Laptop Pro 14,Electronics,2,1102.08,2204.16,394.14
+10132,2024-03-03,Emeka Ogunleye,West,Stapler,Office Supplies,5,14.21,71.05,18.63
+10133,2024-03-05,Ada Ogunleye,North,Laptop Pro 14,Electronics,2,1158.06,2316.12,363.27
+10134,2024-03-05,Ada Balogun,South,USB-C Hub,Electronics,5,42.04,210.2,47.58
+10135,2024-03-05,Kemi Ibrahim,West,4K Monitor,Electronics,2,316.65,633.3,176.98
+10136,2024-03-05,Amara Nwosu,North,Gel Pens (12 pack),Office Supplies,2,8.96,17.92,6.6
+10137,2024-03-06,Amara Ibrahim,West,Wireless Mouse,Electronics,6,22.66,135.96,26.2
+10138,2024-03-07,Kemi Adeyemi,North,Printer Paper (box),Office Supplies,5,29.19,145.95,57.14
+10139,2024-03-07,Amara Okafor,East,USB-C Hub,Electronics,2,47.85,95.7,15.55
+10140,2024-03-08,Ada Balogun,East,Gel Pens (12 pack),Office Supplies,3,9.01,27.03,9.6
+10141,2024-03-09,Zainab Bello,West,Laptop Pro 14,Electronics,1,1226.91,1226.91,334.35
+10142,2024-03-09,Emeka Lawal,South,Noise-Cancelling Headphones,Electronics,3,210.15,630.45,116.06
+10143,2024-03-10,Emeka Balogun,South,Gel Pens (12 pack),Office Supplies,8,9.21,73.68,25.75
+10144,2024-03-10,Ada Ibrahim,North,Wireless Mouse,Electronics,2,25.65,51.3,11.08
+10145,2024-03-10,Yusuf Okafor,West,Standing Desk,Furniture,1,515.3,515.3,114.25
+10146,2024-03-11,Zainab Okafor,East,Noise-Cancelling Headphones,Electronics,3,213.64,640.92,145.92
+10147,2024-03-12,Chioma Eze,South,Desk Lamp,Furniture,8,37.85,302.8,87.11
+10148,2024-03-12,Bola Adeyemi,North,Laptop Pro 14,Electronics,2,1175.8,2351.6,456.68
+10149,2024-03-14,Chioma Okafor,South,Bookshelf,Furniture,8,137.4,1099.2,302.72
+10150,2024-03-14,Zainab Eze,North,Ergonomic Chair,Furniture,2,280.5,561.0,152.78
+10151,2024-03-14,Ngozi Okafor,North,Desk Lamp,Furniture,6,38.55,231.3,46.55
+10152,2024-03-15,Emeka Adeyemi,East,Laptop Pro 14,Electronics,2,1169.83,2339.66,209.68
+10153,2024-03-15,Ifeanyi Lawal,North,Stapler,Office Supplies,4,14.76,59.04,16.79
+10154,2024-03-15,Chioma Ogunleye,East,Stapler,Office Supplies,4,14.72,58.88,18.78
+10155,2024-03-16,Tunde Ibrahim,West,USB-C Hub,Electronics,5,42.66,213.3,43.29
+10156,2024-03-16,Ada Adeyemi,North,Wireless Mouse,Electronics,8,23.21,185.68,34.04
+10157,2024-03-17,Emeka Ogunleye,West,Bookshelf,Furniture,3,128.16,384.48,123.35
+10158,2024-03-17,Kemi Nwosu,South,4K Monitor,Electronics,2,330.93,661.86,109.02
+10159,2024-03-17,Zainab Ibrahim,North,Standing Desk,Furniture,1,532.58,532.58,89.29
+10160,2024-03-18,Ifeanyi Ibrahim,North,USB-C Hub,Electronics,4,41.95,167.8,32.03
+10161,2024-03-19,Emeka Balogun,East,Bookshelf,Furniture,1,122.88,122.88,24.3
+10162,2024-03-20,Bola Adeyemi,South,Bookshelf,Furniture,3,136.62,409.86,101.56
+10163,2024-03-20,Yusuf Lawal,North,Wireless Mouse,Electronics,6,24.9,149.4,31.86
+10164,2024-03-21,Kemi Nwosu,South,Bookshelf,Furniture,5,130.3,651.5,219.96
+10165,2024-03-21,Emeka Ogunleye,East,Ergonomic Chair,Furniture,3,305.97,917.91,257.18
+10166,2024-03-21,Ifeanyi Bello,West,Noise-Cancelling Headphones,Electronics,2,223.17,446.34,73.67
+10167,2024-03-21,Ada Balogun,South,Bookshelf,Furniture,4,129.95,519.8,140.34
+10168,2024-03-21,Ngozi Ogunleye,East,4K Monitor,Electronics,2,330.7,661.4,88.6
+10169,2024-03-22,Ifeanyi Ibrahim,East,Noise-Cancelling Headphones,Electronics,1,198.79,198.79,
+10170,2024-03-22,Femi Eze,North,USB-C Hub,Electronics,3,43.67,131.01,22.46
+10171,2024-03-22,Femi Okafor,South,Wireless Mouse,Electronics,3,23.83,71.49,13.25
+10172,2024-03-23,Ifeanyi Balogun,North,Bookshelf,Furniture,2,129.27,258.54,65.17
+10173,2024-03-23,Yusuf Okeke,West,Gel Pens (12 pack),Office Supplies,3,10.02,30.06,9.37
+10174,2024-03-23,Kemi Ibrahim,North,Laptop Pro 14,Electronics,1,1101.21,1101.21,180.68
+10175,2024-03-23,Amara Ibrahim,North,Bookshelf,Furniture,4,137.85,551.4,128.35
+10176,2024-03-24,Emeka Ogunleye,West,Bookshelf,Furniture,7,122.49,857.43,251.77
+10177,2024-03-24,Ada Nwosu,East,Bookshelf,Furniture,5,128.91,644.55,158.82
+10178,2024-03-24,Ifeanyi Ogunleye,East,Bookshelf,Furniture,1,127.05,127.05,26.78
+10179,2024-03-24,Kemi Ogunleye,South,Gel Pens (12 pack),Office Supplies,2,9.46,18.92,5.04
+10180,2024-03-25,Emeka Ibrahim,South,Printer Paper (box),Office Supplies,8,30.41,243.28,90.47
+10181,2024-03-25,Femi Ogunleye,West,Wireless Mouse,Electronics,3,22.54,67.62,9.31
+10182,2024-03-26,Bola Lawal,North,Gel Pens (12 pack),Office Supplies,6,9.0,54.0,14.09
+10183,2024-03-27,Bola Okeke,South,Ergonomic Chair,Furniture,3,308.8,926.4,242.21
+10184,2024-03-27,Ngozi Lawal,North,Gel Pens (12 pack),Office Supplies,2,9.18,18.36,6.25
+10185,2024-03-27,Tunde Okafor,East,Stapler,Office Supplies,1,13.43,13.43,5.17
+10186,2024-03-27,Zainab Balogun,North,USB-C Hub,Electronics,7,47.48,332.36,49.08
+10187,2024-03-29,Ifeanyi Okafor,West,Desk Lamp,Furniture,6,40.49,242.94,67.02
+10188,2024-03-29,Ngozi Eze,North,Gel Pens (12 pack),Office Supplies,8,8.97,71.76,26.95
+10189,2024-03-29,Ifeanyi Okeke,West,Noise-Cancelling Headphones,Electronics,3,211.76,635.28,119.67
+10190,2024-03-30,Zainab Okeke,West,Wireless Mouse,Electronics,1,22.94,22.94,4.06
+10191,2024-03-30,Kemi Okafor,North,Bookshelf,Furniture,3,134.24,402.72,91.36
+10192,2024-03-30,Ada Nwosu,East,Ergonomic Chair,Furniture,2,289.17,578.34,104.16
+10193,2024-03-30,Ada Ibrahim,North,Bookshelf,Furniture,6,125.21,751.26,187.11
+10194,2024-03-31,Chioma Okafor,East,Stapler,Office Supplies,7,13.82,96.74,32.06
+10195,2024-04-01,Ifeanyi Nwosu,North,Desk Lamp,Furniture,7,35.43,248.01,62.64
+10196,2024-04-01,Yusuf Bello,East,Ergonomic Chair,Furniture,2,293.63,587.26,174.87
+10197,2024-04-01,Kemi Ibrahim,South,Noise-Cancelling Headphones,Electronics,2,209.02,418.04,80.95
+10198,2024-04-02,Bola Bello,West,Wireless Mouse,Electronics,4,23.31,93.24,12.55
+10199,2024-04-02,Amara Ogunleye,South,Noise-Cancelling Headphones,Electronics,3,221.83,665.49,131.12
+10200,2024-04-03,Amara Okeke,West,Stapler,Office Supplies,7,14.58,102.06,32.28
+10201,2024-04-03,Kemi Ogunleye,East,USB-C Hub,Electronics,7,43.51,304.57,53.28
+10202,2024-04-03,Ada Lawal,East,4K Monitor,Electronics,3,353.85,1061.55,165.58
+10203,2024-04-04,Yusuf Okeke,North,Bookshelf,Furniture,7,132.13,924.91,228.08
+10204,2024-04-04,Bola Ibrahim,North,Desk Lamp,Furniture,1,39.31,39.31,8.1
+10205,2024-04-05,Emeka Adeyemi,North,Printer Paper (box),Office Supplies,3,29.8,89.4,28.49
+10206,2024-04-05,Yusuf Eze,East,Ergonomic Chair,Furniture,1,296.87,296.87,73.47
+10207,2024-04-05,Kemi Adeyemi,South,Noise-Cancelling Headphones,Electronics,1,205.45,205.45,46.08
+10208,2024-04-05,Ada Bello,South,Standing Desk,Furniture,2,519.91,1039.82,218.11
+10209,2024-04-06,Ngozi Bello,North,Gel Pens (12 pack),Office Supplies,6,8.97,53.82,21.11
+10210,2024-04-07,Tunde Ogunleye,East,Ergonomic Chair,Furniture,1,281.67,281.67,73.71
+10211,2024-04-07,Ngozi Eze,East,Stapler,Office Supplies,4,14.57,58.28,19.3
+10212,2024-04-08,Femi Balogun,West,USB-C Hub,Electronics,1,48.1,48.1,7.71
+10213,2024-04-08,Kemi Balogun,South,Stapler,Office Supplies,7,14.28,99.96,33.62
+10214,2024-04-08,Ifeanyi Adeyemi,North,Bookshelf,Furniture,1,126.39,126.39,29.24
+10215,2024-04-08,Bola Eze,East,Desk Lamp,Furniture,4,39.58,158.32,29.66
+10216,2024-04-09,Chioma Bello,North,Desk Lamp,Furniture,7,35.82,250.74,65.91
+10217,2024-04-09,Femi Balogun,East,Printer Paper (box),Office Supplies,5,30.81,154.05,36.12
+10218,2024-04-09,Femi Balogun,East,4K Monitor,Electronics,3,350.86,1052.58,299.49
+10219,2024-04-10,Tunde Balogun,South,USB-C Hub,electronics,7,44.95,314.65,92.24
+10220,2024-04-10,Kemi Adeyemi,North,Gel Pens (12 pack),Office Supplies,4,9.74,38.96,14.94
+10221,2024-04-10,Tunde Adeyemi,North,Standing Desk,Furniture,2,512.2,1024.4,155.6
+10222,2024-04-10,Zainab Eze,South,Printer Paper (box),Office Supplies,6,29.04,174.24,55.0
+10223,2024-04-11,Emeka Nwosu,North,USB-C Hub,Electronics,2,48.08,96.16,12.53
+10224,2024-04-11,Tunde Nwosu,East,Stapler,Office Supplies,4,14.91,59.64,17.29
+10225,2024-04-12,Ngozi Adeyemi,South,Wireless Mouse,Electronics,5,23.69,118.45,17.93
+10226,2024-04-12,Kemi Nwosu,North,Stapler,Office Supplies,1,13.31,13.31,4.69
+10227,2024-04-14,Bola Ibrahim,North,Bookshelf,Furniture,3,121.11,363.33,73.28
+10228,2024-04-14,Bola Balogun,East,Printer Paper (box),Office Supplies,6,29.14,174.84,49.35
+10229,2024-04-14,Femi Ibrahim,North,Stapler,Office Supplies,5,13.16,65.8,24.91
+10230,2024-04-15,Ifeanyi Ibrahim,East,4K Monitor,Electronics,2,351.66,703.32,97.57
+10231,2024-04-16,Femi Bello,South,Ergonomic Chair,Furniture,1,271.83,271.83,66.11
+10232,2024-04-16,Amara Lawal,North,Desk Lamp,Furniture,5,39.2,196.0,37.22
+10233,2024-04-16,Emeka Eze,East,USB-C Hub,Electronics,7,46.61,326.27,45.1
+10234,2024-04-18,Amara Nwosu,North,Noise-Cancelling Headphones,Electronics,3,220.71,662.13,189.51
+10235,2024-04-18,Tunde Nwosu,South,Laptop Pro 14,Electronics,1,1206.54,1206.54,173.42
+10236,2024-04-18,Amara Okeke,East,Printer Paper (box),Office Supplies,5,27.24,136.2,41.41
+10237,2024-04-18,Bola Ogunleye,South,Desk Lamp,Furniture,5,36.34,181.7,56.61
+10238,2024-04-19,Ada Lawal,South,4K Monitor,Electronics,2,325.28,650.56,161.29
+10239,2024-04-19,Ngozi Eze,North,USB-C Hub,Electronics,3,47.0,141.0,27.73
+10240,2024-04-20,Zainab Eze,North,4K Monitor,Electronics,3,355.42,1066.26,223.64
+10241,2024-04-20,Emeka Ibrahim,East,Gel Pens (12 pack),Office Supplies,7,9.71,67.97,17.07
+10242,2024-04-20,Bola Balogun,North,Gel Pens (12 pack),Office Supplies,7,9.96,69.72,23.37
+10243,2024-04-20,Ngozi Okafor,North,Ergonomic Chair,Furniture,2,299.81,599.62,179.93
+10244,2024-04-21,Ifeanyi Eze,East,Stapler,Office Supplies,6,14.92,89.52,24.04
+10245,2024-04-21,Ngozi Ogunleye,North,USB-C Hub,Electronics,2,41.87,83.74,11.4
+10246,2024-04-22,Kemi Nwosu,West,USB-C Hub,Electronics,5,41.89,209.45,50.98
+10247,2024-04-23,Tunde Okeke,North,Standing Desk,Furniture,3,499.31,1497.93,359.95
+10248,2024-04-23,Bola Eze,North,Noise-Cancelling Headphones,Electronics,3,203.74,611.22,106.57
+10249,2024-04-23,Amara Ogunleye,East,Noise-Cancelling Headphones,Electronics,1,209.92,209.92,44.68
+10250,2024-04-23,Bola Ibrahim,West,Standing Desk,Furniture,2,535.53,1071.06,257.96
+10251,2024-04-23,Kemi Okafor,East,Printer Paper (box),Office Supplies,3,29.9,89.7,30.21
+10252,2024-04-24,Ada Bello,East,Noise-Cancelling Headphones,Electronics,3,214.62,643.86,72.34
+10253,2024-04-24,Amara Nwosu,North,Wireless Mouse,Electronics,1,25.14,25.14,5.18
+10254,2024-04-25,Ngozi Adeyemi,East,Standing Desk,Furniture,3,531.29,1593.87,363.07
+10255,2024-04-25,Kemi Ogunleye,North,4K Monitor,Electronics,2,351.17,702.34,97.35
+10256,2024-04-26,Chioma Okeke,East,Standing Desk,Furniture,2,502.89,1005.78,308.88
+10257,2024-04-26,Ada Ogunleye,North,Ergonomic Chair,Furniture,2,287.07,574.14,116.25
+10258,2024-04-26,Emeka Ibrahim,North,Stapler,Office Supplies,6,14.07,84.42,30.85
+10259,2024-04-26,Ifeanyi Bello,South,Gel Pens (12 pack),Office Supplies,3,9.08,27.24,8.15
+10260,2024-04-27,Chioma Lawal,South,Laptop Pro 14,Electronics,3,1152.35,3457.05,822.42
+10261,2024-04-27,Zainab Okafor,North,Ergonomic Chair,Furniture,2,269.72,539.44,127.98
+10262,2024-04-27,Chioma Lawal,East,Stapler,Office Supplies,8,13.11,104.88,31.72
+10263,2024-04-27,Zainab Okafor,North,Wireless Mouse,Electronics,6,22.98,137.88,19.68
+10264,2024-04-28,Amara Okafor,East,Wireless Mouse,Electronics,3,24.0,72.0,15.39
+10265,2024-04-28,Bola Okeke,South,Ergonomic Chair,Furniture,1,288.48,288.48,54.35
+10266,2024-04-28,Emeka Ibrahim,East,Wireless Mouse,Electronics,2,23.21,46.42,4.39
+10267,2024-04-28,Chioma Ogunleye,North,Wireless Mouse,Electronics,5,24.09,120.45,16.11
+10268,2024-04-29,Ngozi Okeke,North,Ergonomic Chair,Furniture,2,278.44,556.88,161.24
+10269,2024-04-29,Amara Okeke,West,4K Monitor,Electronics,3,344.26,1032.78,200.05
+10270,2024-04-29,Amara Adeyemi,North,Noise-Cancelling Headphones,Electronics,3,197.98,593.94,104.55
+10271,2024-04-29,Zainab Nwosu,East,Noise-Cancelling Headphones,Electronics,3,223.08,669.24,112.73
+10272,2024-04-29,Ada Eze,West,4K Monitor,Electronics,1,337.71,337.71,64.54
+10273,2024-05-01,Ada Okeke,South,Ergonomic Chair,Furniture,2,305.18,610.36,167.76
+10274,2024-05-01,Femi Ibrahim,West,Gel Pens (12 pack),Office Supplies,4,9.27,37.08,10.49
+10275,2024-05-02,Amara Okeke,North,Gel Pens (12 pack),Office Supplies,1,9.14,9.14,3.35
+10276,2024-05-02,Ngozi Adeyemi,South,Stapler,Office Supplies,1,13.4,13.4,4.2
+10277,2024-05-02,Chioma Nwosu,North,Stapler,Office Supplies,2,13.92,27.84,11.45
+10278,2024-05-02,Femi Balogun,West,USB-C Hub,Electronics,3,42.45,127.35,25.4
+10279,2024-05-02,Amara Adeyemi,North,Wireless Mouse,Electronics,7,24.19,169.33,25.24
+10280,2024-05-03,Zainab Balogun,East,4K Monitor,Electronics,1,358.44,358.44,81.01
+10281,2024-05-03,Emeka Eze,South,Ergonomic Chair,Furniture,1,282.91,282.91,73.06
+10282,2024-05-04,Femi Nwosu,East,Desk Lamp,Furniture,7,39.8,278.6,51.28
+10283,2024-05-04,Emeka Eze,North,Stapler,Office Supplies,4,14.04,56.16,12.81
+10284,2024-05-04,Kemi Nwosu,West,Ergonomic Chair,Furniture,2,300.27,600.54,142.34
+10285,2024-05-04,Emeka Ibrahim,East,4K Monitor,Electronics,2,355.82,711.64,133.79
+10286,2024-05-05,Bola Nwosu,East,Printer Paper (box),Office Supplies,2,30.61,61.22,19.86
+10287,2024-05-05,Emeka Okeke,South,Bookshelf,Furniture,6,130.58,783.48,162.46
+10288,2024-05-05,Ifeanyi Balogun,West,Wireless Mouse,Electronics,4,25.57,102.28,16.07
+10289,2024-05-05,Tunde Ibrahim,East,Standing Desk,Furniture,1,543.34,543.34,142.75
+10290,2024-05-06,Kemi Eze,East,Printer Paper (box),Office Supplies,7,30.67,214.69,67.15
+10291,2024-05-06,Ngozi Bello,North,Gel Pens (12 pack),Office Supplies,3,9.38,28.14,7.92
+10292,2024-05-07,Bola Adeyemi,South,Printer Paper (box),Office Supplies,5,29.28,146.4,48.66
+10293,2024-05-07,Bola Nwosu,South,Printer Paper (box),Office Supplies,5,29.39,146.95,51.24
+10294,2024-05-08,Bola Okeke,East,Stapler,Office Supplies,2,13.5,27.0,8.53
+10295,2024-05-08,Zainab Okeke,East,Bookshelf,Furniture,3,122.52,367.56,83.67
+10296,2024-05-08,Amara Nwosu,East,Stapler,Office Supplies,6,14.2,85.2,27.97
+10297,2024-05-08,Zainab Balogun,West,Standing Desk,Furniture,1,543.81,543.81,169.7
+10298,2024-05-09,Emeka Ibrahim,North,Printer Paper (box),Office Supplies,6,28.87,173.22,59.58
+10299,2024-05-09,Bola Balogun,East,USB-C Hub,Electronics,3,47.21,141.63,27.0
+10300,2024-05-10,Zainab Ibrahim,East,Gel Pens (12 pack),Office Supplies,3,9.17,27.51,10.03
+10301,2024-05-10,Femi Eze,West,Noise-Cancelling Headphones,Electronics,2,221.69,443.38,63.94
+10302,2024-05-10,Tunde Okeke,East,Wireless Mouse,Electronics,6,24.89,149.34,23.23
+10303,2024-05-11,Femi Nwosu,South,USB-C Hub,Electronics,1,47.6,47.6,11.25
+10304,2024-05-11,Bola Eze,North,Noise-Cancelling Headphones,Electronics,2,200.49,400.98,56.11
+10305,2024-05-11,Ngozi Ibrahim,East,Wireless Mouse,Electronics,7,22.53,157.71,36.31
+10306,2024-05-11,Ifeanyi Lawal,West,Bookshelf,Furniture,1,137.02,137.02,32.33
+10307,2024-05-12,Femi Ogunleye,North,Standing Desk,Furniture,2,506.34,1012.68,204.49
+10308,2024-05-12,Chioma Adeyemi,North,4K Monitor,Electronics,3,328.45,985.35,171.0
+10309,2024-05-12,Yusuf Balogun,South,USB-C Hub,Electronics,6,46.28,277.68,53.18
+10310,2024-05-12,Zainab Bello,North,4K Monitor,Electronics,2,322.01,644.02,95.8
+10311,2024-05-12,Ifeanyi Eze,South,Ergonomic Chair,Furniture,2,298.26,596.52,127.95
+10312,2024-05-13,Femi Eze,North,4K Monitor,Electronics,2,346.4,692.8,142.14
+10313,2024-05-13,Ngozi Ibrahim,South,Gel Pens (12 pack),Office Supplies,4,10.07,40.28,15.7
+10314,2024-05-13,Amara Ibrahim,East,Printer Paper (box),Office Supplies,2,29.71,59.42,20.15
+10315,2024-05-14,Bola Lawal,North,Wireless Mouse,Electronics,6,23.2,139.2,25.9
+10316,2024-05-16,Ngozi Balogun,West,4K Monitor,Electronics,3,353.79,1061.37,184.03
+10317,2024-05-16,Yusuf Lawal,North,Stapler,Office Supplies,8,13.73,109.84,29.09
+10318,2024-05-16,Zainab Bello,East,USB-C Hub,Electronics,2,41.87,83.74,17.48
+10319,2024-05-18,Zainab Eze,North,USB-C Hub,Electronics,6,43.17,259.02,56.74
+10320,2024-05-18,Tunde Okafor,South,Bookshelf,Furniture,2,124.17,248.34,57.72
+10321,2024-05-19,Bola Eze,East,USB-C Hub,Electronics,4,42.57,170.28,36.16
+10322,2024-05-19,Ngozi Ogunleye,South,Desk Lamp,Furniture,6,37.41,224.46,47.11
+10323,2024-05-19,Ifeanyi Bello,West,Standing Desk,Furniture,1,486.55,486.55,105.99
+10324,2024-05-19,Kemi Lawal,North,Noise-Cancelling Headphones,Electronics,1,219.55,219.55,44.16
+10325,2024-05-19,Zainab Ibrahim,North,Bookshelf,Furniture,7,122.85,859.95,173.66
+10326,2024-05-20,Kemi Bello,East,Desk Lamp,Furniture,6,36.01,216.06,48.75
+10327,2024-05-20,Yusuf Okafor,South,Noise-Cancelling Headphones,Electronics,1,223.99,223.99,41.31
+10328,2024-05-21,Kemi Okeke,East,Gel Pens (12 pack),Office Supplies,4,9.95,39.8,15.22
+10329,2024-05-22,Chioma Ibrahim,North,Bookshelf,Furniture,5,121.36,606.8,194.18
+10330,2024-05-22,Kemi Nwosu,North,Gel Pens (12 pack),Office Supplies,5,9.83,49.15,17.31
+10331,2024-05-22,Zainab Eze,South,Ergonomic Chair,Furniture,1,289.37,289.37,67.83
+10332,2024-05-22,Amara Ibrahim,North,Wireless Mouse,Electronics,7,23.95,167.65,40.81
+10333,2024-05-23,Ngozi Ogunleye,East,Printer Paper (box),Office Supplies,5,28.91,144.55,40.96
+10334,2024-05-23,Ngozi Okafor,West,Desk Lamp,Furniture,3,39.81,119.43,28.22
+10335,2024-05-23,Amara Okeke,East,Gel Pens (12 pack),Office Supplies,4,9.94,39.76,13.18
+10336,2024-05-24,Yusuf Balogun,West,4K Monitor,Electronics,3,352.51,1057.53,172.78
+10337,2024-05-24,Ifeanyi Okeke,South,Noise-Cancelling Headphones,Electronics,2,217.43,434.86,52.97
+10338,2024-05-24,Tunde Okafor,West,Wireless Mouse,Electronics,2,24.43,48.86,8.3
+10339,2024-05-25,Kemi Ogunleye,South,Gel Pens (12 pack),Office Supplies,1,9.77,9.77,2.85
+10340,2024-05-25,Ngozi Ogunleye,North,Standing Desk,Furniture,3,546.59,1639.77,424.16
+10341,2024-05-25,Emeka Eze,East,Printer Paper (box),Office Supplies,8,27.72,221.76,75.29
+10342,2024-05-25,Chioma Okeke,East,USB-C Hub,Electronics,6,42.47,254.82,58.94
+10343,2024-05-25,Bola Lawal,North,Laptop Pro 14,Electronics,3,1166.55,3499.65,576.48
+10344,2024-05-26,Ifeanyi Okafor,North,Ergonomic Chair,Furniture,1,304.26,304.26,70.86
+10345,2024-05-26,Ifeanyi Balogun,South,Gel Pens (12 pack),Office Supplies,8,9.52,76.16,30.05
+10346,2024-05-26,Bola Lawal,North,Desk Lamp,Furniture,5,37.22,186.1,32.11
+10347,2024-05-26,Emeka Okafor,East,Laptop Pro 14,Electronics,2,1222.95,2445.9,449.18
+10348,2024-05-26,Ngozi Balogun,East,Printer Paper (box),Office Supplies,1,29.39,29.39,10.43
+10349,2024-05-26,Kemi Balogun,West,Desk Lamp,Furniture,2,37.96,75.92,19.65
+10350,2024-05-27,Tunde Bello,North,Stapler,Office Supplies,4,14.06,56.24,18.74
+10351,2024-05-27,Ada Lawal,West,Printer Paper (box),Office Supplies,4,28.52,114.08,38.41
+10352,2024-05-27,Ngozi Okafor,East,Laptop Pro 14,Electronics,2,1207.36,2414.72,529.38
+10353,2024-05-27,Ada Bello,North,Stapler,Office Supplies,2,14.32,28.64,8.49
+10354,2024-05-27,Femi Bello,North,Wireless Mouse,Electronics,5,24.38,121.9,21.17
+10355,2024-05-27,Tunde Okafor,East,Standing Desk,Furniture,3,538.08,1614.24,309.3
+10356,2024-05-28,Yusuf Lawal,East,Printer Paper (box),Office Supplies,5,27.92,139.6,50.62
+10357,2024-05-28,Zainab Bello,North,Noise-Cancelling Headphones,Electronics,1,206.47,206.47,42.5
+10358,2024-05-29,Amara Nwosu,North,Ergonomic Chair,Furniture,2,270.62,541.24,108.52
+10359,2024-05-29,Chioma Nwosu,North,Desk Lamp,Furniture,4,37.99,151.96,40.42
+10360,2024-05-29,Yusuf Okafor,East,Stapler,Office Supplies,5,14.29,71.45,19.77
+10361,2024-05-30,Chioma Okafor,East,Ergonomic Chair,Furniture,3,269.6,808.8,227.15
+10362,2024-05-31,Ifeanyi Lawal,East,4K Monitor,Electronics,2,361.46,722.92,167.32
+10363,2024-05-31,Emeka Nwosu,East,Standing Desk,Furniture,2,531.04,1062.08,235.69
+10363,2024-05-31,Emeka Nwosu,East,Standing Desk,Furniture,2,531.04,1062.08,235.69
+10364,2024-05-31,Ada Adeyemi,East,Laptop Pro 14,Electronics,3,1184.7,3554.1,829.46
+10365,2024-06-01,Ngozi Nwosu,West,USB-C Hub,electronics,6,43.44,260.64,41.11
+10366,2024-06-01,Chioma Adeyemi,North,Laptop Pro 14,Electronics,2,1191.9,2383.8,248.27
+10367,2024-06-01,Femi Adeyemi,North,Stapler,Office Supplies,7,13.9,97.3,30.44
+10368,2024-06-01,Femi Ogunleye,South,Stapler,Office Supplies,5,13.16,65.8,24.18
+10369,2024-06-01,Emeka Ibrahim,North,Desk Lamp,Furniture,4,36.03,144.12,33.61
+10370,2024-06-01,Zainab Nwosu,North,Gel Pens (12 pack),Office Supplies,6,9.74,58.44,16.88
+10371,2024-06-01,Zainab Lawal,East,Noise-Cancelling Headphones,Electronics,3,224.3,672.9,150.4
+10372,2024-06-02,Emeka Eze,East,Ergonomic Chair,Furniture,2,269.54,539.08,124.2
+10373,2024-06-02,Tunde Balogun,West,Gel Pens (12 pack),Office Supplies,2,9.15,18.3,6.51
+10374,2024-06-02,Chioma Ogunleye,West,Ergonomic Chair,Furniture,3,292.83,878.49,180.21
+10375,2024-06-02,Ngozi Okeke,East,Gel Pens (12 pack),Office Supplies,2,9.18,18.36,6.59
+10376,2024-06-02,Ngozi Nwosu,West,Gel Pens (12 pack),Office Supplies,1,9.22,9.22,3.48
+10377,2024-06-03,Emeka Bello,South,4K Monitor,Electronics,2,328.89,657.78,120.53
+10378,2024-06-03,Femi Eze,East,Wireless Mouse,Electronics,1,22.91,22.91,4.35
+10379,2024-06-03,Ngozi Okeke,West,Wireless Mouse,Electronics,8,24.21,193.68,32.76
+10380,2024-06-03,Tunde Ogunleye,East,Printer Paper (box),Office Supplies,6,30.35,182.1,50.56
+10381,2024-06-03,Bola Nwosu,East,Wireless Mouse,Electronics,3,24.67,74.01,11.8
+10382,2024-06-04,Zainab Ibrahim,South,Stapler,Office Supplies,8,14.6,116.8,37.59
+10383,2024-06-04,Femi Adeyemi,East,4K Monitor,Electronics,2,358.61,717.22,121.69
+10384,2024-06-04,Ada Ogunleye,North,Desk Lamp,Furniture,7,40.22,281.54,95.52
+10385,2024-06-04,Femi Eze,North,Laptop Pro 14,Electronics,1,1123.88,1123.88,207.87
+10386,2024-06-04,Ngozi Lawal,East,Bookshelf,Furniture,5,135.58,677.9,156.77
+10387,2024-06-05,Ifeanyi Bello,East,Gel Pens (12 pack),Office Supplies,7,9.69,67.83,23.81
+10388,2024-06-06,Yusuf Okafor,North,Ergonomic Chair,Furniture,3,270.03,810.09,200.23
+10389,2024-06-06,Femi Lawal,East,Bookshelf,Furniture,2,132.08,264.16,56.3
+10390,2024-06-06,Ngozi Ibrahim,North,USB-C Hub,Electronics,7,47.17,330.19,68.52
+10391,2024-06-06,Ifeanyi Ibrahim,East,Laptop Pro 14,Electronics,1,1207.9,1207.9,159.15
+10392,2024-06-07,Emeka Adeyemi,South,Desk Lamp,Furniture,1,39.12,39.12,7.75
+10393,2024-06-07,Amara Ibrahim,North,Stapler,Office Supplies,3,14.5,43.5,14.59
+10394,2024-06-07,Ifeanyi Eze,North,Desk Lamp,Furniture,3,38.68,116.04,25.13
+10395,2024-06-07,Zainab Ibrahim,East,Gel Pens (12 pack),Office Supplies,4,9.67,38.68,13.47
+10396,2024-06-07,Kemi Okafor,North,4K Monitor,Electronics,3,349.25,1047.75,207.88
+10397,2024-06-09,Yusuf Bello,West,4K Monitor,Electronics,3,344.11,1032.33,184.72
+10398,2024-06-09,Zainab Nwosu,West,Stapler,Office Supplies,5,13.9,69.5,21.69
+10399,2024-06-09,Amara Ogunleye,North,4K Monitor,Electronics,2,328.79,657.58,77.1
+10400,2024-06-10,Chioma Adeyemi,East,USB-C Hub,Electronics,5,47.25,236.25,46.56
+10401,2024-06-10,Yusuf Lawal,North,Stapler,Office Supplies,2,13.37,26.74,11.07
+10402,2024-06-10,Bola Ibrahim,East,Standing Desk,Furniture,2,524.62,1049.24,226.95
+10403,2024-06-10,Femi Balogun,South,Noise-Cancelling Headphones,Electronics,1,220.6,220.6,36.62
+10404,2024-06-11,Ngozi Ibrahim,North,Bookshelf,Furniture,2,128.6,257.2,56.85
+10405,2024-06-11,Ada Ibrahim,South,Wireless Mouse,Electronics,6,24.58,147.48,20.99
+10406,2024-06-11,Amara Ibrahim,West,Stapler,Office Supplies,7,14.61,102.27,33.2
+10407,2024-06-12,Bola Ibrahim,North,Stapler,Office Supplies,8,14.88,119.04,35.27
+10408,2024-06-13,Chioma Balogun,West,4K Monitor,Electronics,3,340.88,1022.64,249.95
+10409,2024-06-13,Ada Ibrahim,East,Laptop Pro 14,Electronics,3,1094.1,3282.3,907.91
+10410,2024-06-13,Amara Eze,North,Ergonomic Chair,Furniture,1,294.77,294.77,67.16
+10411,2024-06-13,Emeka Okeke,North,Stapler,Office Supplies,4,14.88,59.52,21.38
+10412,2024-06-13,Chioma Nwosu,South,Laptop Pro 14,Electronics,3,1121.26,3363.78,557.88
+10413,2024-06-13,Bola Nwosu,West,Standing Desk,Furniture,3,485.99,1457.97,339.25
+10414,2024-06-15,Zainab Okeke,North,Standing Desk,Furniture,2,507.51,1015.02,193.85
+10415,2024-06-15,Emeka Lawal,West,Gel Pens (12 pack),Office Supplies,8,8.99,71.92,19.67
+10416,2024-06-15,Tunde Balogun,North,Bookshelf,Furniture,6,128.28,769.68,197.25
+10417,2024-06-15,Bola Ibrahim,West,Stapler,Office Supplies,4,13.28,53.12,16.66
+10418,2024-06-16,Zainab Ibrahim,South,Bookshelf,Furniture,1,138.5,138.5,34.81
+10419,2024-06-16,Tunde Ogunleye,North,Bookshelf,Furniture,8,130.34,1042.72,269.24
+10420,2024-06-16,Emeka Nwosu,North,Wireless Mouse,Electronics,8,23.36,186.88,27.32
+10421,2024-06-17,Yusuf Nwosu,North,Bookshelf,Furniture,4,134.39,537.56,99.08
+10422,2024-06-17,Chioma Eze,South,Desk Lamp,Furniture,2,38.16,76.32,18.82
+10423,2024-06-17,Amara Okeke,East,Gel Pens (12 pack),Office Supplies,3,9.43,28.29,9.48
+10424,2024-06-17,Bola Bello,West,Bookshelf,Furniture,5,136.72,683.6,178.01
+10425,2024-06-18,Amara Bello,East,Ergonomic Chair,Furniture,3,271.11,813.33,213.03
+10426,2024-06-18,Ngozi Ogunleye,South,Stapler,Office Supplies,5,13.94,69.7,24.47
+10427,2024-06-18,Bola Okafor,North,Gel Pens (12 pack),Office Supplies,2,9.28,18.56,5.54
+10428,2024-06-18,Tunde Okeke,North,Ergonomic Chair,Furniture,1,302.27,302.27,55.39
+10428,2024-06-18,Tunde Okeke,North,Ergonomic Chair,Furniture,1,302.27,302.27,55.39
+10429,2024-06-18,Ada Okafor,East,Laptop Pro 14,Electronics,1,1219.56,1219.56,270.47
+10430,2024-06-19,Ada Bello,North,Desk Lamp,Furniture,2,39.94,79.88,20.39
+10431,2024-06-19,Amara Balogun,North,4K Monitor,Electronics,2,346.16,692.32,111.02
+10432,2024-06-20,Kemi Lawal,West,Ergonomic Chair,Furniture,3,276.14,828.42,159.07
+10433,2024-06-20,Zainab Adeyemi,North,Noise-Cancelling Headphones,Electronics,2,222.88,445.76,101.35
+10434,2024-06-20,Amara Okeke,South,Printer Paper (box),Office Supplies,5,28.15,140.75,34.92
+10435,2024-06-20,Ada Balogun,East,Laptop Pro 14,Electronics,3,1106.26,3318.78,372.49
+10436,2024-06-20,Ada Bello,South,Wireless Mouse,Electronics,2,24.41,48.82,7.76
+10437,2024-06-20,Ifeanyi Okafor,North,Printer Paper (box),Office Supplies,2,30.9,61.8,20.92
+10438,2024-06-20,Amara Okafor,South,Wireless Mouse,Electronics,5,25.53,127.65,20.52
+10439,2024-06-21,Tunde Bello,East,4K Monitor,Electronics,1,342.57,342.57,48.59
+10440,2024-06-21,Ifeanyi Ogunleye,South,Bookshelf,Furniture,5,127.08,635.4,149.95
+10441,2024-06-21,Femi Nwosu,East,Bookshelf,Furniture,1,128.12,128.12,25.52
+10442,2024-06-22,Amara Ogunleye,North,4K Monitor,Electronics,2,362.48,724.96,188.94
+10443,2024-06-22,Yusuf Bello,East,Wireless Mouse,Electronics,5,23.8,119.0,21.66
+10444,2024-06-23,Femi Eze,North,Ergonomic Chair,Furniture,1,280.68,280.68,49.51
+10445,2024-06-23,Ngozi Balogun,North,4K Monitor,Electronics,2,319.54,639.08,137.23
+10446,2024-06-23,Emeka Balogun,South,Gel Pens (12 pack),Office Supplies,7,9.34,65.38,23.62
+10447,2024-06-23,Chioma Nwosu,North,Laptop Pro 14,Electronics,1,1167.85,1167.85,156.39
+10448,2024-06-23,Bola Okeke,East,Bookshelf,Furniture,4,125.8,503.2,133.16
+10449,2024-06-23,Emeka Bello,North,Laptop Pro 14,Electronics,3,1119.04,3357.12,597.98
+10450,2024-06-23,Chioma Eze,North,Noise-Cancelling Headphones,Electronics,1,215.74,215.74,30.23
+10451,2024-06-23,Kemi Eze,North,Gel Pens (12 pack),Office Supplies,6,9.12,54.72,19.45
+10452,2024-06-23,Ada Balogun,West,Printer Paper (box),Office Supplies,2,28.82,57.64,18.29
+10453,2024-06-24,Ngozi Ibrahim,South,Ergonomic Chair,Furniture,2,309.05,618.1,116.45
+10454,2024-06-24,Femi Bello,East,Noise-Cancelling Headphones,Electronics,2,198.12,396.24,64.86
+10455,2024-06-25,Ada Nwosu,East,Ergonomic Chair,Furniture,2,272.29,544.58,112.57
+10456,2024-06-25,Yusuf Okafor,West,4K Monitor,Electronics,2,362.8,725.6,160.33
+10457,2024-06-25,Amara Okafor,South,Desk Lamp,Furniture,3,38.44,115.32,17.25
+10458,2024-06-26,Femi Bello,East,Noise-Cancelling Headphones,Electronics,3,211.55,634.65,129.78
+10459,2024-06-26,Ifeanyi Adeyemi,South,Laptop Pro 14,Electronics,2,1174.44,2348.88,
+10460,2024-06-27,Yusuf Bello,South,Laptop Pro 14,Electronics,2,1117.33,2234.66,356.75
+10461,2024-06-28,Kemi Balogun,East,Wireless Mouse,Electronics,3,24.11,72.33,15.01
+10462,2024-06-28,Tunde Ogunleye,North,Stapler,Office Supplies,3,14.97,44.91,17.17
+10463,2024-06-29,Bola Okeke,West,Desk Lamp,Furniture,3,39.67,119.01,33.3
+10464,2024-06-29,Ada Okafor,South,Gel Pens (12 pack),Office Supplies,5,9.47,47.35,17.36
+10465,2024-06-29,Zainab Nwosu,East,Wireless Mouse,Electronics,5,22.94,114.7,17.63
+10466,2024-06-29,Chioma Ibrahim,North,USB-C Hub,Electronics,8,47.62,380.96,83.53
+10467,2024-06-30,Kemi Nwosu,North,Standing Desk,Furniture,1,534.91,534.91,155.99
+10468,2024-06-30,Yusuf Eze,West,Laptop Pro 14,Electronics,2,1170.7,2341.4,558.52
+10469,2024-06-30,Femi Lawal,West,4K Monitor,Electronics,1,350.41,350.41,67.39
+10470,2024-07-01,Ada Balogun,South,Standing Desk,Furniture,3,527.04,1581.12,425.45
+10471,2024-07-01,Ifeanyi Nwosu,North,Noise-Cancelling Headphones,Electronics,1,214.05,214.05,25.89
+10472,2024-07-01,Zainab Ibrahim,South,USB-C Hub,Electronics,1,42.61,42.61,8.57
+10473,2024-07-01,Yusuf Adeyemi,South,Noise-Cancelling Headphones,Electronics,2,208.33,416.66,93.36
+10474,2024-07-01,Emeka Eze,North,Desk Lamp,Furniture,8,36.23,289.84,74.97
+10475,2024-07-02,Femi Eze,East,Noise-Cancelling Headphones,Electronics,3,205.24,615.72,54.43
+10476,2024-07-02,Ngozi Nwosu,East,Laptop Pro 14,Electronics,2,1192.89,2385.78,456.61
+10477,2024-07-02,Kemi Adeyemi,South,Stapler,Office Supplies,1,14.09,14.09,3.81
+10478,2024-07-04,Ngozi Balogun,South,Stapler,Office Supplies,7,13.47,94.29,31.92
+10479,2024-07-04,Kemi Ibrahim,North,Wireless Mouse,Electronics,5,24.64,123.2,19.18
+10480,2024-07-04,Femi Ibrahim,East,Gel Pens (12 pack),Office Supplies,1,9.17,9.17,3.28
+10481,2024-07-04,Tunde Bello,South,USB-C Hub,Electronics,6,47.12,282.72,59.66
+10482,2024-07-05,Chioma Balogun,East,Desk Lamp,Furniture,1,39.37,39.37,9.42
+10483,2024-07-05,Chioma Nwosu,North,Ergonomic Chair,Furniture,3,294.34,883.02,205.35
+10484,2024-07-05,Chioma Bello,North,Laptop Pro 14,Electronics,2,1219.7,2439.4,443.87
+10485,2024-07-05,Zainab Lawal,East,Wireless Mouse,Electronics,2,23.61,47.22,6.29
+10486,2024-07-05,Kemi Lawal,North,Ergonomic Chair,Furniture,1,287.43,287.43,60.38
+10487,2024-07-07,Amara Ibrahim,South,Wireless Mouse,electronics,2,24.13,48.26,6.66
+10488,2024-07-07,Emeka Eze,South,Bookshelf,Furniture,7,138.85,971.95,254.1
+10489,2024-07-07,Ada Ogunleye,South,Gel Pens (12 pack),Office Supplies,1,9.13,9.13,3.08
+10490,2024-07-07,Yusuf Balogun,North,4K Monitor,Electronics,2,350.96,701.92,98.21
+10491,2024-07-08,Tunde Okafor,North,Laptop Pro 14,Electronics,1,1172.95,1172.95,231.01
+10492,2024-07-09,Emeka Okafor,South,4K Monitor,Electronics,2,357.85,715.7,142.54
+10493,2024-07-09,Emeka Okeke,North,Desk Lamp,Furniture,8,37.29,298.32,68.6
+10494,2024-07-09,Zainab Nwosu,West,4K Monitor,Electronics,1,329.3,329.3,68.26
+10495,2024-07-09,Ifeanyi Okeke,North,USB-C Hub,Electronics,1,47.02,47.02,9.59
+10496,2024-07-09,Femi Okafor,North,4K Monitor,Electronics,3,355.55,1066.65,132.91
+10497,2024-07-09,Tunde Nwosu,East,4K Monitor,Electronics,3,336.25,1008.75,182.85
+10498,2024-07-10,Emeka Bello,South,Wireless Mouse,Electronics,8,22.94,183.52,23.48
+10499,2024-07-11,Emeka Nwosu,South,Noise-Cancelling Headphones,Electronics,1,219.0,219.0,42.68
+10500,2024-07-11,Amara Balogun,North,Gel Pens (12 pack),Office Supplies,2,9.75,19.5,6.05
+10501,2024-07-11,Zainab Okeke,East,4K Monitor,Electronics,3,354.29,1062.87,187.29
+10502,2024-07-11,Bola Bello,East,Printer Paper (box),Office Supplies,4,30.08,120.32,36.49
+10503,2024-07-11,Ifeanyi Ibrahim,East,Laptop Pro 14,Electronics,2,1211.09,2422.18,479.59
+10504,2024-07-12,Bola Okafor,East,Standing Desk,Furniture,1,528.64,528.64,128.06
+10505,2024-07-13,Ngozi Eze,East,Wireless Mouse,Electronics,7,22.92,160.44,35.45
+10506,2024-07-13,Bola Ogunleye,East,Stapler,Office Supplies,5,14.29,71.45,22.18
+10507,2024-07-13,Ada Okafor,North,Bookshelf,Furniture,5,136.73,683.65,180.68
+10508,2024-07-14,Ada Balogun,South,Ergonomic Chair,Furniture,2,269.26,538.52,133.74
+10509,2024-07-14,Emeka Okeke,North,Ergonomic Chair,Furniture,3,275.98,827.94,285.51
+10510,2024-07-14,Chioma Adeyemi,South,Gel Pens (12 pack),Office Supplies,2,10.12,20.24,7.44
+10511,2024-07-14,Yusuf Okeke,West,Printer Paper (box),Office Supplies,5,28.86,144.3,41.05
+10512,2024-07-14,Zainab Balogun,South,4K Monitor,Electronics,3,317.73,953.19,170.75
+10513,2024-07-14,Bola Okafor,West,USB-C Hub,Electronics,8,44.87,358.96,77.52
+10514,2024-07-15,Kemi Nwosu,East,Noise-Cancelling Headphones,Electronics,2,195.47,390.94,74.43
+10515,2024-07-15,Chioma Okeke,East,Noise-Cancelling Headphones,Electronics,2,211.18,422.36,78.88
+10516,2024-07-15,Emeka Nwosu,North,Bookshelf,Furniture,6,135.6,813.6,160.18
+10517,2024-07-15,Bola Balogun,South,Noise-Cancelling Headphones,Electronics,1,223.08,223.08,42.05
+10518,2024-07-16,Chioma Bello,North,Noise-Cancelling Headphones,Electronics,1,221.29,221.29,43.92
+10519,2024-07-16,Bola Okafor,East,Wireless Mouse,Electronics,1,22.64,22.64,5.01
+10520,2024-07-16,Chioma Okafor,West,USB-C Hub,Electronics,3,44.13,132.39,26.39
+10521,2024-07-17,Femi Bello,West,Desk Lamp,Furniture,4,36.06,144.24,34.17
+10522,2024-07-17,Amara Lawal,East,Standing Desk,Furniture,1,507.08,507.08,146.97
+10523,2024-07-18,Amara Ibrahim,East,Noise-Cancelling Headphones,Electronics,1,206.03,206.03,25.82
+10524,2024-07-18,Amara Adeyemi,North,Gel Pens (12 pack),Office Supplies,5,9.84,49.2,17.77
+10525,2024-07-19,Emeka Okeke,West,Desk Lamp,Furniture,6,38.81,232.86,46.25
+10526,2024-07-19,Bola Bello,North,Gel Pens (12 pack),Office Supplies,6,9.75,58.5,19.87
+10527,2024-07-19,Zainab Balogun,East,Desk Lamp,Furniture,2,39.31,78.62,20.03
+10528,2024-07-20,Zainab Okafor,South,Printer Paper (box),Office Supplies,1,30.98,30.98,7.71
+10529,2024-07-20,Kemi Lawal,North,Noise-Cancelling Headphones,Electronics,1,223.76,223.76,39.53
+10530,2024-07-20,Bola Ibrahim,South,Laptop Pro 14,Electronics,1,1196.32,1196.32,209.25
+10531,2024-07-20,Yusuf Adeyemi,South,Standing Desk,Furniture,3,490.49,1471.47,352.64
+10532,2024-07-20,Zainab Eze,North,Standing Desk,Furniture,2,496.83,993.66,196.74
+10533,2024-07-20,Kemi Ogunleye,West,Standing Desk,Furniture,3,494.18,1482.54,386.94
+10534,2024-07-21,Kemi Okafor,North,Bookshelf,Furniture,8,136.91,1095.28,236.41
+10535,2024-07-22,Amara Lawal,East,Wireless Mouse,Electronics,1,24.12,24.12,6.66
+10536,2024-07-22,Ifeanyi Adeyemi,East,Laptop Pro 14,Electronics,2,1211.13,2422.26,319.46
+10537,2024-07-23,Kemi Bello,South,Desk Lamp,Furniture,4,39.03,156.12,30.61
+10538,2024-07-23,Ngozi Lawal,West,Printer Paper (box),Office Supplies,2,28.04,56.08,16.09
+10539,2024-07-23,Chioma Okafor,West,Desk Lamp,Furniture,4,35.58,142.32,32.82
+10540,2024-07-23,Amara Ibrahim,East,USB-C Hub,Electronics,7,41.97,293.79,54.36
+10541,2024-07-24,Chioma Okafor,West,Noise-Cancelling Headphones,Electronics,1,205.57,205.57,42.01
+10542,2024-07-24,Ada Okafor,South,Printer Paper (box),Office Supplies,2,27.2,54.4,13.01
+10543,2024-07-24,Ngozi Bello,East,Bookshelf,Furniture,3,136.03,408.09,81.56
+10544,2024-07-24,Femi Eze,East,4K Monitor,Electronics,3,326.39,979.17,180.71
+10545,2024-07-25,Femi Bello,South,Bookshelf,Furniture,7,123.19,862.33,193.69
+10546,2024-07-25,Yusuf Eze,West,Wireless Mouse,Electronics,3,23.23,69.69,10.82
+10547,2024-07-25,Ngozi Adeyemi,North,Wireless Mouse,Electronics,6,24.4,146.4,25.78
+10548,2024-07-26,Zainab Adeyemi,North,Desk Lamp,Furniture,1,36.39,36.39,10.15
+10549,2024-07-26,Chioma Balogun,West,Bookshelf,Furniture,2,124.81,249.62,57.93
+10550,2024-07-26,Zainab Okeke,North,Wireless Mouse,Electronics,3,22.88,68.64,16.4
+10551,2024-07-26,Tunde Adeyemi,West,Stapler,Office Supplies,8,14.71,117.68,35.93
+10552,2024-07-26,Emeka Adeyemi,South,Printer Paper (box),Office Supplies,3,29.04,87.12,26.21
+10553,2024-07-26,Kemi Adeyemi,North,Laptop Pro 14,Electronics,1,1165.02,1165.02,196.21
+10554,2024-07-27,Ngozi Balogun,North,Noise-Cancelling Headphones,Electronics,3,210.99,632.97,141.48
+10555,2024-07-27,Emeka Eze,North,Printer Paper (box),Office Supplies,5,28.32,141.6,52.93
+10556,2024-07-27,Tunde Okafor,North,Desk Lamp,Furniture,5,37.06,185.3,48.3
+10557,2024-07-28,Ifeanyi Eze,East,Printer Paper (box),Office Supplies,6,28.05,168.3,56.66
+10558,2024-07-28,Chioma Lawal,West,USB-C Hub,Electronics,3,42.34,127.02,13.71
+10559,2024-07-28,Amara Okafor,East,Gel Pens (12 pack),Office Supplies,7,9.42,65.94,19.43
+10560,2024-07-28,Kemi Bello,North,Stapler,Office Supplies,3,14.39,43.17,12.11
+10561,2024-07-28,Ada Lawal,East,USB-C Hub,Electronics,1,47.72,47.72,11.86
+10562,2024-07-29,Ngozi Nwosu,East,Ergonomic Chair,Furniture,2,276.69,553.38,84.97
+10563,2024-07-30,Yusuf Ibrahim,West,USB-C Hub,Electronics,7,45.66,319.62,53.53
+10564,2024-07-30,Emeka Nwosu,West,Noise-Cancelling Headphones,Electronics,1,217.84,217.84,28.98
+10565,2024-07-31,Ifeanyi Nwosu,North,Ergonomic Chair,Furniture,1,293.87,293.87,51.92
+10566,2024-08-01,Ifeanyi Lawal,North,USB-C Hub,Electronics,5,45.33,226.65,46.64
+10567,2024-08-01,Zainab Adeyemi,East,Printer Paper (box),Office Supplies,5,29.28,146.4,47.81
+10568,2024-08-01,Yusuf Okeke,East,Stapler,Office Supplies,7,14.56,101.92,32.4
+10569,2024-08-01,Chioma Adeyemi,West,Ergonomic Chair,Furniture,1,296.95,296.95,59.33
+10570,2024-08-01,Tunde Eze,North,Wireless Mouse,Electronics,7,24.46,171.22,40.82
+10571,2024-08-01,Emeka Adeyemi,North,Bookshelf,Furniture,2,139.09,278.18,60.35
+10572,2024-08-02,Tunde Ibrahim,North,USB-C Hub,Electronics,2,43.47,86.94,17.98
+10573,2024-08-02,Zainab Balogun,West,Desk Lamp,Furniture,4,38.41,153.64,35.27
+10574,2024-08-02,Ngozi Adeyemi,South,4K Monitor,Electronics,3,341.26,1023.78,282.04
+10575,2024-08-03,Ngozi Nwosu,South,Noise-Cancelling Headphones,Electronics,1,203.88,203.88,62.39
+10576,2024-08-03,Kemi Ibrahim,South,Noise-Cancelling Headphones,Electronics,2,219.19,438.38,86.08
+10577,2024-08-03,Tunde Bello,South,Stapler,Office Supplies,8,14.6,116.8,35.93
+10578,2024-08-04,Ada Okeke,North,Printer Paper (box),Office Supplies,4,29.17,116.68,33.34
+10579,2024-08-04,Emeka Ogunleye,South,Wireless Mouse,Electronics,1,23.48,23.48,3.82
+10580,2024-08-04,Yusuf Bello,North,Gel Pens (12 pack),Office Supplies,2,9.62,19.24,7.65
+10581,2024-08-04,Ngozi Adeyemi,East,Stapler,Office Supplies,6,14.88,89.28,32.43
+10582,2024-08-04,Tunde Okafor,North,Bookshelf,Furniture,8,122.19,977.52,264.82
+10583,2024-08-05,Emeka Lawal,East,Ergonomic Chair,Furniture,1,282.34,282.34,78.06
+10584,2024-08-05,Ifeanyi Okeke,North,Laptop Pro 14,Electronics,2,1138.86,2277.72,385.02
+10585,2024-08-06,Ngozi Okeke,North,Gel Pens (12 pack),Office Supplies,5,9.96,49.8,14.7
+10586,2024-08-07,Ifeanyi Adeyemi,East,Wireless Mouse,Electronics,8,23.92,191.36,23.46
+10587,2024-08-07,Kemi Ibrahim,North,USB-C Hub,Electronics,7,44.47,311.29,36.39
+10588,2024-08-07,Zainab Eze,East,4K Monitor,Electronics,1,343.63,343.63,71.41
+10589,2024-08-08,Emeka Adeyemi,East,Bookshelf,Furniture,4,125.49,501.96,171.99
+10590,2024-08-08,Kemi Ibrahim,North,Ergonomic Chair,Furniture,2,307.22,614.44,132.65
+10591,2024-08-08,Ngozi Okeke,East,Bookshelf,Furniture,2,126.64,253.28,60.17
+10592,2024-08-09,Chioma Okeke,West,Stapler,Office Supplies,7,14.36,100.52,36.5
+10593,2024-08-09,Ifeanyi Lawal,North,Bookshelf,Furniture,2,121.99,243.98,66.13
+10594,2024-08-09,Bola Okafor,East,Standing Desk,Furniture,2,489.61,979.22,289.54
+10595,2024-08-09,Femi Adeyemi,East,Noise-Cancelling Headphones,Electronics,2,209.03,418.06,75.57
+10596,2024-08-09,Ngozi Bello,South,Ergonomic Chair,Furniture,2,277.42,554.84,144.53
+10597,2024-08-09,Chioma Adeyemi,West,Noise-Cancelling Headphones,Electronics,1,209.21,209.21,24.36
+10598,2024-08-10,Tunde Balogun,North,USB-C Hub,Electronics,1,44.88,44.88,8.63
+10599,2024-08-10,Bola Adeyemi,South,Desk Lamp,Furniture,6,38.92,233.52,46.67
+10600,2024-08-11,Chioma Okeke,East,Printer Paper (box),Office Supplies,5,27.87,139.35,34.94
+10601,2024-08-11,Yusuf Lawal,East,Gel Pens (12 pack),Office Supplies,7,9.31,65.17,19.88
+10602,2024-08-11,Kemi Okafor,North,4K Monitor,Electronics,2,349.99,699.98,134.77
+10603,2024-08-12,Tunde Lawal,West,Stapler,Office Supplies,5,13.16,65.8,19.96
+10604,2024-08-12,Amara Lawal,North,Laptop Pro 14,Electronics,1,1073.89,1073.89,171.57
+10605,2024-08-12,Ngozi Eze,North,Bookshelf,Furniture,6,132.81,796.86,189.43
+10606,2024-08-13,Yusuf Ibrahim,South,4K Monitor,Electronics,3,337.03,1011.09,151.98
+10607,2024-08-13,Kemi Ibrahim,North,Standing Desk,Furniture,2,545.73,1091.46,289.13
+10608,2024-08-14,Ada Lawal,West,Bookshelf,Furniture,6,130.72,784.32,183.02
+10609,2024-08-15,Emeka Okeke,North,Bookshelf,Furniture,7,125.61,879.27,215.71
+10610,2024-08-15,Ada Balogun,East,Desk Lamp,Furniture,2,36.39,72.78,20.63
+10611,2024-08-15,Bola Nwosu,East,Standing Desk,Furniture,2,526.07,1052.14,238.28
+10612,2024-08-16,Ada Nwosu,West,Gel Pens (12 pack),Office Supplies,7,8.92,62.44,18.15
+10613,2024-08-16,Ada Bello,North,Laptop Pro 14,Electronics,2,1071.07,2142.14,567.57
+10614,2024-08-16,Amara Okeke,North,Standing Desk,Furniture,3,484.73,1454.19,249.29
+10615,2024-08-16,Ngozi Bello,North,Standing Desk,Furniture,2,508.59,1017.18,272.07
+10616,2024-08-16,Emeka Adeyemi,North,Ergonomic Chair,Furniture,3,283.23,849.69,177.24
+10617,2024-08-17,Zainab Nwosu,East,Laptop Pro 14,Electronics,3,1107.18,3321.54,765.16
+10618,2024-08-17,Zainab Lawal,North,Desk Lamp,Furniture,3,38.0,114.0,29.38
+10619,2024-08-17,Amara Nwosu,South,4K Monitor,Electronics,3,361.05,1083.15,178.85
+10620,2024-08-17,Ada Okeke,North,Noise-Cancelling Headphones,Electronics,3,212.79,638.37,147.3
+10621,2024-08-17,Zainab Balogun,East,Desk Lamp,Furniture,5,36.78,183.9,40.41
+10622,2024-08-18,Zainab Lawal,South,Wireless Mouse,Electronics,3,25.04,75.12,12.21
+10623,2024-08-18,Femi Adeyemi,East,4K Monitor,Electronics,2,343.48,686.96,146.47
+10624,2024-08-19,Zainab Okeke,North,Standing Desk,Furniture,1,510.6,510.6,135.42
+10625,2024-08-20,Chioma Okeke,West,Noise-Cancelling Headphones,Electronics,2,210.31,420.62,78.89
+10626,2024-08-21,Chioma Ogunleye,East,Standing Desk,Furniture,2,510.1,1020.2,297.42
+10627,2024-08-21,Yusuf Ogunleye,West,4K Monitor,Electronics,3,344.07,1032.21,167.65
+10628,2024-08-21,Emeka Okeke,East,USB-C Hub,Electronics,5,46.21,231.05,55.37
+10629,2024-08-22,Ngozi Nwosu,North,Desk Lamp,Furniture,4,39.9,159.6,29.07
+10630,2024-08-23,Femi Bello,West,4K Monitor,Electronics,3,328.84,986.52,150.89
+10631,2024-08-23,Femi Okafor,West,Bookshelf,Furniture,2,138.68,277.36,62.33
+10632,2024-08-24,Tunde Nwosu,North,USB-C Hub,Electronics,8,46.71,373.68,62.04
+10633,2024-08-24,Amara Adeyemi,South,Gel Pens (12 pack),Office Supplies,7,9.42,65.94,20.46
+10634,2024-08-25,Ada Adeyemi,North,Wireless Mouse,Electronics,2,25.11,50.22,9.0
+10635,2024-08-25,Bola Okeke,North,Bookshelf,Furniture,6,137.31,823.86,251.46
+10636,2024-08-25,Bola Okeke,East,Wireless Mouse,Electronics,5,23.3,116.5,23.67
+10637,2024-08-25,Amara Okeke,West ,USB-C Hub,Electronics,8,41.97,335.76,69.21
+10638,2024-08-25,Yusuf Balogun,North,Stapler,Office Supplies,1,14.95,14.95,4.06
+10639,2024-08-25,Yusuf Adeyemi,North,Ergonomic Chair,Furniture,2,301.93,603.86,112.97
+10640,2024-08-26,Tunde Nwosu,North,USB-C Hub,Electronics,3,43.76,131.28,24.54
+10641,2024-08-26,Kemi Balogun,North,Bookshelf,Furniture,8,122.88,983.04,217.28
+10642,2024-08-26,Ngozi Ogunleye,North,Laptop Pro 14,Electronics,2,1115.63,2231.26,402.04
+10643,2024-08-27,Ada Nwosu,North,USB-C Hub,Electronics,6,47.56,285.36,50.3
+10644,2024-08-27,Bola Ogunleye,North,Desk Lamp,Furniture,7,38.06,266.42,69.0
+10645,2024-08-27,Tunde Ogunleye,North,Printer Paper (box),Office Supplies,2,28.17,56.34,17.98
+10646,2024-08-27,Chioma Adeyemi,South,Stapler,Office Supplies,7,14.05,98.35,32.34
+10647,2024-08-28,Femi Ogunleye,South,Standing Desk,Furniture,2,487.29,974.58,212.6
+10648,2024-08-29,Tunde Lawal,North,USB-C Hub,Electronics,5,42.3,211.5,39.06
+10649,2024-08-29,Kemi Bello,South,Desk Lamp,Furniture,3,38.6,115.8,28.31
+10650,2024-08-29,Ifeanyi Okafor,East,USB-C Hub,Electronics,3,41.95,125.85,27.21
+10651,2024-08-29,Zainab Bello,North,4K Monitor,Electronics,3,339.07,1017.21,278.33
+10652,2024-08-29,Amara Okafor,East,USB-C Hub,Electronics,4,43.62,174.48,24.52
+10653,2024-08-29,Zainab Adeyemi,West,USB-C Hub,Electronics,8,46.21,369.68,36.49
+10654,2024-08-29,Emeka Okeke,North,Printer Paper (box),Office Supplies,7,29.28,204.96,63.79
+10655,2024-08-30,Chioma Nwosu,North,4K Monitor,Electronics,3,348.21,1044.63,187.47
+10656,2024-08-31,Chioma Adeyemi,North,Standing Desk,Furniture,1,518.7,518.7,96.58
+10657,2024-08-31,Bola Bello,West,Standing Desk,Furniture,1,488.7,488.7,111.08
+10658,2024-08-31,Kemi Bello,North,Noise-Cancelling Headphones,Electronics,2,207.43,414.86,84.91
+10659,2024-09-01,Bola Lawal,South,Noise-Cancelling Headphones,Electronics,3,212.61,637.83,117.99
+10660,2024-09-01,Kemi Lawal,North,Desk Lamp,Furniture,5,36.53,182.65,46.67
+10661,2024-09-01,Ngozi Eze,West,Noise-Cancelling Headphones,Electronics,2,223.09,446.18,77.23
+10662,2024-09-03,Zainab Bello,South,USB-C Hub,Electronics,5,47.15,235.75,50.65
+10663,2024-09-05,Kemi Lawal,West,Laptop Pro 14,Electronics,2,1148.92,2297.84,374.72
+10664,2024-09-05,Bola Okeke,North,Laptop Pro 14,Electronics,2,1108.47,2216.94,363.8
+10665,2024-09-05,Ngozi Okeke,West,Noise-Cancelling Headphones,Electronics,3,195.41,586.23,72.22
+10666,2024-09-06,Chioma Ibrahim,South,Ergonomic Chair,Furniture,1,307.98,307.98,56.81
+10667,2024-09-07,Emeka Eze,South,4K Monitor,Electronics,1,319.17,319.17,41.57
+10668,2024-09-07,Zainab Nwosu,South,Bookshelf,Furniture,3,129.9,389.7,101.06
+10669,2024-09-08,Kemi Balogun,North,Noise-Cancelling Headphones,Electronics,2,200.16,400.32,89.74
+10670,2024-09-08,Tunde Ogunleye,East,USB-C Hub,Electronics,1,44.32,44.32,11.13
+10671,2024-09-09,Tunde Ibrahim,East,Noise-Cancelling Headphones,Electronics,1,221.55,221.55,53.3
+10672,2024-09-09,Kemi Eze,East,Laptop Pro 14,Electronics,2,1105.94,2211.88,357.6
+10673,2024-09-09,Yusuf Eze,South,4K Monitor,Electronics,1,355.98,355.98,61.59
+10674,2024-09-10,Bola Ogunleye,East,Ergonomic Chair,Furniture,3,294.82,884.46,247.06
+10675,2024-09-11,Zainab Ogunleye,West,Wireless Mouse,Electronics,7,23.27,162.89,31.9
+10676,2024-09-11,Zainab Okeke,South,4K Monitor,Electronics,3,327.11,981.33,161.1
+10677,2024-09-11,Ngozi Balogun,East,Printer Paper (box),Office Supplies,1,30.39,30.39,9.4
+10678,2024-09-11,Emeka Ogunleye,South,Wireless Mouse,Electronics,3,22.73,68.19,7.3
+10678,2024-09-11,Emeka Ogunleye,South,Wireless Mouse,Electronics,3,22.73,68.19,7.3
+10679,2024-09-11,Chioma Balogun,North,Bookshelf,Furniture,2,134.27,268.54,69.38
+10680,2024-09-12,Tunde Okafor,North,Standing Desk,Furniture,2,514.98,1029.96,207.98
+10681,2024-09-12,Ngozi Eze,East,Ergonomic Chair,Furniture,3,272.19,816.57,153.86
+10682,2024-09-12,Ifeanyi Balogun,East,Laptop Pro 14,Electronics,3,1213.93,3641.79,919.38
+10683,2024-09-12,Tunde Eze,North,Laptop Pro 14,Electronics,1,1120.81,1120.81,163.28
+10684,2024-09-13,Tunde Nwosu,North,Wireless Mouse,Electronics,4,23.69,94.76,16.12
+10685,2024-09-13,Ngozi Bello,East,Ergonomic Chair,Furniture,3,304.88,914.64,196.68
+10686,2024-09-13,Amara Lawal,West,USB-C Hub,Electronics,4,47.03,188.12,25.6
+10687,2024-09-13,Emeka Eze,North,USB-C Hub,Electronics,8,42.62,340.96,62.21
+10688,2024-09-13,Ada Ibrahim,East,Printer Paper (box),Office Supplies,1,27.75,27.75,9.04
+10689,2024-09-13,Ngozi Nwosu,North,Stapler,Office Supplies,8,13.11,104.88,36.6
+10690,2024-09-14,Amara Adeyemi,South,Laptop Pro 14,Electronics,2,1179.64,2359.28,501.03
+10691,2024-09-15,Yusuf Ibrahim,South,Noise-Cancelling Headphones,Electronics,1,202.62,202.62,28.96
+10692,2024-09-15,Emeka Bello,North,Noise-Cancelling Headphones,Electronics,3,222.55,667.65,106.21
+10693,2024-09-16,Ada Okeke,East,Laptop Pro 14,Electronics,2,1074.9,2149.8,387.89
+10694,2024-09-16,Zainab Nwosu,East,Laptop Pro 14,Electronics,2,1198.72,2397.44,457.21
+10695,2024-09-17,Emeka Ogunleye,North,USB-C Hub,Electronics,1,42.39,42.39,6.54
+10696,2024-09-17,Ifeanyi Adeyemi,West,Ergonomic Chair,Furniture,1,282.86,282.86,57.64
+10697,2024-09-17,Yusuf Balogun,South,Bookshelf,Furniture,2,124.95,249.9,57.67
+10698,2024-09-18,Kemi Eze,North,Gel Pens (12 pack),Office Supplies,6,10.11,60.66,20.12
+10699,2024-09-18,Emeka Nwosu,North,Wireless Mouse,Electronics,2,23.41,46.82,9.09
+10700,2024-09-19,Ifeanyi Ogunleye,South,4K Monitor,Electronics,1,318.59,318.59,44.39
+10701,2024-09-19,Chioma Eze,North,USB-C Hub,Electronics,8,45.69,365.52,82.3
+10702,2024-09-19,Bola Ogunleye,North,Standing Desk,Furniture,1,545.23,545.23,116.31
+10703,2024-09-19,Ada Ogunleye,North,Standing Desk,Furniture,2,545.17,1090.34,297.57
+10704,2024-09-20,Ada Balogun,West,Laptop Pro 14,Electronics,3,1143.34,3430.02,680.91
+10705,2024-09-20,Yusuf Balogun,West,Bookshelf,Furniture,4,132.3,529.2,137.4
+10706,2024-09-20,Bola Adeyemi,North,Desk Lamp,Furniture,3,36.85,110.55,27.64
+10707,2024-09-21,Emeka Okafor,South,Stapler,Office Supplies,4,14.08,56.32,19.44
+10708,2024-09-22,Tunde Okeke,North,Stapler,Office Supplies,1,13.54,13.54,3.43
+10709,2024-09-23,Zainab Nwosu,South,Gel Pens (12 pack),Office Supplies,2,9.22,18.44,6.15
+10710,2024-09-23,Chioma Lawal,North,Desk Lamp,Furniture,6,39.8,238.8,55.86
+10711,2024-09-23,Ifeanyi Adeyemi,West,Noise-Cancelling Headphones,Electronics,2,208.71,417.42,106.03
+10712,2024-09-24,Kemi Eze,South,Wireless Mouse,Electronics,7,23.6,165.2,36.79
+10713,2024-09-24,Ngozi Bello,South,Desk Lamp,Furniture,8,38.46,307.68,67.11
+10714,2024-09-24,Zainab Adeyemi,North,Ergonomic Chair,Furniture,3,306.37,919.11,189.58
+10715,2024-09-25,Zainab Nwosu,South,Desk Lamp,Furniture,3,38.43,115.29,30.96
+10716,2024-09-25,Amara Nwosu,South,Noise-Cancelling Headphones,Electronics,1,207.21,207.21,24.2
+10717,2024-09-25,Femi Okeke,East,Desk Lamp,Furniture,5,38.36,191.8,40.16
+10718,2024-09-25,Ada Bello,North,Gel Pens (12 pack),Office Supplies,7,8.86,62.02,19.76
+10719,2024-09-25,Ngozi Lawal,East,Gel Pens (12 pack),Office Supplies,1,9.82,9.82,2.63
+10720,2024-09-25,Zainab Eze,South,Gel Pens (12 pack),Office Supplies,1,9.32,9.32,2.09
+10721,2024-09-26,Ifeanyi Eze,East,Desk Lamp,Furniture,1,37.27,37.27,7.77
+10722,2024-09-26,Tunde Okafor,North,Gel Pens (12 pack),Office Supplies,7,10.06,70.42,26.93
+10723,2024-09-26,Tunde Okafor,East,Bookshelf,Furniture,2,131.86,263.72,54.12
+10724,2024-09-26,Emeka Ibrahim,North,Gel Pens (12 pack),Office Supplies,8,8.99,71.92,23.8
+10725,2024-09-27,Bola Eze,West,Printer Paper (box),Office Supplies,6,30.37,182.22,64.64
+10726,2024-09-28,Femi Eze,North,Standing Desk,Furniture,2,542.47,1084.94,237.67
+10727,2024-09-28,Kemi Bello,North,Desk Lamp,Furniture,8,36.81,294.48,60.37
+10728,2024-09-28,Emeka Bello,North,4K Monitor,Electronics,3,326.07,978.21,201.24
+10729,2024-09-28,Tunde Adeyemi,West ,Noise-Cancelling Headphones,Electronics,1,201.37,201.37,41.78
+10730,2024-09-29,Kemi Okafor,East,USB-C Hub,Electronics,6,44.42,266.52,56.06
+10731,2024-09-29,Zainab Eze,North,Bookshelf,Furniture,7,122.46,857.22,224.62
+10732,2024-09-30,Chioma Okafor,West,Ergonomic Chair,Furniture,3,276.64,829.92,196.49
+10733,2024-09-30,Kemi Ibrahim,North,Noise-Cancelling Headphones,Electronics,1,206.25,206.25,32.98
+10734,2024-09-30,Femi Bello,West,4K Monitor,Electronics,3,336.63,1009.89,167.89
+10735,2024-10-01,Bola Adeyemi,North,Wireless Mouse,Electronics,6,23.27,139.62,29.14
+10736,2024-10-01,Chioma Balogun,West,Stapler,Office Supplies,3,13.67,41.01,12.11
+10737,2024-10-01,Ada Balogun,East,Printer Paper (box),Office Supplies,7,29.11,203.77,66.6
+10738,2024-10-02,Emeka Bello,South,Printer Paper (box),Office Supplies,5,29.61,148.05,51.34
+10739,2024-10-02,Amara Ibrahim,West,Standing Desk,Furniture,3,488.55,1465.65,390.82
+10740,2024-10-03,Ifeanyi Balogun,South,Bookshelf,Furniture,4,128.23,512.92,89.22
+10741,2024-10-03,Tunde Okafor,West,Laptop Pro 14,Electronics,2,1077.24,2154.48,295.33
+10742,2024-10-04,Ada Ogunleye,North,4K Monitor,Electronics,3,356.04,1068.12,192.79
+10743,2024-10-05,Chioma Eze,East,Stapler,Office Supplies,1,14.65,14.65,5.16
+10744,2024-10-05,Ngozi Okafor,North,USB-C Hub,Electronics,8,47.72,381.76,62.13
+10745,2024-10-06,Amara Lawal,North,Laptop Pro 14,Electronics,2,1186.46,2372.92,812.64
+10746,2024-10-06,Bola Bello,East,Laptop Pro 14,Electronics,3,1219.76,3659.28,408.73
+10747,2024-10-07,Kemi Ogunleye,North,Ergonomic Chair,Furniture,1,277.81,277.81,50.55
+10748,2024-10-07,Zainab Nwosu,East,Printer Paper (box),Office Supplies,4,27.59,110.36,32.63
+10749,2024-10-07,Emeka Okafor,South,Bookshelf,Furniture,6,126.88,761.28,221.72
+10750,2024-10-07,Kemi Lawal,North,Bookshelf,Furniture,5,133.74,668.7,119.09
+10751,2024-10-07,Ifeanyi Nwosu,North,Printer Paper (box),Office Supplies,2,27.87,55.74,19.17
+10752,2024-10-08,Femi Bello,South,Gel Pens (12 pack),Office Supplies,1,9.28,9.28,3.21
+10753,2024-10-09,Ifeanyi Nwosu,West,Noise-Cancelling Headphones,Electronics,3,201.04,603.12,101.69
+10754,2024-10-09,Amara Eze,South,Gel Pens (12 pack),Office Supplies,2,9.66,19.32,6.71
+10755,2024-10-09,Femi Bello,East,Printer Paper (box),Office Supplies,4,30.46,121.84,36.28
+10756,2024-10-09,Ada Balogun,South,Wireless Mouse,Electronics,2,22.68,45.36,5.96
+10757,2024-10-09,Ada Okeke,South,Gel Pens (12 pack),Office Supplies,4,9.06,36.24,10.71
+10758,2024-10-10,Emeka Bello,West,Stapler,Office Supplies,7,14.7,102.9,27.96
+10759,2024-10-10,Ifeanyi Adeyemi,East,USB-C Hub,Electronics,6,43.76,262.56,52.27
+10760,2024-10-11,Kemi Nwosu,South,Laptop Pro 14,Electronics,3,1166.14,3498.42,760.16
+10761,2024-10-11,Emeka Ibrahim,East,Stapler,Office Supplies,8,14.81,118.48,40.27
+10762,2024-10-11,Tunde Balogun,North,Stapler,Office Supplies,8,14.53,116.24,35.85
+10763,2024-10-12,Ngozi Okafor,North,USB-C Hub,Electronics,1,44.19,44.19,9.71
+10764,2024-10-12,Emeka Adeyemi,East,4K Monitor,Electronics,1,348.21,348.21,62.82
+10765,2024-10-12,Ngozi Okafor,West,Ergonomic Chair,Furniture,1,275.2,275.2,82.22
+10766,2024-10-12,Emeka Lawal,East,Ergonomic Chair,Furniture,2,277.6,555.2,133.68
+10767,2024-10-13,Emeka Balogun,South,Bookshelf,Furniture,3,132.95,398.85,129.04
+10768,2024-10-13,Ifeanyi Bello,North,Desk Lamp,Furniture,2,37.15,74.3,20.05
+10769,2024-10-13,Zainab Lawal,North,Desk Lamp,Furniture,1,35.43,35.43,7.22
+10770,2024-10-13,Tunde Ibrahim,West,Stapler,Office Supplies,3,13.15,39.45,12.05
+10771,2024-10-14,Zainab Lawal,South,Standing Desk,Furniture,2,538.44,1076.88,221.71
+10772,2024-10-14,Yusuf Ibrahim,West,Printer Paper (box),Office Supplies,6,29.68,178.08,48.25
+10773,2024-10-15,Amara Nwosu,West,4K Monitor,Electronics,3,352.99,1058.97,281.2
+10774,2024-10-15,Ngozi Okafor,West,USB-C Hub,Electronics,2,43.09,86.18,17.67
+10775,2024-10-15,Bola Bello,West,Printer Paper (box),Office Supplies,4,27.62,110.48,27.73
+10776,2024-10-16,Chioma Okeke,North,Stapler,Office Supplies,7,13.84,96.88,35.59
+10777,2024-10-16,Femi Lawal,South,4K Monitor,Electronics,3,348.35,1045.05,286.59
+10778,2024-10-16,Femi Adeyemi,East,USB-C Hub,Electronics,3,44.92,134.76,16.67
+10779,2024-10-17,Tunde Adeyemi,West,Stapler,Office Supplies,1,13.62,13.62,5.13
+10780,2024-10-18,Amara Nwosu,East,Printer Paper (box),Office Supplies,8,27.88,223.04,80.92
+10781,2024-10-18,Yusuf Ibrahim,North,Bookshelf,Furniture,2,134.32,268.64,62.76
+10782,2024-10-18,Amara Ogunleye,West,Laptop Pro 14,Electronics,2,1139.45,2278.9,356.75
+10783,2024-10-19,Yusuf Ibrahim,North,Ergonomic Chair,Furniture,2,305.57,611.14,165.32
+10784,2024-10-20,Bola Lawal,East,Standing Desk,Furniture,1,530.59,530.59,131.14
+10785,2024-10-20,Tunde Nwosu,East,Desk Lamp,Furniture,3,39.34,118.02,36.63
+10786,2024-10-20,Tunde Okafor,West,Noise-Cancelling Headphones,Electronics,3,222.41,667.23,65.56
+10787,2024-10-21,Ngozi Balogun,East,Wireless Mouse,Electronics,8,24.11,192.88,32.1
+10788,2024-10-21,Femi Nwosu,West,Gel Pens (12 pack),Office Supplies,1,8.97,8.97,3.34
+10789,2024-10-21,Ada Adeyemi,South,Printer Paper (box),Office Supplies,5,29.51,147.55,47.35
+10790,2024-10-21,Ada Okeke,West,Stapler,Office Supplies,7,14.63,102.41,37.01
+10791,2024-10-21,Ada Lawal,North,Gel Pens (12 pack),Office Supplies,5,9.69,48.45,14.2
+10792,2024-10-21,Emeka Okafor,North,Desk Lamp,Furniture,2,36.43,72.86,16.17
+10793,2024-10-22,Ifeanyi Nwosu,North,Desk Lamp,Furniture,4,38.61,154.44,46.57
+10794,2024-10-22,Chioma Okafor,North,Bookshelf,Furniture,8,136.76,1094.08,321.76
+10795,2024-10-22,Yusuf Bello,West,Gel Pens (12 pack),Office Supplies,5,9.48,47.4,16.77
+10796,2024-10-23,Ngozi Ibrahim,North,Desk Lamp,Furniture,8,38.19,305.52,79.52
+10797,2024-10-23,Tunde Ogunleye,North,Gel Pens (12 pack),Office Supplies,40,8.85,354.0,70.8
+10798,2024-10-24,Emeka Ibrahim,North,Gel Pens (12 pack),Office Supplies,7,10.16,71.12,20.08
+10799,2024-10-24,Chioma Okafor,North,Printer Paper (box),Office Supplies,7,28.33,198.31,66.32
+10800,2024-10-24,Ngozi Bello,South,Ergonomic Chair,Furniture,2,272.24,544.48,154.97
+10801,2024-10-24,Femi Ogunleye,West,Wireless Mouse,Electronics,4,23.7,94.8,16.12
+10802,2024-10-24,Tunde Adeyemi,North,Noise-Cancelling Headphones,Electronics,1,203.79,203.79,37.3
+10803,2024-10-24,Chioma Okafor,North,USB-C Hub,Electronics,3,43.2,129.6,22.33
+10804,2024-10-26,Amara Adeyemi,South,Wireless Mouse,Electronics,4,25.28,101.12,13.7
+10805,2024-10-27,Kemi Balogun,North,Desk Lamp,Furniture,3,35.69,107.07,33.0
+10806,2024-10-27,Amara Okafor,East,Ergonomic Chair,Furniture,2,302.09,604.18,155.42
+10807,2024-10-27,Ada Ogunleye,North,Noise-Cancelling Headphones,Electronics,3,205.07,615.21,115.96
+10808,2024-10-27,Ada Ibrahim,North,Gel Pens (12 pack),Office Supplies,2,9.15,18.3,6.95
+10809,2024-10-27,Ifeanyi Ibrahim,West,Stapler,Office Supplies,6,14.79,88.74,33.59
+10810,2024-10-27,Emeka Ogunleye,North,Noise-Cancelling Headphones,Electronics,3,215.59,646.77,103.19
+10811,2024-10-28,Chioma Okafor,South,Ergonomic Chair,Furniture,2,272.04,544.08,136.47
+10812,2024-10-28,Ngozi Okafor,East,USB-C Hub,Electronics,1,47.91,47.91,7.28
+10813,2024-10-28,Kemi Okeke,North,4K Monitor,Electronics,1,349.42,349.42,58.74
+10814,2024-10-28,Bola Okafor,South,4K Monitor,Electronics,2,329.36,658.72,121.28
+10815,2024-10-29,Ifeanyi Okafor,East,USB-C Hub,Electronics,6,42.14,252.84,60.73
+10816,2024-10-29,Femi Balogun,South,Gel Pens (12 pack),Office Supplies,8,9.81,78.48,
+10817,2024-10-29,Amara Nwosu,North,Laptop Pro 14,Electronics,2,1081.19,2162.38,434.79
+10818,2024-10-31,Ada Adeyemi,North,Stapler,Office Supplies,7,14.37,100.59,26.45
+10819,2024-10-31,Ada Ogunleye,South,Laptop Pro 14,Electronics,2,1079.31,2158.62,396.49
+10820,2024-10-31,Amara Ibrahim,North,Gel Pens (12 pack),Office Supplies,2,9.63,19.26,7.23
+10821,2024-11-01,Kemi Okeke,South,4K Monitor,Electronics,2,362.02,724.04,187.51
+10822,2024-11-01,Emeka Balogun,North,Laptop Pro 14,Electronics,2,1080.76,2161.52,449.22
+10823,2024-11-01,Chioma Okeke,West,Gel Pens (12 pack),Office Supplies,1,10.11,10.11,2.95
+10824,2024-11-01,Femi Adeyemi,South,Bookshelf,Furniture,3,122.23,366.69,68.94
+10825,2024-11-01,Zainab Okeke,North,Gel Pens (12 pack),Office Supplies,6,9.78,58.68,20.71
+10826,2024-11-02,Kemi Adeyemi,East,Bookshelf,Furniture,1,134.66,134.66,38.78
+10827,2024-11-02,Amara Ibrahim,North,Gel Pens (12 pack),Office Supplies,6,9.06,54.36,16.91
+10828,2024-11-02,Zainab Bello,East,4K Monitor,Electronics,1,344.23,344.23,82.83
+10829,2024-11-02,Tunde Ogunleye,East,Bookshelf,Furniture,6,125.12,750.72,210.93
+10830,2024-11-04,Ifeanyi Bello,West,Ergonomic Chair,Furniture,2,298.32,596.64,184.97
+10831,2024-11-04,Emeka Ogunleye,South,Desk Lamp,Furniture,7,36.77,257.39,71.92
+10832,2024-11-04,Emeka Ogunleye,South,Noise-Cancelling Headphones,Electronics,1,220.99,220.99,41.04
+10833,2024-11-05,Chioma Okeke,South,Noise-Cancelling Headphones,Electronics,3,222.4,667.2,115.09
+10834,2024-11-05,Tunde Ibrahim,West,Noise-Cancelling Headphones,Electronics,2,223.97,447.94,96.44
+10835,2024-11-05,Yusuf Adeyemi,West,Bookshelf,Furniture,7,134.53,941.71,219.97
+10836,2024-11-05,,East,Noise-Cancelling Headphones,Electronics,2,223.08,446.16,78.1
+10837,2024-11-05,Femi Okeke,North,Standing Desk,Furniture,2,488.57,977.14,235.09
+10838,2024-11-05,Ngozi Ogunleye,North,Ergonomic Chair,Furniture,1,307.57,307.57,51.65
+10839,2024-11-05,Yusuf Adeyemi,East,Gel Pens (12 pack),Office Supplies,5,9.95,49.75,12.52
+10840,2024-11-05,Bola Nwosu,North,Laptop Pro 14,Electronics,1,1123.07,1123.07,203.69
+10841,2024-11-05,Bola Okeke,East,Ergonomic Chair,Furniture,3,290.01,870.03,146.15
+10842,2024-11-06,Emeka Okeke,North,4K Monitor,Electronics,3,327.11,981.33,161.54
+10843,2024-11-06,Ngozi Okeke,West,Standing Desk,Furniture,1,484.08,484.08,120.35
+10844,2024-11-06,Ada Lawal,North,Standing Desk,Furniture,1,525.65,525.65,106.12
+10845,2024-11-06,Chioma Ibrahim,North,Noise-Cancelling Headphones,Electronics,3,211.25,633.75,140.15
+10846,2024-11-07,Ada Balogun,East,Bookshelf,Furniture,5,130.48,652.4,179.8
+10847,2024-11-08,Chioma Okeke,North,Ergonomic Chair,Furniture,2,289.61,579.22,143.59
+10848,2024-11-09,Ada Lawal,West,Printer Paper (box),Office Supplies,4,28.35,113.4,42.08
+10849,2024-11-09,Kemi Ogunleye,North,Ergonomic Chair,Furniture,3,284.25,852.75,267.63
+10850,2024-11-10,Yusuf Nwosu,East,Bookshelf,Furniture,8,137.33,1098.64,243.29
+10851,2024-11-11,Tunde Okafor,North,Wireless Mouse,Electronics,8,23.44,187.52,34.42
+10852,2024-11-11,Ada Ibrahim,East,Ergonomic Chair,Furniture,1,296.21,296.21,56.8
+10853,2024-11-12,Yusuf Bello,South,Noise-Cancelling Headphones,Electronics,1,211.66,211.66,35.96
+10854,2024-11-12,Zainab Eze,West,Printer Paper (box),Office Supplies,6,30.42,182.52,49.45
+10855,2024-11-13,Femi Ibrahim,West,Gel Pens (12 pack),Office Supplies,1,9.35,9.35,3.16
+10856,2024-11-13,Amara Lawal,North,Wireless Mouse,Electronics,4,22.33,89.32,14.72
+10857,2024-11-14,Zainab Ogunleye,South,Noise-Cancelling Headphones,Electronics,3,204.31,612.93,131.66
+10858,2024-11-15,Ifeanyi Eze,North,Bookshelf,Furniture,2,138.02,276.04,58.33
+10859,2024-11-15,Emeka Ibrahim,North,Standing Desk,Furniture,2,506.48,1012.96,183.9
+10860,2024-11-17,Ngozi Ogunleye,South,Standing Desk,Furniture,3,530.92,1592.76,347.58
+10861,2024-11-18,Ada Okeke,East,Ergonomic Chair,Furniture,3,298.11,894.33,224.19
+10862,2024-11-18,Tunde Ibrahim,North,Wireless Mouse,Electronics,7,24.49,171.43,23.25
+10863,2024-11-18,Emeka Balogun,North,Laptop Pro 14,Electronics,1,1124.15,1124.15,227.59
+10864,2024-11-18,Ada Adeyemi,South,4K Monitor,Electronics,2,323.24,646.48,105.58
+10865,2024-11-18,Amara Okeke,North,Desk Lamp,Furniture,8,38.56,308.48,96.57
+10866,2024-11-18,Chioma Bello,East,Laptop Pro 14,Electronics,1,1221.99,1221.99,184.75
+10867,2024-11-18,Kemi Okeke,East,Bookshelf,Furniture,8,135.86,1086.88,307.05
+10868,2024-11-19,Yusuf Ibrahim,North,4K Monitor,Electronics,3,362.31,1086.93,174.23
+10869,2024-11-19,Emeka Eze,East,Wireless Mouse,Electronics,5,22.87,114.35,18.69
+10870,2024-11-20,Amara Adeyemi,North,Stapler,Office Supplies,6,13.29,79.74,26.87
+10871,2024-11-20,Emeka Ogunleye,North,Ergonomic Chair,Furniture,3,288.58,865.74,191.7
+10872,2024-11-21,Ngozi Okeke,South,USB-C Hub,Electronics,7,42.59,298.13,39.75
+10873,2024-11-21,Yusuf Ogunleye,East,Bookshelf,Furniture,3,127.61,382.83,102.91
+10874,2024-11-22,Ngozi Okeke,South,Bookshelf,Furniture,7,136.01,952.07,225.24
+10875,2024-11-23,Chioma Nwosu,West,Gel Pens (12 pack),Office Supplies,3,9.88,29.64,7.69
+10876,2024-11-24,Emeka Balogun,North,Wireless Mouse,Electronics,6,25.37,152.22,26.76
+10877,2024-11-25,Ada Okafor,North,Bookshelf,Furniture,7,131.59,921.13,255.25
+10878,2024-11-26,Chioma Ogunleye,East,Bookshelf,Furniture,4,127.73,510.92,127.63
+10879,2024-11-26,Chioma Okeke,North,Gel Pens (12 pack),Office Supplies,4,9.15,36.6,10.93
+10880,2024-11-27,Ngozi Bello,North,Standing Desk,Furniture,1,484.24,484.24,152.73
+10881,2024-11-27,Chioma Okeke,West,Gel Pens (12 pack),Office Supplies,8,9.17,73.36,24.61
+10882,2024-11-27,Bola Lawal,North,Noise-Cancelling Headphones,Electronics,3,207.49,622.47,87.9
+10883,2024-11-28,Ada Eze,South,Desk Lamp,Furniture,4,37.61,150.44,33.29
+10884,2024-11-28,Ngozi Bello,East,Stapler,Office Supplies,1,13.06,13.06,5.22
+10885,2024-11-28,Ada Lawal,South,Wireless Mouse,Electronics,1,22.98,22.98,2.81
+10886,2024-11-28,Amara Okeke,West,Wireless Mouse,Electronics,6,23.59,141.54,27.32
+10887,2024-11-29,Ifeanyi Ogunleye,South,Gel Pens (12 pack),Office Supplies,5,9.79,48.95,19.11
+10888,2024-11-29,Chioma Balogun,West,Laptop Pro 14,Electronics,1,1194.58,1194.58,252.22
+10889,2024-11-29,Yusuf Lawal,East,Desk Lamp,Furniture,1,39.63,39.63,7.72
+10890,2024-11-29,Ngozi Bello,West,Ergonomic Chair,Furniture,1,299.72,299.72,57.98
+10891,2024-11-30,Chioma Nwosu,South,Ergonomic Chair,Furniture,1,301.1,301.1,71.48
+10892,2024-11-30,Emeka Ogunleye,East,Gel Pens (12 pack),Office Supplies,6,9.98,59.88,16.84
+10893,2024-11-30,Kemi Lawal,North,Stapler,Office Supplies,2,14.38,28.76,8.33
+10894,2024-11-30,Femi Okeke,North,Wireless Mouse,Electronics,7,22.93,160.51,26.95
+10895,2024-12-01,Bola Lawal,North,Desk Lamp,Furniture,1,39.95,39.95,10.01
+10896,2024-12-01,Zainab Okafor,East,Stapler,Office Supplies,6,14.8,88.8,27.63
+10897,2024-12-01,Amara Okeke,North,Stapler,Office Supplies,7,13.19,92.33,27.72
+10898,2024-12-02,Amara Eze,North,Noise-Cancelling Headphones,Electronics,3,220.62,661.86,130.04
+10899,2024-12-03,Amara Ibrahim,West,Bookshelf,Furniture,2,130.62,261.24,69.57
+10900,2024-12-03,Ada Ogunleye,North,Standing Desk,Furniture,1,508.81,508.81,137.57
+10901,2024-12-03,Chioma Ibrahim,North,Printer Paper (box),Office Supplies,7,28.73,201.11,67.6
+10902,2024-12-04,Yusuf Eze,North,Laptop Pro 14,Electronics,2,1107.41,2214.82,223.2
+10903,2024-12-04,Ada Eze,West,Desk Lamp,Furniture,4,36.78,147.12,42.09
+10904,2024-12-04,Amara Okeke,West,Bookshelf,Furniture,6,122.4,734.4,153.0
+10905,2024-12-04,Femi Okafor,West,Bookshelf,Furniture,5,130.03,650.15,172.8
+10906,2024-12-05,Tunde Okafor,South,Bookshelf,Furniture,5,134.82,674.1,203.54
+10907,2024-12-06,Ngozi Bello,South,Laptop Pro 14,Electronics,2,1070.55,2141.1,303.26
+10908,2024-12-06,Yusuf Adeyemi,East,Bookshelf,Furniture,7,124.06,868.42,207.67
+10909,2024-12-07,Chioma Adeyemi,East,Bookshelf,Furniture,8,133.36,1066.88,256.68
+10910,2024-12-07,Femi Bello,North,Ergonomic Chair,Furniture,2,298.31,596.62,118.23
+10911,2024-12-07,Ifeanyi Lawal,North,4K Monitor,Electronics,3,335.36,1006.08,184.22
+10912,2024-12-08,Ngozi Okafor,South,Wireless Mouse,Electronics,5,23.81,119.05,24.49
+10913,2024-12-08,Kemi Balogun,South,Desk Lamp,Furniture,4,35.41,141.64,28.27
+10914,2024-12-08,Tunde Balogun,North,Laptop Pro 14,Electronics,2,1190.66,2381.32,490.98
+10915,2024-12-08,Zainab Adeyemi,East,Wireless Mouse,Electronics,7,23.91,167.37,35.93
+10916,2024-12-08,Ifeanyi Okeke,South,Desk Lamp,Furniture,7,35.89,251.23,57.37
+10917,2024-12-09,Tunde Eze,North,Wireless Mouse,Electronics,2,24.65,49.3,7.14
+10918,2024-12-09,Femi Bello,West,USB-C Hub,Electronics,6,44.29,265.74,62.29
+10919,2024-12-10,Femi Ogunleye,North,Noise-Cancelling Headphones,Electronics,2,214.45,428.9,83.19
+10920,2024-12-10,Chioma Balogun,North,Ergonomic Chair,Furniture,1,276.27,276.27,78.94
+10921,2024-12-10,Bola Bello,East,Wireless Mouse,Electronics,3,23.7,71.1,12.43
+10922,2024-12-11,Amara Ibrahim,North,Standing Desk,Furniture,1,553.12,553.12,148.79
+10923,2024-12-11,Tunde Okafor,East,Bookshelf,Furniture,6,132.22,793.32,128.82
+10924,2024-12-11,Bola Okafor,East,Wireless Mouse,Electronics,5,22.98,114.9,18.58
+10925,2024-12-12,Ifeanyi Bello,East,Stapler,Office Supplies,3,13.08,39.24,10.52
+10926,2024-12-12,Ada Eze,North,4K Monitor,Electronics,2,316.3,632.6,97.24
+10927,2024-12-12,Femi Ibrahim,South,Noise-Cancelling Headphones,Electronics,2,196.85,393.7,48.78
+10928,2024-12-13,Kemi Okafor,South,Gel Pens (12 pack),Office Supplies,4,9.35,37.4,10.01
+10929,2024-12-13,Zainab Nwosu,South,Stapler,Office Supplies,3,13.15,39.45,13.17
+10930,2024-12-14,Yusuf Ogunleye,East,4K Monitor,Electronics,2,350.52,701.04,182.18
+10931,2024-12-15,Ngozi Okafor,South,4K Monitor,Electronics,1,328.4,328.4,64.19
+10932,2024-12-16,Ifeanyi Ogunleye,South,Gel Pens (12 pack),Office Supplies,3,9.65,28.95,8.98
+10933,2024-12-17,Ifeanyi Okafor,North,Standing Desk,Furniture,3,493.03,1479.09,427.01
+10934,2024-12-17,Tunde Okeke,East,Laptop Pro 14,Electronics,1,1193.62,1193.62,271.91
+10935,2024-12-17,Ngozi Bello,South,Standing Desk,Furniture,2,540.86,1081.72,248.0
+10935,2024-12-17,Ngozi Bello,South,Standing Desk,Furniture,2,540.86,1081.72,248.0
+10936,2024-12-17,Kemi Adeyemi,East,Noise-Cancelling Headphones,electronics,1,217.67,217.67,35.08
+10937,2024-12-17,Amara Adeyemi,East,USB-C Hub,Electronics,5,47.16,235.8,39.78
+10938,2024-12-17,Yusuf Adeyemi,North,Standing Desk,Furniture,2,527.86,1055.72,273.15
+10939,2024-12-18,Kemi Ogunleye,North,Desk Lamp,Furniture,1,36.45,36.45,11.2
+10940,2024-12-19,Ifeanyi Eze,North,4K Monitor,Electronics,1,339.13,339.13,19.2
+10941,2024-12-19,Kemi Ibrahim,West,4K Monitor,Electronics,2,359.62,719.24,119.8
+10942,2024-12-20,Bola Eze,East,Ergonomic Chair,Furniture,1,278.69,278.69,54.25
+10943,2024-12-20,Bola Lawal,East,Wireless Mouse,Electronics,1,24.09,24.09,5.23
+10944,2024-12-20,Yusuf Balogun,West,USB-C Hub,Electronics,7,45.45,318.15,70.41
+10945,2024-12-20,Yusuf Okafor,East,Stapler,Office Supplies,2,13.54,27.08,10.41
+10946,2024-12-20,Femi Ibrahim,West,Printer Paper (box),Office Supplies,4,30.35,121.4,36.16
+10947,2024-12-21,Emeka Ibrahim,West,Printer Paper (box),Office Supplies,1,28.95,28.95,10.77
+10948,2024-12-21,Femi Okafor,East,Stapler,Office Supplies,6,14.68,88.08,28.48
+10949,2024-12-21,Ada Bello,East,4K Monitor,Electronics,2,352.43,704.86,130.55
+10950,2024-12-21,Amara Balogun,East,Standing Desk,Furniture,1,535.9,535.9,121.05
+10951,2024-12-21,Yusuf Ogunleye,North,4K Monitor,Electronics,3,346.12,1038.36,238.76
+10952,2024-12-21,Amara Balogun,North,Wireless Mouse,Electronics,7,22.7,158.9,35.03
+10953,2024-12-22,Kemi Adeyemi,South,Wireless Mouse,Electronics,8,24.92,199.36,23.59
+10954,2024-12-22,Emeka Ibrahim,North,Bookshelf,Furniture,4,127.98,511.92,112.72
+10955,2024-12-22,Zainab Okeke,West,Wireless Mouse,Electronics,6,22.73,136.38,32.69
+10956,2024-12-23,Ngozi Bello,North,Standing Desk,Furniture,1,505.5,505.5,116.14
+10957,2024-12-23,Ada Okeke,South,Gel Pens (12 pack),Office Supplies,3,9.74,29.22,8.69
+10958,2024-12-24,Bola Balogun,West ,USB-C Hub,Electronics,5,46.37,231.85,41.23
+10959,2024-12-24,Ifeanyi Ogunleye,West,Gel Pens (12 pack),Office Supplies,1,9.1,9.1,3.26
+10960,2024-12-25,Kemi Adeyemi,West,4K Monitor,Electronics,2,351.08,702.16,86.33
+10961,2024-12-25,Yusuf Bello,South,Standing Desk,Furniture,1,512.33,512.33,117.77
+10962,2024-12-26,Ifeanyi Adeyemi,South,Ergonomic Chair,Furniture,3,294.62,883.86,256.93
+10963,2024-12-26,Ada Adeyemi,North,Ergonomic Chair,Furniture,3,307.67,923.01,236.84
+10964,2024-12-27,Ada Nwosu,East,USB-C Hub,Electronics,5,46.19,230.95,28.63
+10965,2024-12-27,Yusuf Balogun,East,Printer Paper (box),Office Supplies,8,28.37,226.96,70.8
+10966,2024-12-28,Zainab Ibrahim,East,Laptop Pro 14,Electronics,2,1167.13,2334.26,532.99
+10967,2024-12-28,Amara Ibrahim,North,Laptop Pro 14,Electronics,1,1158.83,1158.83,241.9
+10968,2024-12-29,Chioma Ogunleye,North,Bookshelf,Furniture,2,136.43,272.86,61.53
+10969,2024-12-29,Tunde Lawal,South,Noise-Cancelling Headphones,Electronics,3,208.03,624.09,134.15
+10970,2024-12-29,Femi Nwosu,East,Noise-Cancelling Headphones,Electronics,2,197.73,395.46,96.87
+10971,2024-12-29,Amara Eze,North,Wireless Mouse,Electronics,1,25.06,25.06,3.49
+10972,2024-12-29,Yusuf Ogunleye,East,4K Monitor,Electronics,2,361.62,723.24,122.0
+10973,2024-12-29,Emeka Okeke,South,Bookshelf,Furniture,7,131.96,923.72,229.77
+10974,2024-12-29,Chioma Ogunleye,North,Printer Paper (box),Office Supplies,5,29.6,148.0,56.64
+10975,2024-12-30,Ifeanyi Eze,North,Bookshelf,Furniture,1,135.82,135.82,22.8
+10976,2024-12-30,Amara Okafor,West,Bookshelf,Furniture,6,122.06,732.36,173.12
+10977,2024-12-30,Chioma Adeyemi,West,Standing Desk,Furniture,3,530.48,1591.44,458.38
+10978,2024-12-31,Chioma Adeyemi,South,Wireless Mouse,Electronics,6,25.52,153.12,15.9
+10979,2025-01-01,Emeka Okafor,North,Ergonomic Chair,Furniture,3,297.09,891.27,177.1
+10980,2025-01-01,Tunde Ibrahim,South,USB-C Hub,Electronics,5,46.36,231.8,43.92
+10981,2025-01-01,Ngozi Ibrahim,East,USB-C Hub,Electronics,3,43.77,131.31,28.1
+10982,2025-01-01,Kemi Bello,North,4K Monitor,Electronics,3,332.73,998.19,193.53
+10983,2025-01-01,Ada Ibrahim,North,Gel Pens (12 pack),Office Supplies,8,9.2,73.6,20.45
+10984,2025-01-02,Tunde Eze,East,Printer Paper (box),Office Supplies,7,30.81,215.67,92.65
+10985,2025-01-03,Ngozi Balogun,West,Stapler,Office Supplies,1,14.27,14.27,5.48
+10986,2025-01-03,Tunde Balogun,East,4K Monitor,Electronics,2,359.0,718.0,131.66
+10987,2025-01-03,Femi Eze,North,Bookshelf,Furniture,8,136.15,1089.2,282.83
+10988,2025-01-03,Ada Ibrahim,East,Printer Paper (box),Office Supplies,5,30.45,152.25,48.67
+10989,2025-01-04,Yusuf Okeke,East,Desk Lamp,Furniture,7,35.98,251.86,60.31
+10990,2025-01-05,Zainab Lawal,North,4K Monitor,Electronics,1,323.84,323.84,42.7
+10991,2025-01-05,Ngozi Balogun,South,Printer Paper (box),Office Supplies,8,29.48,235.84,93.0
+10992,2025-01-06,Femi Balogun,South,Gel Pens (12 pack),Office Supplies,2,9.11,18.22,4.49
+10993,2025-01-06,Yusuf Bello,North,Printer Paper (box),Office Supplies,5,28.25,141.25,44.2
+10994,2025-01-07,Amara Adeyemi,South,Standing Desk,Furniture,2,554.3,1108.6,285.82
+10995,2025-01-07,Tunde Ibrahim,South,Stapler,Office Supplies,2,14.78,29.56,8.3
+10996,2025-01-08,Amara Nwosu,North,Desk Lamp,Furniture,8,36.61,292.88,44.28
+10997,2025-01-08,Ngozi Bello,North,Printer Paper (box),Office Supplies,7,29.47,206.29,70.33
+10998,2025-01-08,Bola Balogun,East,Stapler,Office Supplies,7,14.27,99.89,30.64
+10999,2025-01-09,Yusuf Balogun,North,Gel Pens (12 pack),Office Supplies,8,9.65,77.2,22.38
+11000,2025-01-09,Tunde Okafor,East,USB-C Hub,Electronics,6,45.94,275.64,73.53
+11001,2025-01-09,Emeka Okeke,North,Printer Paper (box),Office Supplies,6,27.1,162.6,49.92
+11002,2025-01-09,Chioma Balogun,East,USB-C Hub,Electronics,2,42.99,85.98,10.04
+11003,2025-01-10,Yusuf Adeyemi,East,Stapler,Office Supplies,6,13.08,78.48,22.72
+11004,2025-01-10,Ada Bello,East,Bookshelf,Furniture,1,125.41,125.41,26.59
+11005,2025-01-10,Chioma Nwosu,East,Noise-Cancelling Headphones,Electronics,2,204.41,408.82,71.6
+11006,2025-01-10,Ifeanyi Ogunleye,South,4K Monitor,Electronics,3,318.29,954.87,111.21
+11007,2025-01-10,Yusuf Lawal,South,Printer Paper (box),Office Supplies,3,29.71,89.13,30.46
+11008,2025-01-11,Tunde Nwosu,West,Standing Desk,Furniture,3,486.41,1459.23,366.05
+11009,2025-01-12,Kemi Eze,North,Stapler,Office Supplies,1,13.31,13.31,3.53
+11010,2025-01-12,Yusuf Bello,East,Noise-Cancelling Headphones,Electronics,3,218.76,656.28,93.26
+11011,2025-01-12,Yusuf Bello,East,Bookshelf,Furniture,4,132.06,528.24,105.51
+11012,2025-01-12,Zainab Okeke,East,Ergonomic Chair,Furniture,1,273.34,273.34,78.49
+11013,2025-01-12,Kemi Nwosu,South,Laptop Pro 14,Electronics,2,1127.91,2255.82,412.21
+11014,2025-01-13,Kemi Okafor,West,Laptop Pro 14,Electronics,2,1228.65,2457.3,594.39
+11015,2025-01-13,Amara Balogun,South,Noise-Cancelling Headphones,Electronics,2,203.12,406.24,62.45
+11016,2025-01-13,Emeka Eze,North,Printer Paper (box),Office Supplies,1,28.32,28.32,9.06
+11017,2025-01-14,Ada Okeke,South,4K Monitor,Electronics,3,337.29,1011.87,241.23
+11018,2025-01-14,Chioma Eze,North,Ergonomic Chair,Furniture,2,296.37,592.74,139.81
+11019,2025-01-14,Kemi Adeyemi,West,Printer Paper (box),Office Supplies,8,29.92,239.36,83.76
+11020,2025-01-14,Ifeanyi Lawal,North,4K Monitor,Electronics,2,340.95,681.9,99.37
+11021,2025-01-15,Ngozi Adeyemi,East,Desk Lamp,Furniture,4,39.02,156.08,41.58
+11022,2025-01-15,Yusuf Lawal,East,Laptop Pro 14,Electronics,2,1126.56,2253.12,443.35
+11023,2025-01-16,Ifeanyi Nwosu,South,Printer Paper (box),Office Supplies,3,30.63,91.89,28.25
+11024,2025-01-16,Yusuf Lawal,West,Stapler,Office Supplies,5,13.44,67.2,22.31
+11025,2025-01-17,Ifeanyi Okafor,North,Stapler,Office Supplies,8,14.01,112.08,32.75
+11026,2025-01-17,Chioma Okafor,West,Noise-Cancelling Headphones,Electronics,3,214.99,644.97,102.32
+11027,2025-01-19,Ada Ibrahim,West,Standing Desk,Furniture,1,510.96,510.96,111.94
+11028,2025-01-19,Amara Adeyemi,North,4K Monitor,Electronics,2,320.32,640.64,133.83
+11029,2025-01-19,Yusuf Lawal,South,Stapler,Office Supplies,5,14.49,72.45,25.0
+11030,2025-01-20,Emeka Bello,East,Wireless Mouse,Electronics,8,24.52,196.16,45.75
+11031,2025-01-20,Ifeanyi Eze,South,Standing Desk,Furniture,3,545.49,1636.47,407.0
+11032,2025-01-21,Kemi Balogun,East,Standing Desk,Furniture,3,510.93,1532.79,401.82
+11033,2025-01-21,Amara Nwosu,East,USB-C Hub,Electronics,4,46.17,184.68,31.22
+11034,2025-01-21,Ngozi Bello,East,Standing Desk,Furniture,3,514.58,1543.74,395.65
+11035,2025-01-21,Amara Adeyemi,West,Gel Pens (12 pack),Office Supplies,7,9.1,63.7,22.21
+11036,2025-01-22,Kemi Adeyemi,North,Stapler,Office Supplies,2,13.18,26.36,8.1
+11037,2025-01-22,Ada Ibrahim,South,Stapler,Office Supplies,3,14.5,43.5,14.14
+11038,2025-01-22,Zainab Ibrahim,West,Noise-Cancelling Headphones,Electronics,1,203.35,203.35,50.36
+11039,2025-01-22,Kemi Ibrahim,West,Laptop Pro 14,Electronics,1,1083.01,1083.01,205.28
+11040,2025-01-22,Zainab Nwosu,West,Wireless Mouse,Electronics,2,23.79,47.58,7.04
+11041,2025-01-22,Chioma Ibrahim,West,Noise-Cancelling Headphones,Electronics,1,204.99,204.99,32.71
+11042,2025-01-23,Ifeanyi Nwosu,West,Printer Paper (box),Office Supplies,7,28.62,200.34,50.74
+11043,2025-01-23,Ngozi Ibrahim,East,Noise-Cancelling Headphones,Electronics,3,220.56,661.68,143.11
+11044,2025-01-23,Kemi Adeyemi,South,USB-C Hub,Electronics,1,44.17,44.17,7.58
+11045,2025-01-23,Yusuf Ibrahim,East,Gel Pens (12 pack),Office Supplies,7,9.98,69.86,24.5
+11046,2025-01-24,Ifeanyi Okafor,West,Standing Desk,Furniture,1,498.29,498.29,82.32
+11047,2025-01-24,,West,Noise-Cancelling Headphones,Electronics,3,210.75,632.25,120.43
+11048,2025-01-24,Femi Eze,East,Bookshelf,Furniture,8,127.6,1020.8,238.19
+11049,2025-01-25,Amara Balogun,East,Gel Pens (12 pack),Office Supplies,4,10.13,40.52,13.16
+11050,2025-01-26,Femi Eze,North,Bookshelf,Furniture,2,134.14,268.28,49.65
+11051,2025-01-26,Amara Balogun,South,Printer Paper (box),Office Supplies,2,27.57,55.14,17.55
+11052,2025-01-26,Ifeanyi Adeyemi,East,4K Monitor,Electronics,3,326.86,980.58,236.04
+11053,2025-01-27,Ada Lawal,West,Ergonomic Chair,Furniture,2,270.71,541.42,139.49
+11054,2025-01-27,Tunde Bello,South,Desk Lamp,Furniture,1,38.66,38.66,7.47
+11055,2025-01-27,Kemi Lawal,North,Noise-Cancelling Headphones,Electronics,3,195.6,586.8,92.82
+11056,2025-01-28,Femi Ibrahim,East,Printer Paper (box),Office Supplies,1,29.0,29.0,9.84
+11057,2025-01-28,Amara Adeyemi,North,Wireless Mouse,Electronics,7,24.45,171.15,21.14
+11058,2025-01-28,Zainab Bello,East,Bookshelf,Furniture,5,128.01,640.05,168.58
+11059,2025-01-28,Bola Ibrahim,East,Standing Desk,Furniture,1,530.06,530.06,85.49
+11060,2025-01-29,Femi Lawal,West,Wireless Mouse,Electronics,1,23.07,23.07,2.36
+11061,2025-01-29,Kemi Adeyemi,East,Wireless Mouse,Electronics,2,23.15,46.3,8.35
+11062,2025-01-30,Kemi Okeke,North,Wireless Mouse,Electronics,7,22.5,157.5,36.56
+11063,2025-01-30,Bola Eze,North,Desk Lamp,Furniture,4,38.6,154.4,36.5
+11064,2025-01-30,Femi Okafor,South,Printer Paper (box),Office Supplies,6,29.33,175.98,54.02
+11065,2025-01-30,Ngozi Nwosu,West,Stapler,Office Supplies,3,13.49,40.47,14.23
+11066,2025-01-31,Femi Okeke,East,Printer Paper (box),Office Supplies,5,29.82,149.1,39.21
+11067,2025-01-31,Amara Balogun,East,Stapler,Office Supplies,3,13.45,40.35,12.96
+11068,2025-01-31,Chioma Okafor,North,Noise-Cancelling Headphones,Electronics,2,205.64,411.28,64.21
+11069,2025-01-31,Zainab Ibrahim,East,Laptop Pro 14,Electronics,2,1225.95,2451.9,229.37
+11070,2025-02-01,Kemi Eze,South,4K Monitor,Electronics,3,344.93,1034.79,239.02
+11071,2025-02-01,Tunde Ogunleye,East,Noise-Cancelling Headphones,Electronics,3,195.74,587.22,110.29
+11072,2025-02-01,Tunde Eze,North,Stapler,Office Supplies,3,13.33,39.99,13.64
+11073,2025-02-01,Zainab Nwosu,East,Laptop Pro 14,Electronics,1,1093.49,1093.49,226.34
+11074,2025-02-02,Amara Lawal,South,Laptop Pro 14,Electronics,2,1155.69,2311.38,340.31
+11075,2025-02-02,Ngozi Bello,South,4K Monitor,Electronics,2,332.93,665.86,120.96
+11076,2025-02-02,Yusuf Okafor,East,Printer Paper (box),Office Supplies,4,28.15,112.6,40.21
+11077,2025-02-03,Tunde Adeyemi,North,4K Monitor,Electronics,3,317.77,953.31,203.25
+11078,2025-02-03,Ngozi Lawal,North,Ergonomic Chair,Furniture,2,270.61,541.22,131.8
+11079,2025-02-03,Emeka Ibrahim,West,Laptop Pro 14,Electronics,1,1172.3,1172.3,219.99
+11080,2025-02-03,Amara Eze,South,Stapler,Office Supplies,3,13.11,39.33,13.73
+11081,2025-02-04,Bola Lawal,East,Ergonomic Chair,Furniture,2,277.53,555.06,105.41
+11082,2025-02-04,Ada Balogun,North,Stapler,Office Supplies,4,13.61,54.44,16.72
+11083,2025-02-04,Ngozi Ogunleye,South,USB-C Hub,Electronics,7,47.88,335.16,49.22
+11084,2025-02-04,Chioma Nwosu,North,Wireless Mouse,Electronics,1,23.05,23.05,4.71
+11085,2025-02-05,Ada Nwosu,North,Gel Pens (12 pack),Office Supplies,5,9.38,46.9,12.47
+11086,2025-02-05,Bola Balogun,North,Laptop Pro 14,Electronics,2,1171.03,2342.06,410.68
+11087,2025-02-06,Amara Eze,West,Noise-Cancelling Headphones,Electronics,3,210.15,630.45,147.4
+11088,2025-02-06,Kemi Okeke,South,Wireless Mouse,Electronics,2,23.78,47.56,7.23
+11089,2025-02-06,Bola Nwosu,East,Printer Paper (box),Office Supplies,6,27.97,167.82,50.4
+11090,2025-02-06,Ifeanyi Adeyemi,North,Ergonomic Chair,Furniture,2,297.4,594.8,151.34
+11091,2025-02-06,Femi Bello,South,Stapler,Office Supplies,4,14.87,59.48,16.51
+11092,2025-02-07,Kemi Okafor,South,Stapler,Office Supplies,5,13.12,65.6,20.9
+11093,2025-02-07,Bola Ibrahim,North,4K Monitor,electronics,2,347.98,695.96,100.51
+11094,2025-02-07,Ada Ogunleye,East,Gel Pens (12 pack),Office Supplies,1,8.98,8.98,2.51
+11095,2025-02-08,Amara Nwosu,North,Printer Paper (box),Office Supplies,6,28.34,170.04,46.05
+11096,2025-02-08,Yusuf Balogun,North,USB-C Hub,Electronics,8,47.17,377.36,46.75
+11097,2025-02-08,Emeka Nwosu,East,Wireless Mouse,Electronics,3,24.42,73.26,10.04
+11098,2025-02-09,Tunde Ogunleye,South,Bookshelf,Furniture,1,124.65,124.65,26.88
+11099,2025-02-09,Chioma Ibrahim,East,Standing Desk,Furniture,1,520.73,520.73,132.35
+11100,2025-02-09,Kemi Bello,North,Stapler,Office Supplies,2,14.32,28.64,8.83
+11101,2025-02-09,Ngozi Nwosu,West,Printer Paper (box),Office Supplies,8,28.34,226.72,70.48
+11102,2025-02-09,Kemi Okafor,South,Desk Lamp,Furniture,7,36.02,252.14,74.72
+11103,2025-02-09,Yusuf Lawal,North,Standing Desk,Furniture,3,540.78,1622.34,403.59
+11104,2025-02-09,Chioma Ogunleye,North,4K Monitor,Electronics,2,348.64,697.28,149.91
+11105,2025-02-10,Emeka Okeke,West,Printer Paper (box),Office Supplies,4,28.2,112.8,42.05
+11106,2025-02-11,Femi Eze,North,USB-C Hub,Electronics,3,47.73,143.19,23.52
+11107,2025-02-12,Ngozi Lawal,North,Desk Lamp,Furniture,2,37.62,75.24,14.1
+11108,2025-02-12,Ada Bello,East,Laptop Pro 14,Electronics,2,1201.03,2402.06,442.77
+11109,2025-02-12,Femi Lawal,North,Bookshelf,Furniture,6,130.54,783.24,265.01
+11110,2025-02-13,Yusuf Adeyemi,West,4K Monitor,Electronics,3,338.55,1015.65,150.44
+11111,2025-02-13,Amara Eze,North,4K Monitor,Electronics,2,340.21,680.42,155.58
+11112,2025-02-13,Tunde Okafor,East,Bookshelf,Furniture,2,130.8,261.6,51.02
+11113,2025-02-15,Kemi Okeke,South,Noise-Cancelling Headphones,Electronics,3,206.96,620.88,120.22
+11114,2025-02-15,Tunde Adeyemi,North,Wireless Mouse,Electronics,2,22.73,45.46,7.89
+11115,2025-02-15,Kemi Balogun,North,4K Monitor,Electronics,1,345.31,345.31,73.69
+11116,2025-02-15,Emeka Adeyemi,East,Standing Desk,Furniture,1,519.65,519.65,99.44
+11117,2025-02-15,Ifeanyi Okafor,East,Standing Desk,Furniture,3,529.07,1587.21,448.72
+11118,2025-02-16,Tunde Eze,South,Desk Lamp,Furniture,5,35.53,177.65,43.5
+11119,2025-02-16,Emeka Lawal,West,Bookshelf,Furniture,5,131.43,657.15,186.43
+11120,2025-02-16,Emeka Nwosu,West,Desk Lamp,Furniture,5,37.88,189.4,41.99
+11121,2025-02-17,Ifeanyi Ogunleye,East,Printer Paper (box),Office Supplies,3,29.26,87.78,23.41
+11122,2025-02-17,Yusuf Balogun,South,Noise-Cancelling Headphones,Electronics,2,200.83,401.66,47.17
+11123,2025-02-17,Tunde Balogun,South,4K Monitor,Electronics,3,362.13,1086.39,180.64
+11124,2025-02-18,Ifeanyi Nwosu,East,Gel Pens (12 pack),Office Supplies,1,9.89,9.89,3.41
+11125,2025-02-18,Ada Lawal,North,Laptop Pro 14,Electronics,3,1208.47,3625.41,657.74
+11126,2025-02-19,Ngozi Okeke,North,4K Monitor,Electronics,2,361.49,722.98,163.54
+11127,2025-02-19,Tunde Bello,North,Bookshelf,Furniture,7,131.03,917.21,217.81
+11128,2025-02-20,Chioma Okeke,North,Stapler,Office Supplies,2,13.5,27.0,8.01
+11129,2025-02-20,Ifeanyi Okafor,South,4K Monitor,Electronics,3,320.1,960.3,132.27
+11130,2025-02-20,Tunde Balogun,North,Laptop Pro 14,Electronics,2,1175.08,2350.16,505.03
+11131,2025-02-21,Zainab Okafor,East,USB-C Hub,Electronics,5,44.62,223.1,29.65
+11132,2025-02-21,Zainab Nwosu,East,Stapler,Office Supplies,3,14.53,43.59,12.4
+11133,2025-02-21,Emeka Okafor,West,4K Monitor,Electronics,2,325.92,651.84,131.0
+11134,2025-02-21,Emeka Adeyemi,East,Desk Lamp,Furniture,2,38.85,77.7,12.84
+11135,2025-02-21,Chioma Okeke,South,Ergonomic Chair,Furniture,2,280.53,561.06,120.44
+11136,2025-02-22,Chioma Okafor,North,USB-C Hub,Electronics,1,45.57,45.57,9.31
+11137,2025-02-22,Tunde Okeke,South,Bookshelf,Furniture,5,136.34,681.7,180.95
+11138,2025-02-22,Tunde Ibrahim,West,Gel Pens (12 pack),Office Supplies,4,9.25,37.0,11.64
+11139,2025-02-22,Amara Bello,East,Laptop Pro 14,Electronics,1,1217.54,1217.54,240.96
+11140,2025-02-22,Ngozi Eze,South,Bookshelf,Furniture,7,130.65,914.55,244.22
+11141,2025-02-23,Ada Nwosu,East,Printer Paper (box),Office Supplies,2,30.94,61.88,22.62
+11142,2025-02-23,Amara Eze,East,Gel Pens (12 pack),Office Supplies,1,9.24,9.24,3.22
+11143,2025-02-24,Emeka Adeyemi,East,Ergonomic Chair,Furniture,2,280.19,560.38,133.92
+11144,2025-02-24,Femi Bello,East,Laptop Pro 14,Electronics,1,1218.42,1218.42,136.05
+11145,2025-02-25,Emeka Balogun,North,Bookshelf,Furniture,3,136.98,410.94,95.35
+11146,2025-02-25,Ada Adeyemi,North,4K Monitor,Electronics,1,352.85,352.85,52.1
+11147,2025-02-25,Emeka Nwosu,North,Desk Lamp,Furniture,1,36.86,36.86,11.54
+11148,2025-02-26,Chioma Bello,North,USB-C Hub,Electronics,4,47.51,190.04,34.3
+11149,2025-02-26,Ada Okeke,East,Laptop Pro 14,Electronics,2,1188.57,2377.14,298.81
+11150,2025-02-26,Bola Ibrahim,East,Ergonomic Chair,Furniture,2,292.87,585.74,126.86
+11151,2025-02-27,Ifeanyi Eze,South,Stapler,Office Supplies,8,14.49,115.92,35.24
+11152,2025-02-27,Kemi Bello,North,Gel Pens (12 pack),Office Supplies,6,9.42,56.52,15.95
+11153,2025-02-27,Zainab Adeyemi,East,Noise-Cancelling Headphones,Electronics,1,209.41,209.41,32.66
+11154,2025-02-28,Ada Ibrahim,East,4K Monitor,Electronics,3,345.25,1035.75,237.59
+11155,2025-02-28,Ngozi Balogun,East,Noise-Cancelling Headphones,Electronics,3,221.41,664.23,82.2
+11156,2025-02-28,Tunde Balogun,North,Noise-Cancelling Headphones,Electronics,3,206.92,620.76,93.83
+11157,2025-03-01,Ngozi Ibrahim,West,Printer Paper (box),Office Supplies,8,27.82,222.56,77.32
+11158,2025-03-01,Bola Nwosu,North,Gel Pens (12 pack),Office Supplies,3,9.2,27.6,10.26
+11159,2025-03-01,Ada Okafor,South,Printer Paper (box),Office Supplies,2,27.17,54.34,14.72
+11160,2025-03-01,Emeka Ogunleye,North,Laptop Pro 14,Electronics,2,1227.89,2455.78,427.6
+11161,2025-03-02,Bola Balogun,East,Bookshelf,Furniture,8,125.93,1007.44,250.83
+11162,2025-03-02,Femi Balogun,East,USB-C Hub,Electronics,6,46.57,279.42,50.77
+11163,2025-03-02,Kemi Ogunleye,South,4K Monitor,Electronics,3,324.51,973.53,171.41
+11164,2025-03-02,Tunde Ibrahim,North,4K Monitor,Electronics,2,344.39,688.78,47.58
+11165,2025-03-03,Yusuf Balogun,East,Ergonomic Chair,Furniture,2,288.62,577.24,151.04
+11166,2025-03-04,Chioma Adeyemi,West,Noise-Cancelling Headphones,Electronics,3,206.25,618.75,118.51
+11167,2025-03-04,Emeka Eze,South,Noise-Cancelling Headphones,Electronics,1,204.79,204.79,37.45
+11168,2025-03-04,Zainab Okafor,West,4K Monitor,Electronics,3,340.48,1021.44,196.44
+11169,2025-03-04,Ada Adeyemi,North,Desk Lamp,Furniture,5,40.48,202.4,45.74
+11170,2025-03-04,Bola Okafor,North,Gel Pens (12 pack),Office Supplies,2,9.75,19.5,6.25
+11171,2025-03-04,Yusuf Lawal,North,Stapler,Office Supplies,2,13.13,26.26,8.07
+11172,2025-03-05,Zainab Bello,South,Wireless Mouse,Electronics,8,25.3,202.4,44.52
+11173,2025-03-05,Emeka Eze,East,Noise-Cancelling Headphones,Electronics,3,222.89,668.67,135.23
+11174,2025-03-05,Tunde Okafor,South,Standing Desk,Furniture,1,488.86,488.86,119.27
+11175,2025-03-05,Ifeanyi Okeke,South,Standing Desk,Furniture,3,549.17,1647.51,428.41
+11176,2025-03-05,Kemi Eze,East,USB-C Hub,Electronics,3,44.03,132.09,24.99
+11177,2025-03-05,Femi Nwosu,West,Wireless Mouse,Electronics,2,22.63,45.26,6.4
+11178,2025-03-06,Tunde Bello,East,Laptop Pro 14,Electronics,1,1089.83,1089.83,191.99
+11179,2025-03-06,Emeka Ibrahim,North,Printer Paper (box),Office Supplies,6,30.07,180.42,56.72
+11180,2025-03-06,Ngozi Lawal,North,Bookshelf,Furniture,4,139.06,556.24,122.3
+11181,2025-03-06,Zainab Ogunleye,South,Gel Pens (12 pack),Office Supplies,7,9.05,63.35,17.35
+11182,2025-03-06,Ngozi Ogunleye,North,Laptop Pro 14,Electronics,2,1193.51,2387.02,417.14
+11183,2025-03-07,Tunde Eze,West,Stapler,Office Supplies,6,14.06,84.36,31.22
+11184,2025-03-07,Zainab Bello,South,Standing Desk,Furniture,2,522.25,1044.5,192.5
+11185,2025-03-07,Yusuf Eze,South,Standing Desk,Furniture,1,540.57,540.57,135.9
+11186,2025-03-08,Yusuf Balogun,East,USB-C Hub,Electronics,6,46.34,278.04,45.32
+11187,2025-03-08,Ngozi Ogunleye,West,Ergonomic Chair,Furniture,1,278.58,278.58,73.52
+11188,2025-03-09,Bola Ibrahim,North,Desk Lamp,Furniture,6,39.89,239.34,36.62
+11189,2025-03-09,Yusuf Eze,South,Bookshelf,Furniture,8,125.25,1002.0,299.96
+11190,2025-03-09,Bola Lawal,East,Ergonomic Chair,Furniture,1,269.46,269.46,66.52
+11191,2025-03-09,Kemi Okeke,East,Ergonomic Chair,Furniture,3,285.54,856.62,202.82
+11192,2025-03-09,Ada Lawal,North,4K Monitor,Electronics,2,333.74,667.48,148.84
+11193,2025-03-10,Tunde Lawal,North,Bookshelf,Furniture,1,125.99,125.99,27.16
+11194,2025-03-10,Tunde Nwosu,East,Bookshelf,Furniture,1,132.62,132.62,26.37
+11195,2025-03-11,Tunde Ibrahim,West,Desk Lamp,Furniture,7,38.87,272.09,79.4
+11196,2025-03-11,Emeka Balogun,West,USB-C Hub,Electronics,2,43.57,87.14,14.24
+11197,2025-03-11,Kemi Balogun,East,Ergonomic Chair,Furniture,2,289.83,579.66,111.49
+11198,2025-03-11,Amara Adeyemi,North,Standing Desk,Furniture,2,505.33,1010.66,224.99
+11199,2025-03-11,Tunde Okeke,West,Laptop Pro 14,Electronics,3,1115.71,3347.13,573.42
+11200,2025-03-12,Kemi Ogunleye,East,Bookshelf,Furniture,4,132.83,531.32,154.62
+11201,2025-03-12,Ada Ibrahim,East,Printer Paper (box),Office Supplies,6,31.03,186.18,50.85
+11202,2025-03-12,Emeka Bello,East,Standing Desk,Furniture,2,505.66,1011.32,243.67
+11203,2025-03-12,Chioma Ibrahim,North,Stapler,Office Supplies,3,14.17,42.51,14.35
+11204,2025-03-13,Kemi Okafor,West,Standing Desk,Furniture,1,548.54,548.54,91.18
+11205,2025-03-13,Kemi Ogunleye,North,Stapler,Office Supplies,3,13.57,40.71,14.01
+11206,2025-03-13,Emeka Nwosu,North,Ergonomic Chair,Furniture,2,290.48,580.96,139.41
+11207,2025-03-14,Chioma Nwosu,North,Ergonomic Chair,Furniture,3,270.35,811.05,210.99
+11208,2025-03-15,Amara Eze,West,Gel Pens (12 pack),Office Supplies,8,9.31,74.48,26.65
+11209,2025-03-15,Femi Eze,North,Wireless Mouse,Electronics,7,24.1,168.7,33.24
+11210,2025-03-16,Kemi Ogunleye,North,Desk Lamp,Furniture,1,36.06,36.06,8.54
+11211,2025-03-17,Ifeanyi Nwosu,East,4K Monitor,Electronics,3,355.16,1065.48,198.41
+11212,2025-03-17,Chioma Bello,East,USB-C Hub,Electronics,4,47.5,190.0,29.92
+11213,2025-03-18,Emeka Adeyemi,South,Noise-Cancelling Headphones,Electronics,1,206.6,206.6,38.27
+11214,2025-03-18,Emeka Bello,East,Laptop Pro 14,Electronics,3,1116.2,3348.6,666.54
+11215,2025-03-18,Amara Nwosu,North,Desk Lamp,Furniture,4,40.1,160.4,42.9
+11216,2025-03-18,Kemi Lawal,South,Laptop Pro 14,Electronics,1,1160.04,1160.04,188.47
+11217,2025-03-19,Ifeanyi Ibrahim,North,Laptop Pro 14,Electronics,1,1084.58,1084.58,202.37
+11218,2025-03-19,Emeka Eze,South,Noise-Cancelling Headphones,Electronics,1,205.42,205.42,39.59
+11219,2025-03-19,Yusuf Bello,West,Desk Lamp,Furniture,6,36.04,216.24,45.9
+11220,2025-03-19,Ngozi Eze,South,Noise-Cancelling Headphones,Electronics,3,195.82,587.46,57.28
+11221,2025-03-19,Ifeanyi Nwosu,East,Wireless Mouse,Electronics,5,24.48,122.4,16.53
+11222,2025-03-20,Kemi Ibrahim,South,Noise-Cancelling Headphones,Electronics,1,206.69,206.69,29.26
+11223,2025-03-20,Bola Ibrahim,West,Printer Paper (box),Office Supplies,5,30.95,154.75,59.04
+11224,2025-03-20,Amara Ibrahim,West,Laptop Pro 14,Electronics,3,1151.67,3455.01,806.59
+11225,2025-03-20,Bola Balogun,East,Wireless Mouse,Electronics,1,23.35,23.35,3.25
+11226,2025-03-21,Chioma Adeyemi,East,Laptop Pro 14,Electronics,2,1219.07,2438.14,365.98
+11227,2025-03-22,Yusuf Okeke,North,4K Monitor,Electronics,1,322.93,322.93,47.34
+11228,2025-03-22,Chioma Ibrahim,East,Stapler,Office Supplies,2,13.4,26.8,9.26
+11229,2025-03-22,Bola Lawal,West,Stapler,Office Supplies,5,14.78,73.9,24.12
+11230,2025-03-22,Bola Nwosu,South,USB-C Hub,Electronics,3,41.99,125.97,21.66
+11231,2025-03-23,Tunde Eze,South,Wireless Mouse,Electronics,6,22.4,134.4,23.91
+11232,2025-03-23,Ngozi Okeke,South,Ergonomic Chair,Furniture,1,307.77,307.77,73.77
+11233,2025-03-24,Ifeanyi Ogunleye,West,Printer Paper (box),Office Supplies,2,29.99,59.98,17.64
+11234,2025-03-24,Femi Eze,North,Gel Pens (12 pack),Office Supplies,5,8.94,44.7,13.82
+11235,2025-03-24,Ada Lawal,West,Noise-Cancelling Headphones,Electronics,1,211.49,211.49,42.61
+11236,2025-03-24,Kemi Adeyemi,North,Laptop Pro 14,Electronics,1,1092.53,1092.53,152.25
+11237,2025-03-24,Emeka Balogun,North,Wireless Mouse,Electronics,6,22.34,134.04,20.4
+11238,2025-03-24,Ifeanyi Eze,West,Bookshelf,Furniture,2,129.46,258.92,56.52
+11239,2025-03-24,Zainab Nwosu,North,USB-C Hub,Electronics,6,46.34,278.04,48.76
+11240,2025-03-25,Zainab Okeke,East,Printer Paper (box),Office Supplies,5,30.05,150.25,45.21
+11241,2025-03-26,Bola Bello,East,4K Monitor,Electronics,3,334.38,1003.14,177.46
+11242,2025-03-26,Zainab Adeyemi,West,Printer Paper (box),Office Supplies,6,28.44,170.64,48.28
+11243,2025-03-26,Kemi Ogunleye,East,4K Monitor,Electronics,1,341.18,341.18,68.71
+11244,2025-03-26,Chioma Balogun,West,Bookshelf,Furniture,8,121.33,970.64,202.1
+11245,2025-03-26,Amara Okeke,East,Ergonomic Chair,Furniture,1,272.46,272.46,74.55
+11246,2025-03-27,Zainab Adeyemi,East,Stapler,Office Supplies,1,13.37,13.37,3.81
+11247,2025-03-27,Femi Nwosu,North,4K Monitor,Electronics,1,334.39,334.39,77.64
+11248,2025-03-28,Emeka Balogun,North,Printer Paper (box),Office Supplies,4,28.04,112.16,36.31
+11249,2025-03-28,Amara Lawal,South,Gel Pens (12 pack),Office Supplies,5,9.88,49.4,10.87
+11250,2025-03-28,Emeka Okafor,South,4K Monitor,Electronics,2,335.96,671.92,94.45
+11251,2025-03-29,Zainab Okeke,East,Laptop Pro 14,Electronics,3,1079.65,3238.95,648.7
+11252,2025-03-29,Ifeanyi Lawal,North,4K Monitor,Electronics,1,362.88,362.88,82.86
+11253,2025-03-30,Bola Eze,North,Desk Lamp,Furniture,3,40.53,121.59,36.6
+11254,2025-03-30,Emeka Eze,East,Gel Pens (12 pack),Office Supplies,7,9.93,69.51,18.26
+11255,2025-03-30,Zainab Balogun,North,Bookshelf,Furniture,4,136.07,544.28,135.71
+11256,2025-03-30,Emeka Eze,South,Ergonomic Chair,Furniture,1,282.39,282.39,79.12
+11257,2025-03-30,Emeka Nwosu,East,4K Monitor,Electronics,1,331.03,331.03,66.42
+11258,2025-03-30,Chioma Okeke,North,Wireless Mouse,Electronics,8,22.89,183.12,37.88
+11259,2025-03-31,Emeka Balogun,North,Printer Paper (box),Office Supplies,5,28.38,141.9,51.1
+11260,2025-03-31,Tunde Nwosu,East,Stapler,Office Supplies,3,14.81,44.43,13.26
+11261,2025-04-01,Zainab Eze,East,Wireless Mouse,Electronics,4,25.58,102.32,20.25
+11262,2025-04-01,Bola Okeke,South,Bookshelf,Furniture,3,129.64,388.92,112.24
+11263,2025-04-01,Bola Okafor,West,Bookshelf,Furniture,1,130.08,130.08,28.91
+11264,2025-04-01,Kemi Nwosu,West,Laptop Pro 14,Electronics,3,1175.87,3527.61,430.17
+11265,2025-04-02,Amara Lawal,West,USB-C Hub,Electronics,6,45.57,273.42,32.01
+11266,2025-04-04,Emeka Lawal,South,Laptop Pro 14,Electronics,1,1141.31,1141.31,295.19
+11267,2025-04-04,Ngozi Okafor,South,Standing Desk,Furniture,1,545.55,545.55,110.81
+11268,2025-04-04,Zainab Balogun,North,Noise-Cancelling Headphones,Electronics,2,213.08,426.16,67.14
+11269,2025-04-04,Chioma Eze,West,Gel Pens (12 pack),Office Supplies,2,10.03,20.06,6.73
+11270,2025-04-05,Amara Ogunleye,North,Wireless Mouse,Electronics,2,23.47,46.94,7.28
+11271,2025-04-05,Chioma Eze,East,Wireless Mouse,Electronics,1,23.85,23.85,4.77
+11272,2025-04-05,Tunde Bello,West,Bookshelf,Furniture,6,133.5,801.0,153.88
+11273,2025-04-05,Amara Bello,East,Bookshelf,Furniture,6,138.41,830.46,201.94
+11274,2025-04-06,Kemi Adeyemi,North,Wireless Mouse,Electronics,2,23.37,46.74,10.5
+11275,2025-04-06,Bola Lawal,South,Printer Paper (box),Office Supplies,6,28.16,168.96,54.48
+11276,2025-04-06,Chioma Lawal,South,USB-C Hub,Electronics,1,43.23,43.23,10.72
+11277,2025-04-07,Emeka Adeyemi,East,Laptop Pro 14,Electronics,2,1079.39,2158.78,391.09
+11278,2025-04-07,Ifeanyi Eze,West,Laptop Pro 14,Electronics,2,1186.81,2373.62,446.68
+11279,2025-04-07,Chioma Adeyemi,North,Ergonomic Chair,Furniture,1,300.32,300.32,81.62
+11280,2025-04-07,Chioma Lawal,East,Ergonomic Chair,Furniture,1,305.34,305.34,60.29
+11281,2025-04-07,Amara Nwosu,North,4K Monitor,Electronics,3,349.14,1047.42,198.31
+11282,2025-04-08,Tunde Lawal,North,Wireless Mouse,Electronics,4,25.46,101.84,14.85
+11283,2025-04-08,Ada Nwosu,East,Noise-Cancelling Headphones,Electronics,1,201.65,201.65,35.99
+11284,2025-04-09,Ada Adeyemi,East,Stapler,Office Supplies,4,14.58,58.32,18.67
+11285,2025-04-09,Zainab Okafor,West,Ergonomic Chair,Furniture,1,297.43,297.43,73.43
+11286,2025-04-09,Ifeanyi Adeyemi,East,Wireless Mouse,Electronics,5,24.07,120.35,19.18
+11287,2025-04-09,Yusuf Eze,West,USB-C Hub,Electronics,8,47.98,383.84,39.69
+11288,2025-04-09,Yusuf Balogun,North,Laptop Pro 14,Electronics,2,1180.44,2360.88,412.82
+11289,2025-04-09,Femi Okafor,West,Printer Paper (box),Office Supplies,1,28.52,28.52,11.26
+11290,2025-04-09,Zainab Okafor,East,Desk Lamp,Furniture,1,39.7,39.7,9.17
+11291,2025-04-09,Ngozi Nwosu,West,Noise-Cancelling Headphones,Electronics,3,207.37,622.11,135.6
+11292,2025-04-10,Amara Balogun,East,Standing Desk,Furniture,1,537.95,537.95,140.61
+11293,2025-04-10,Zainab Ibrahim,East,Noise-Cancelling Headphones,Electronics,2,213.48,426.96,83.81
+11294,2025-04-10,Ada Okeke,West,4K Monitor,Electronics,3,352.35,1057.05,168.88
+11295,2025-04-10,Bola Okafor,East,Bookshelf,Furniture,8,133.1,1064.8,251.64
+11296,2025-04-11,Emeka Lawal,East,Gel Pens (12 pack),Office Supplies,5,9.36,46.8,13.15
+11297,2025-04-12,Yusuf Adeyemi,North,Standing Desk,Furniture,2,548.21,1096.42,255.61
+11298,2025-04-12,Ada Balogun,West,Noise-Cancelling Headphones,Electronics,2,214.28,428.56,93.54
+11299,2025-04-13,Emeka Ogunleye,West,Bookshelf,Furniture,6,137.44,824.64,271.27
+11300,2025-04-13,Amara Bello,South,Laptop Pro 14,Electronics,1,1137.14,1137.14,275.61
+11301,2025-04-13,Yusuf Okeke,South,Bookshelf,Furniture,4,131.71,526.84,133.28
+11302,2025-04-14,Tunde Ibrahim,North,Ergonomic Chair,Furniture,1,307.84,307.84,70.72
+11303,2025-04-14,Ifeanyi Eze,West,4K Monitor,Electronics,2,330.97,661.94,123.61
+11304,2025-04-14,Ngozi Eze,South,Desk Lamp,Furniture,8,36.22,289.76,70.39
+11305,2025-04-14,Yusuf Ogunleye,West,Gel Pens (12 pack),Office Supplies,2,10.07,20.14,5.93
+11306,2025-04-14,Ngozi Nwosu,West,USB-C Hub,Electronics,7,45.3,317.1,62.56
+11307,2025-04-15,Kemi Eze,North,Printer Paper (box),Office Supplies,5,27.57,137.85,44.11
+11308,2025-04-15,,North,Ergonomic Chair,Furniture,3,308.04,924.12,135.92
+11309,2025-04-15,Ifeanyi Ibrahim,East,Stapler,Office Supplies,1,13.19,13.19,4.02
+11310,2025-04-15,Kemi Lawal,North,Standing Desk,Furniture,1,483.97,483.97,107.17
+11311,2025-04-15,Tunde Adeyemi,North,Standing Desk,Furniture,1,503.72,503.72,131.87
+11312,2025-04-16,Tunde Eze,North,Printer Paper (box),Office Supplies,2,30.1,60.2,19.57
+11313,2025-04-16,Ngozi Ibrahim,North,USB-C Hub,Electronics,5,44.72,223.6,36.65
+11314,2025-04-16,Kemi Eze,South,Wireless Mouse,Electronics,1,22.63,22.63,5.13
+11315,2025-04-17,Ifeanyi Okeke,West,4K Monitor,Electronics,3,360.12,1080.36,191.12
+11316,2025-04-18,Bola Okafor,East,USB-C Hub,Electronics,3,44.43,133.29,31.39
+11317,2025-04-19,Zainab Ibrahim,North,Noise-Cancelling Headphones,Electronics,3,206.63,619.89,138.06
+11318,2025-04-19,Zainab Eze,West,4K Monitor,Electronics,3,332.2,996.6,216.25
+11319,2025-04-19,Ifeanyi Okafor,North,Desk Lamp,Furniture,7,36.7,256.9,72.59
+11320,2025-04-19,Ifeanyi Adeyemi,North,Laptop Pro 14,Electronics,1,1102.68,1102.68,195.21
+11321,2025-04-19,Bola Bello,North,Ergonomic Chair,Furniture,3,297.94,893.82,232.64
+11322,2025-04-20,Kemi Balogun,West,Printer Paper (box),Office Supplies,1,27.29,27.29,9.28
+11323,2025-04-20,Zainab Balogun,South,4K Monitor,Electronics,2,341.9,683.8,155.18
+11324,2025-04-20,Amara Bello,East,Wireless Mouse,Electronics,8,23.82,190.56,30.83
+11325,2025-04-20,Ifeanyi Ibrahim,North,Gel Pens (12 pack),Office Supplies,6,9.69,58.14,21.5
+11326,2025-04-21,Ada Eze,North,Stapler,Office Supplies,3,13.55,40.65,11.51
+11327,2025-04-21,Zainab Ogunleye,South,4K Monitor,Electronics,1,345.97,345.97,64.27
+11328,2025-04-21,Ngozi Nwosu,North,Wireless Mouse,Electronics,3,23.63,70.89,11.02
+11329,2025-04-21,Bola Ibrahim,North,Desk Lamp,Furniture,7,40.17,281.19,89.77
+11330,2025-04-21,Zainab Ogunleye,East,USB-C Hub,Electronics,3,44.11,132.33,18.03
+11331,2025-04-21,Chioma Bello,East,4K Monitor,Electronics,1,321.57,321.57,53.98
+11332,2025-04-22,Chioma Okafor,West,Desk Lamp,Furniture,3,40.65,121.95,37.5
+11333,2025-04-22,Emeka Ogunleye,South,USB-C Hub,Electronics,3,42.11,126.33,15.55
+11334,2025-04-23,Amara Eze,West,Wireless Mouse,Electronics,1,24.09,24.09,3.75
+11335,2025-04-23,Amara Nwosu,East,Wireless Mouse,Electronics,1,25.03,25.03,4.78
+11336,2025-04-23,Yusuf Balogun,West,Ergonomic Chair,Furniture,3,285.49,856.47,180.79
+11337,2025-04-23,Bola Bello,North,USB-C Hub,Electronics,7,44.61,312.27,69.48
+11338,2025-04-24,Tunde Lawal,North,USB-C Hub,Electronics,2,44.62,89.24,19.23
+11339,2025-04-24,Zainab Lawal,West,Printer Paper (box),Office Supplies,3,30.04,90.12,29.43
+11340,2025-04-24,Chioma Okafor,North,Gel Pens (12 pack),Office Supplies,3,10.03,30.09,8.71
+11341,2025-04-24,Tunde Lawal,North,Printer Paper (box),Office Supplies,1,30.89,30.89,10.83
+11342,2025-04-24,Ifeanyi Adeyemi,East,Standing Desk,Furniture,3,522.94,1568.82,334.85
+11343,2025-04-25,Ada Okafor,West,4K Monitor,Electronics,2,319.38,638.76,140.66
+11344,2025-04-25,Amara Bello,North,4K Monitor,Electronics,3,331.09,993.27,145.21
+11345,2025-04-25,Ngozi Ogunleye,South,USB-C Hub,Electronics,8,43.2,345.6,54.92
+11346,2025-04-25,Ada Bello,North,4K Monitor,Electronics,2,358.36,716.72,149.2
+11347,2025-04-26,Ngozi Lawal,North,Standing Desk,Furniture,3,547.42,1642.26,288.97
+11348,2025-04-26,Emeka Okafor,South,4K Monitor,Electronics,2,327.55,655.1,123.79
+11349,2025-04-26,Chioma Ogunleye,South,Stapler,Office Supplies,6,14.86,89.16,26.04
+11350,2025-04-26,Femi Eze,North,Gel Pens (12 pack),Office Supplies,4,10.09,40.36,12.5
+11351,2025-04-27,Ifeanyi Eze,North,Wireless Mouse,Electronics,8,24.74,197.92,45.53
+11352,2025-04-27,Emeka Nwosu,South,Stapler,Office Supplies,7,13.29,93.03,37.57
+11353,2025-04-28,Zainab Ogunleye,North,Ergonomic Chair,Furniture,3,284.07,852.21,198.74
+11354,2025-04-28,Emeka Lawal,North,Noise-Cancelling Headphones,Electronics,3,219.53,658.59,129.27
+11355,2025-04-28,,North,Gel Pens (12 pack),Office Supplies,8,9.57,76.56,23.73
+11356,2025-04-29,Chioma Ibrahim,West,Gel Pens (12 pack),Office Supplies,3,10.03,30.09,8.11
+11357,2025-04-29,Zainab Bello,North,Wireless Mouse,Electronics,4,25.61,102.44,21.73
+11358,2025-04-29,Femi Nwosu,North,Stapler,Office Supplies,3,13.43,40.29,12.29
+11359,2025-04-30,Ngozi Balogun,West,Standing Desk,Furniture,3,489.84,1469.52,274.15
+11360,2025-05-01,Ngozi Adeyemi,East,Noise-Cancelling Headphones,Electronics,3,203.41,610.23,105.82
+11361,2025-05-01,Kemi Bello,North,Noise-Cancelling Headphones,Electronics,1,200.73,200.73,29.97
+11362,2025-05-02,Yusuf Okafor,North,4K Monitor,Electronics,1,352.2,352.2,84.45
+11363,2025-05-02,Ada Bello,West,Standing Desk,Furniture,2,548.44,1096.88,258.56
+11364,2025-05-03,Kemi Ogunleye,East,Printer Paper (box),Office Supplies,3,30.17,90.51,27.56
+11365,2025-05-03,Tunde Lawal,South,Ergonomic Chair,Furniture,3,274.11,822.33,121.38
+11366,2025-05-03,Ngozi Ogunleye,North,4K Monitor,Electronics,3,348.79,1046.37,186.19
+11367,2025-05-04,Emeka Bello,South,USB-C Hub,Electronics,4,46.84,187.36,37.64
+11368,2025-05-04,Ifeanyi Okeke,North,Noise-Cancelling Headphones,Electronics,1,204.99,204.99,24.37
+11369,2025-05-04,Ngozi Nwosu,North,Printer Paper (box),Office Supplies,1,27.06,27.06,8.27
+11370,2025-05-04,Emeka Ibrahim,South,4K Monitor,Electronics,3,316.29,948.87,151.51
+11371,2025-05-04,Yusuf Balogun,South,Standing Desk,Furniture,3,511.34,1534.02,289.28
+11372,2025-05-04,Ngozi Adeyemi,North,Gel Pens (12 pack),Office Supplies,4,9.04,36.16,13.29
+11373,2025-05-05,Ngozi Ogunleye,East,USB-C Hub,Electronics,1,42.56,42.56,6.72
+11374,2025-05-05,Yusuf Eze,South,Laptop Pro 14,Electronics,2,1088.74,2177.48,448.64
+11375,2025-05-05,Yusuf Adeyemi,East,Laptop Pro 14,Electronics,1,1108.29,1108.29,296.37
+11376,2025-05-05,Ifeanyi Adeyemi,South,USB-C Hub,Electronics,3,47.62,142.86,36.5
+11377,2025-05-06,Ada Eze,North,Printer Paper (box),Office Supplies,4,29.31,117.24,34.37
+11378,2025-05-06,Tunde Nwosu,North,Ergonomic Chair,Furniture,1,296.86,296.86,69.68
+11379,2025-05-06,Bola Eze,East,Ergonomic Chair,Furniture,1,270.13,270.13,50.75
+11380,2025-05-07,Emeka Bello,South,Bookshelf,Furniture,2,128.63,257.26,47.23
+11381,2025-05-07,Zainab Ogunleye,North,4K Monitor,Electronics,1,320.66,320.66,81.95
+11382,2025-05-07,Ifeanyi Bello,East,Gel Pens (12 pack),Office Supplies,7,9.78,68.46,21.46
+11383,2025-05-07,Kemi Okeke,East,Standing Desk,Furniture,3,549.9,1649.7,331.23
+11384,2025-05-07,Bola Ibrahim,East,4K Monitor,Electronics,2,332.38,664.76,117.23
+11385,2025-05-08,Kemi Ibrahim,North,Laptop Pro 14,Electronics,1,1125.25,1125.25,173.21
+11386,2025-05-08,Femi Okafor,West,Gel Pens (12 pack),Office Supplies,8,9.85,78.8,29.0
+11387,2025-05-08,Zainab Ogunleye,East,4K Monitor,Electronics,2,358.13,716.26,95.07
+11388,2025-05-09,Ifeanyi Eze,South,Laptop Pro 14,Electronics,1,1199.26,1199.26,278.67
+11389,2025-05-09,Ifeanyi Ogunleye,East,Ergonomic Chair,Furniture,2,291.36,582.72,153.4
+11390,2025-05-09,Yusuf Okeke,West,Wireless Mouse,Electronics,6,25.44,152.64,31.98
+11391,2025-05-10,Yusuf Okeke,South,USB-C Hub,Electronics,6,44.81,268.86,57.08
+11392,2025-05-10,Yusuf Ogunleye,South,Laptop Pro 14,Electronics,3,1072.59,3217.77,585.22
+11393,2025-05-10,Ada Balogun,North,Noise-Cancelling Headphones,Electronics,1,205.31,205.31,29.71
+11394,2025-05-10,Ada Ogunleye,East,Noise-Cancelling Headphones,Electronics,1,196.26,196.26,18.88
+11395,2025-05-11,Bola Okeke,South,4K Monitor,Electronics,3,337.14,1011.42,168.34
+11396,2025-05-11,Ifeanyi Ogunleye,North,4K Monitor,Electronics,3,347.92,1043.76,131.51
+11397,2025-05-11,Femi Nwosu,South,Bookshelf,Furniture,1,129.3,129.3,31.13
+11398,2025-05-11,Bola Bello,West,Ergonomic Chair,Furniture,3,281.64,844.92,245.95
+11399,2025-05-11,Zainab Ibrahim,South,4K Monitor,Electronics,2,318.81,637.62,103.92
+11400,2025-05-11,Ngozi Bello,West,Ergonomic Chair,Furniture,2,272.03,544.06,144.75
+11401,2025-05-12,Ada Balogun,South,4K Monitor,Electronics,2,321.43,642.86,108.29
+11402,2025-05-12,Chioma Eze,North,Printer Paper (box),Office Supplies,1,30.76,30.76,9.24
+11403,2025-05-12,Emeka Adeyemi,North,4K Monitor,Electronics,2,335.95,671.9,100.07
+11404,2025-05-12,Ada Nwosu,South,4K Monitor,Electronics,3,353.1,1059.3,212.96
+11405,2025-05-12,Emeka Lawal,West,Printer Paper (box),Office Supplies,1,27.44,27.44,8.96
+11406,2025-05-12,Zainab Eze,East,Wireless Mouse,Electronics,6,22.73,136.38,27.58
+11407,2025-05-12,Emeka Balogun,West,Standing Desk,Furniture,1,534.71,534.71,122.64
+11408,2025-05-13,Emeka Ibrahim,East,Standing Desk,Furniture,1,530.04,530.04,147.81
+11409,2025-05-13,Ngozi Bello,North,Printer Paper (box),Office Supplies,1,27.02,27.02,8.17
+11410,2025-05-13,Emeka Bello,East,4K Monitor,Electronics,3,331.5,994.5,191.03
+11411,2025-05-13,Femi Okafor,South,Bookshelf,Furniture,4,136.46,545.84,92.84
+11412,2025-05-13,Ada Okeke,North,USB-C Hub,Electronics,5,41.93,209.65,9.65
+11413,2025-05-13,Ngozi Lawal,East,Printer Paper (box),Office Supplies,1,27.21,27.21,8.19
+11414,2025-05-14,Femi Lawal,South,Gel Pens (12 pack),Office Supplies,6,10.07,60.42,19.99
+11415,2025-05-14,Ifeanyi Adeyemi,South,Ergonomic Chair,Furniture,3,283.59,850.77,179.08
+11416,2025-05-14,Femi Okeke,East,Standing Desk,Furniture,2,552.25,1104.5,227.61
+11417,2025-05-14,Femi Lawal,West,Printer Paper (box),Office Supplies,7,29.4,205.8,76.88
+11418,2025-05-14,Tunde Ogunleye,North,Laptop Pro 14,Electronics,3,1229.26,3687.78,753.16
+11419,2025-05-14,Tunde Okafor,North,Gel Pens (12 pack),Office Supplies,4,9.55,38.2,12.0
+11420,2025-05-15,Tunde Bello,East,USB-C Hub,Electronics,4,45.78,183.12,43.99
+11421,2025-05-16,Kemi Okafor,North,Ergonomic Chair,Furniture,1,276.35,276.35,52.85
+11422,2025-05-16,Bola Okeke,East,Gel Pens (12 pack),Office Supplies,4,9.01,36.04,13.63
+11423,2025-05-16,Femi Nwosu,North,Bookshelf,Furniture,2,133.57,267.14,75.38
+11424,2025-05-16,Amara Ogunleye,West,Laptop Pro 14,Electronics,2,1087.23,2174.46,147.9
+11425,2025-05-16,Femi Balogun,North,Gel Pens (12 pack),Office Supplies,8,9.09,72.72,22.42
+11426,2025-05-16,Kemi Okeke,South,Gel Pens (12 pack),Office Supplies,1,10.13,10.13,3.48
+11427,2025-05-17,Bola Ogunleye,West,Wireless Mouse,Electronics,2,22.78,45.56,9.04
+11428,2025-05-17,,South,Gel Pens (12 pack),Office Supplies,8,9.8,78.4,28.95
+11429,2025-05-17,Tunde Nwosu,South,Gel Pens (12 pack),Office Supplies,6,9.06,54.36,23.52
+11430,2025-05-17,Kemi Ogunleye,East,Laptop Pro 14,Electronics,2,1098.92,2197.84,319.9
+11431,2025-05-18,Ifeanyi Ogunleye,North,Wireless Mouse,Electronics,2,25.44,50.88,6.89
+11432,2025-05-18,Yusuf Eze,East,USB-C Hub,Electronics,3,44.87,134.61,20.42
+11433,2025-05-18,Ngozi Balogun,North,USB-C Hub,Electronics,3,42.05,126.15,21.63
+11434,2025-05-18,Bola Lawal,West,Printer Paper (box),Office Supplies,2,28.41,56.82,18.92
+11435,2025-05-18,Ngozi Balogun,South,Wireless Mouse,Electronics,6,25.59,153.54,18.93
+11436,2025-05-18,Femi Lawal,East,USB-C Hub,electronics,7,42.38,296.66,12.22
+11437,2025-05-19,Kemi Ogunleye,North,Printer Paper (box),Office Supplies,1,30.41,30.41,9.54
+11438,2025-05-19,Bola Okeke,North,Bookshelf,Furniture,1,124.24,124.24,23.22
+11439,2025-05-19,Tunde Nwosu,West,Wireless Mouse,Electronics,3,25.15,75.45,16.38
+11440,2025-05-19,Yusuf Lawal,East,Ergonomic Chair,Furniture,2,271.18,542.36,160.37
+11441,2025-05-19,Yusuf Balogun,East,Ergonomic Chair,Furniture,2,299.25,598.5,164.79
+11442,2025-05-19,Yusuf Ibrahim,West,Laptop Pro 14,Electronics,3,1204.02,3612.06,580.67
+11443,2025-05-20,Yusuf Lawal,North,Noise-Cancelling Headphones,Electronics,1,222.29,222.29,38.61
+11444,2025-05-20,Ngozi Ibrahim,East,Wireless Mouse,Electronics,4,24.94,99.76,17.07
+11445,2025-05-21,Femi Bello,West,Noise-Cancelling Headphones,Electronics,3,210.39,631.17,117.18
+11446,2025-05-21,Emeka Lawal,North,Bookshelf,Furniture,7,138.09,966.63,129.49
+11447,2025-05-21,Kemi Adeyemi,North,4K Monitor,Electronics,1,340.33,340.33,76.57
+11448,2025-05-21,Zainab Eze,West,Bookshelf,Furniture,7,128.54,899.78,193.79
+11449,2025-05-22,Kemi Okafor,West,Noise-Cancelling Headphones,Electronics,1,206.08,206.08,30.69
+11450,2025-05-22,Emeka Nwosu,West,Standing Desk,Furniture,1,494.97,494.97,114.97
+11451,2025-05-22,Chioma Ibrahim,West,Printer Paper (box),Office Supplies,4,29.43,117.72,37.84
+11452,2025-05-22,Chioma Ibrahim,North,Gel Pens (12 pack),Office Supplies,8,9.29,74.32,21.7
+11453,2025-05-23,Amara Okeke,South,4K Monitor,Electronics,1,349.6,349.6,64.89
+11454,2025-05-23,Amara Nwosu,North,Standing Desk,Furniture,2,531.02,1062.04,248.71
+11455,2025-05-24,Ngozi Adeyemi,South,Standing Desk,Furniture,1,529.84,529.84,109.11
+11456,2025-05-24,Kemi Ogunleye,North,Ergonomic Chair,Furniture,2,280.76,561.52,159.57
+11457,2025-05-25,Amara Adeyemi,North,Laptop Pro 14,Electronics,1,1121.52,1121.52,184.96
+11458,2025-05-25,Zainab Ogunleye,West,Noise-Cancelling Headphones,Electronics,2,222.45,444.9,66.37
+11459,2025-05-26,Yusuf Bello,West,Gel Pens (12 pack),Office Supplies,6,10.03,60.18,23.2
+11460,2025-05-26,Ada Balogun,North,Standing Desk,Furniture,1,549.31,549.31,143.65
+11461,2025-05-26,Chioma Ogunleye,West,USB-C Hub,Electronics,3,42.73,128.19,22.03
+11462,2025-05-26,Ngozi Ogunleye,South,4K Monitor,Electronics,2,346.72,693.44,127.99
+11463,2025-05-27,Chioma Ogunleye,West,Bookshelf,Furniture,1,135.66,135.66,30.26
+11464,2025-05-27,Bola Okeke,South,USB-C Hub,Electronics,5,42.52,212.6,36.95
+11465,2025-05-27,Amara Okafor,North,Gel Pens (12 pack),Office Supplies,5,9.91,49.55,18.34
+11466,2025-05-28,Tunde Ibrahim,North,Laptop Pro 14,Electronics,3,1126.8,3380.4,595.67
+11467,2025-05-28,Femi Bello,West,Printer Paper (box),Office Supplies,1,29.94,29.94,10.0
+11468,2025-05-28,Amara Ogunleye,South,4K Monitor,Electronics,3,336.23,1008.69,236.67
+11469,2025-05-28,Femi Bello,East,4K Monitor,Electronics,1,354.77,354.77,78.85
+11470,2025-05-28,Amara Bello,South,4K Monitor,Electronics,3,341.77,1025.31,162.32
+11471,2025-05-29,Ngozi Lawal,North,Noise-Cancelling Headphones,Electronics,2,222.69,445.38,88.47
+11472,2025-05-29,Chioma Ogunleye,West,Bookshelf,Furniture,2,128.0,256.0,70.12
+11473,2025-05-29,Amara Balogun,East,Laptop Pro 14,Electronics,3,1091.43,3274.29,582.37
+11474,2025-05-29,Bola Adeyemi,South,Noise-Cancelling Headphones,Electronics,3,211.2,633.6,82.78
+11475,2025-05-29,,West,Noise-Cancelling Headphones,Electronics,2,206.72,413.44,60.68
+11476,2025-05-30,Femi Ibrahim,North,Standing Desk,Furniture,1,489.03,489.03,155.93
+11477,2025-05-30,Zainab Adeyemi,West,4K Monitor,Electronics,1,343.35,343.35,73.45
+11478,2025-05-30,Emeka Eze,East,USB-C Hub,Electronics,5,43.13,215.65,33.22
+11479,2025-05-30,Ada Ibrahim,East,Printer Paper (box),Office Supplies,2,28.97,57.94,19.53
+11480,2025-05-31,Bola Okeke,East,USB-C Hub,Electronics,8,42.34,338.72,86.9
+11481,2025-05-31,Chioma Okeke,South,Bookshelf,Furniture,7,121.65,851.55,192.41
+11482,2025-05-31,Emeka Bello,South,Ergonomic Chair,Furniture,1,282.87,282.87,69.33
+11483,2025-05-31,Chioma Balogun,East,Standing Desk,Furniture,1,506.61,506.61,145.31
+11484,2025-05-31,Ada Lawal,West,USB-C Hub,Electronics,7,45.12,315.84,80.7
+11485,2025-06-01,Ngozi Ogunleye,North,Laptop Pro 14,Electronics,1,1075.15,1075.15,140.97
+11486,2025-06-01,Chioma Eze,South,Gel Pens (12 pack),Office Supplies,6,10.12,60.72,20.08
+11487,2025-06-02,Bola Adeyemi,South,Laptop Pro 14,Electronics,3,1100.31,3300.93,643.61
+11488,2025-06-02,Emeka Bello,North,4K Monitor,Electronics,3,324.68,974.04,148.87
+11489,2025-06-02,Tunde Bello,West,Bookshelf,Furniture,1,136.22,136.22,28.54
+11490,2025-06-02,Femi Ibrahim,North,4K Monitor,Electronics,3,344.64,1033.92,209.97
+11491,2025-06-03,Femi Adeyemi,North,Laptop Pro 14,Electronics,2,1121.73,2243.46,430.22
+11492,2025-06-03,Ngozi Balogun,East,USB-C Hub,Electronics,3,46.23,138.69,16.54
+11493,2025-06-03,Emeka Ogunleye,West,Laptop Pro 14,Electronics,1,1187.98,1187.98,293.85
+11494,2025-06-03,Kemi Okafor,North,4K Monitor,Electronics,3,318.83,956.49,158.54
+11495,2025-06-03,Ngozi Nwosu,South,USB-C Hub,Electronics,8,43.76,350.08,59.68
+11496,2025-06-03,Ifeanyi Nwosu,North,Bookshelf,Furniture,2,135.47,270.94,86.29
+11497,2025-06-04,Femi Eze,South,Wireless Mouse,Electronics,6,22.51,135.06,26.3
+11498,2025-06-05,Chioma Adeyemi,East,USB-C Hub,Electronics,2,42.01,84.02,15.71
+11499,2025-06-05,Emeka Okafor,South,Bookshelf,Furniture,7,138.0,966.0,283.97
+11500,2025-06-06,Zainab Ogunleye,South,Ergonomic Chair,Furniture,1,305.69,305.69,74.99
+11501,2025-06-06,Ngozi Adeyemi,East,Laptop Pro 14,Electronics,3,1113.02,3339.06,447.67
+11502,2025-06-07,Bola Okeke,South,Printer Paper (box),Office Supplies,3,27.92,83.76,26.77
+11503,2025-06-07,Chioma Lawal,North,Printer Paper (box),Office Supplies,6,29.03,174.18,60.15
+11504,2025-06-07,Chioma Balogun,East,Wireless Mouse,Electronics,8,23.78,190.24,35.81
+11505,2025-06-08,Kemi Bello,North,Bookshelf,Furniture,4,121.25,485.0,167.48
+11506,2025-06-08,Chioma Nwosu,East,Noise-Cancelling Headphones,Electronics,3,212.7,638.1,137.93
+11507,2025-06-08,Amara Adeyemi,East,Bookshelf,Furniture,1,136.15,136.15,33.32
+11508,2025-06-08,Zainab Okeke,North,USB-C Hub,Electronics,8,42.45,339.6,83.53
+11509,2025-06-08,Tunde Okafor,East,Printer Paper (box),Office Supplies,1,29.8,29.8,11.07
+11510,2025-06-09,Yusuf Okeke,North,Printer Paper (box),Office Supplies,3,30.41,91.23,26.58
+11511,2025-06-10,Ada Eze,South,Printer Paper (box),Office Supplies,5,30.09,150.45,48.06
+11512,2025-06-10,Emeka Nwosu,North,USB-C Hub,Electronics,5,44.85,224.25,40.34
+11513,2025-06-10,Yusuf Eze,North,Laptop Pro 14,Electronics,1,1100.17,1100.17,271.92
+11514,2025-06-11,Ifeanyi Ogunleye,South,Standing Desk,Furniture,1,538.57,538.57,133.69
+11515,2025-06-11,Zainab Balogun,East,Noise-Cancelling Headphones,Electronics,2,202.26,404.52,71.38
+11516,2025-06-11,,North,4K Monitor,Electronics,2,317.88,635.76,99.53
+11517,2025-06-11,Chioma Nwosu,West,4K Monitor,Electronics,1,350.38,350.38,58.97
+11518,2025-06-12,Bola Nwosu,North,4K Monitor,Electronics,1,353.85,353.85,71.19
+11519,2025-06-12,Ifeanyi Ibrahim,East,Bookshelf,Furniture,6,129.54,777.24,175.88
+11520,2025-06-12,Femi Nwosu,North,Ergonomic Chair,Furniture,2,293.28,586.56,114.51
+11521,2025-06-12,Amara Bello,East,Standing Desk,Furniture,3,540.3,1620.9,427.06
+11522,2025-06-12,Femi Okafor,West,4K Monitor,Electronics,1,319.99,319.99,61.62
+11523,2025-06-13,Ifeanyi Nwosu,East,Wireless Mouse,Electronics,4,23.03,92.12,8.8
+11524,2025-06-13,Emeka Nwosu,West,Bookshelf,Furniture,3,124.95,374.85,102.57
+11525,2025-06-13,Chioma Nwosu,South,USB-C Hub,Electronics,2,45.05,90.1,18.47
+11526,2025-06-13,Chioma Okeke,North,Bookshelf,Furniture,8,129.06,1032.48,240.59
+11527,2025-06-14,Tunde Eze,North,4K Monitor,Electronics,1,341.54,341.54,68.55
+11528,2025-06-14,Yusuf Balogun,North,Wireless Mouse,Electronics,2,22.79,45.58,8.0
+11529,2025-06-14,Amara Balogun,South,Desk Lamp,Furniture,6,38.09,228.54,77.48
+11530,2025-06-14,Emeka Okeke,East,Laptop Pro 14,Electronics,3,1146.68,3440.04,799.99
+11531,2025-06-14,Ada Nwosu,West,USB-C Hub,Electronics,4,42.78,171.12,43.04
+11532,2025-06-14,Yusuf Lawal,West,Laptop Pro 14,Electronics,3,1115.29,3345.87,628.8
+11533,2025-06-15,Tunde Balogun,North,Noise-Cancelling Headphones,Electronics,1,223.75,223.75,59.28
+11534,2025-06-15,Ifeanyi Eze,South,Wireless Mouse,Electronics,3,25.39,76.17,13.17
+11535,2025-06-15,Ngozi Ogunleye,West,Ergonomic Chair,Furniture,1,304.77,304.77,63.12
+11536,2025-06-15,Kemi Adeyemi,East,Standing Desk,Furniture,3,532.46,1597.38,407.71
+11537,2025-06-15,Emeka Balogun,West,Standing Desk,Furniture,3,502.76,1508.28,320.04
+11538,2025-06-15,Ada Okafor,West,Noise-Cancelling Headphones,Electronics,3,212.91,638.73,153.18
+11539,2025-06-16,Zainab Lawal,South,Laptop Pro 14,Electronics,3,1194.77,3584.31,927.81
+11540,2025-06-16,Zainab Adeyemi,North,4K Monitor,Electronics,2,347.36,694.72,139.72
+11541,2025-06-16,Femi Bello,West,Wireless Mouse,Electronics,7,25.29,177.03,42.46
+11542,2025-06-16,Yusuf Okeke,North,4K Monitor,Electronics,1,332.82,332.82,52.39
+11543,2025-06-16,Bola Ibrahim,East,USB-C Hub,Electronics,5,45.5,227.5,27.79
+11544,2025-06-16,Ifeanyi Lawal,North,4K Monitor,Electronics,1,327.69,327.69,38.82
+11545,2025-06-17,Yusuf Nwosu,East,USB-C Hub,Electronics,1,47.99,47.99,8.82
+11546,2025-06-17,Tunde Eze,South,4K Monitor,Electronics,3,346.3,1038.9,236.49
+11547,2025-06-17,Bola Ibrahim,North,Bookshelf,Furniture,7,135.08,945.56,186.71
+11548,2025-06-18,Yusuf Okeke,South,Bookshelf,Furniture,6,123.11,738.66,211.45
+11549,2025-06-18,Bola Balogun,South,Ergonomic Chair,Furniture,3,269.87,809.61,256.21
+11550,2025-06-18,Ifeanyi Adeyemi,West,Bookshelf,Furniture,8,138.63,1109.04,314.84
+11551,2025-06-18,Amara Balogun,East,Noise-Cancelling Headphones,Electronics,3,202.53,607.59,106.81
+11552,2025-06-18,Bola Okafor,North,Gel Pens (12 pack),Office Supplies,8,10.1,80.8,28.51
+11553,2025-06-19,Tunde Nwosu,North,Gel Pens (12 pack),Office Supplies,5,9.23,46.15,13.28
+11554,2025-06-19,Yusuf Okeke,South,USB-C Hub,Electronics,8,45.07,360.56,72.72
+11555,2025-06-19,Ifeanyi Bello,South,USB-C Hub,Electronics,6,43.91,263.46,48.18
+11556,2025-06-20,Bola Bello,East,Gel Pens (12 pack),Office Supplies,6,10.09,60.54,20.34
+11557,2025-06-20,Chioma Lawal,North,USB-C Hub,Electronics,3,45.57,136.71,28.49
+11558,2025-06-20,Yusuf Bello,North,Printer Paper (box),Office Supplies,5,28.34,141.7,44.4
+11559,2025-06-20,Bola Ibrahim,South,4K Monitor,Electronics,3,317.15,951.45,133.12
+11560,2025-06-20,Zainab Eze,North,Printer Paper (box),Office Supplies,5,30.77,153.85,58.99
+11561,2025-06-20,Kemi Eze,West,Printer Paper (box),Office Supplies,2,27.97,55.94,18.96
+11562,2025-06-20,Ifeanyi Bello,South,Printer Paper (box),Office Supplies,2,28.98,57.96,15.09
+11563,2025-06-21,Emeka Okafor,East,Wireless Mouse,Electronics,7,22.87,160.09,28.16
+11564,2025-06-22,Femi Balogun,East,Printer Paper (box),Office Supplies,5,30.8,154.0,52.76
+11565,2025-06-23,Ngozi Balogun,East,Standing Desk,Furniture,2,523.0,1046.0,257.29
+11566,2025-06-23,Yusuf Okeke,North,Ergonomic Chair,Furniture,3,297.47,892.41,168.45
+11567,2025-06-23,Ada Okeke,South,Wireless Mouse,Electronics,7,25.01,175.07,32.4
+11568,2025-06-23,Emeka Okafor,South,Standing Desk,Furniture,1,549.97,549.97,123.65
+11569,2025-06-23,Femi Ogunleye,South,Ergonomic Chair,Furniture,1,308.49,308.49,69.03
+11570,2025-06-24,Ngozi Adeyemi,South,Standing Desk,Furniture,1,546.32,546.32,100.72
+11571,2025-06-24,Ada Eze,West,4K Monitor,Electronics,2,350.09,700.18,93.88
+11572,2025-06-25,Tunde Ogunleye,West,Gel Pens (12 pack),Office Supplies,2,8.9,17.8,5.79
+11573,2025-06-25,Kemi Balogun,East,Noise-Cancelling Headphones,Electronics,3,210.74,632.22,119.15
+11574,2025-06-25,Chioma Adeyemi,South,Noise-Cancelling Headphones,Electronics,2,206.6,413.2,77.08
+11575,2025-06-25,Zainab Okafor,North,Bookshelf,Furniture,5,136.0,680.0,191.44
+11576,2025-06-25,Kemi Lawal,North,Standing Desk,Furniture,1,540.66,540.66,120.27
+11577,2025-06-26,Kemi Adeyemi,West,Wireless Mouse,Electronics,8,24.04,192.32,25.61
+11578,2025-06-26,Zainab Nwosu,East,Ergonomic Chair,Furniture,1,301.71,301.71,67.63
+11579,2025-06-27,Tunde Eze,West,Noise-Cancelling Headphones,Electronics,1,217.2,217.2,18.3
+11580,2025-06-27,Tunde Eze,North,Gel Pens (12 pack),Office Supplies,1,9.19,9.19,3.11
+11581,2025-06-27,Kemi Okafor,East,Printer Paper (box),Office Supplies,1,30.83,30.83,6.21
+11582,2025-06-27,Kemi Adeyemi,North,Ergonomic Chair,Furniture,1,307.13,307.13,102.12
+11583,2025-06-27,Tunde Balogun,West,Desk Lamp,Furniture,6,38.27,229.62,60.51
+11584,2025-06-28,Bola Ogunleye,North,Gel Pens (12 pack),Office Supplies,2,9.22,18.44,5.5
+11585,2025-06-29,Femi Balogun,East,4K Monitor,Electronics,3,320.01,960.03,184.85
+11586,2025-06-29,Kemi Ibrahim,South,Printer Paper (box),Office Supplies,1,29.1,29.1,8.98
+11587,2025-06-30,Ifeanyi Balogun,South,Wireless Mouse,Electronics,2,23.31,46.62,8.08
+11588,2025-06-30,Ada Adeyemi,North,Printer Paper (box),Office Supplies,8,28.96,231.68,82.32
+11589,2025-06-30,Zainab Ogunleye,East,USB-C Hub,Electronics,1,42.17,42.17,7.59
+11590,2025-06-30,Femi Adeyemi,South,Ergonomic Chair,Furniture,2,282.62,565.24,112.6
+11591,2025-06-30,Bola Bello,East,Printer Paper (box),Office Supplies,3,28.58,85.74,28.82
+11592,2025-06-30,Ngozi Ibrahim,East,Wireless Mouse,Electronics,1,25.37,25.37,4.68
+11593,2025-06-30,Kemi Okeke,West,4K Monitor,Electronics,3,324.03,972.09,182.23

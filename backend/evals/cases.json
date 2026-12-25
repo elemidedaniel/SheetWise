@@ -1,0 +1,662 @@
+{
+  "dataset": "sample_data/retail_sales.csv",
+  "cases": [
+    {
+      "question": "What were my total sales?",
+      "category": "aggregation",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "summary_stat",
+        "metric": "sales_amount",
+        "aggregation": "sum"
+      },
+      "expected_values": [
+        844554.09
+      ],
+      "id": "case_01",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "What is the average order value?",
+      "category": "aggregation",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "summary_stat",
+        "metric": "sales_amount",
+        "aggregation": "mean"
+      },
+      "expected_values": [
+        528.18
+      ],
+      "id": "case_02",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "How many orders are in the dataset?",
+      "category": "aggregation",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "row_count"
+      },
+      "expected_values": [
+        1599
+      ],
+      "id": "case_03",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "What is the total profit?",
+      "category": "aggregation",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "summary_stat",
+        "metric": "profit",
+        "aggregation": "sum"
+      },
+      "expected_values": [
+        174807.53
+      ],
+      "id": "case_04",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "How many units did we sell in total?",
+      "category": "aggregation",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "summary_stat",
+        "metric": "quantity",
+        "aggregation": "sum"
+      },
+      "expected_values": [
+        5460
+      ],
+      "id": "case_05",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "What was the median sale amount?",
+      "category": "aggregation",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "summary_stat",
+        "metric": "sales_amount",
+        "aggregation": "median"
+      },
+      "expected_values": [
+        276.04
+      ],
+      "id": "case_06",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "How many different customers bought something?",
+      "category": "aggregation",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "summary_stat",
+        "metric": "customer_name",
+        "aggregation": "nunique"
+      },
+      "expected_values": [
+        120
+      ],
+      "id": "case_07",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "Which product generated the highest revenue?",
+      "category": "grouping",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "group_aggregate",
+        "group_by": [
+          "product"
+        ],
+        "metric": "sales_amount",
+        "aggregation": "sum",
+        "sort": "desc"
+      },
+      "expected_values": [
+        299086.71
+      ],
+      "expected_labels": [
+        "Laptop Pro 14"
+      ],
+      "id": "case_08",
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "Which region performed best?",
+      "category": "grouping",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "group_aggregate",
+        "group_by": [
+          "region"
+        ],
+        "metric": "sales_amount",
+        "aggregation": "sum"
+      },
+      "expected_values": [
+        278955.81
+      ],
+      "expected_labels": [
+        "North"
+      ],
+      "id": "case_09",
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "Show me the top five products by revenue",
+      "category": "grouping",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "group_aggregate",
+        "group_by": [
+          "product"
+        ],
+        "metric": "sales_amount",
+        "aggregation": "sum",
+        "limit": 5
+      },
+      "expected_values": [
+        299086.71,
+        123161.91,
+        110870.61,
+        87404.9,
+        72660.02
+      ],
+      "expected_labels": [
+        "Laptop Pro 14",
+        "4K Monitor",
+        "Standing Desk",
+        "Bookshelf",
+        "Ergonomic Chair"
+      ],
+      "id": "case_10",
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "Total revenue by product category",
+      "category": "grouping",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "group_aggregate",
+        "group_by": [
+          "category"
+        ],
+        "metric": "sales_amount",
+        "aggregation": "sum"
+      },
+      "expected_values": [
+        523360.67,
+        287702.88,
+        29763.75
+      ],
+      "id": "case_11",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "What is the average sales amount by region?",
+      "category": "grouping",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "group_aggregate",
+        "group_by": [
+          "region"
+        ],
+        "metric": "sales_amount",
+        "aggregation": "mean"
+      },
+      "expected_values": [
+        509.97
+      ],
+      "id": "case_12",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "Who are the top ten customers by spending?",
+      "category": "grouping",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "group_aggregate",
+        "group_by": [
+          "customer_name"
+        ],
+        "metric": "sales_amount",
+        "aggregation": "sum",
+        "limit": 10
+      },
+      "expected_values": [
+        14488.79
+      ],
+      "expected_labels": [
+        "Bola Ibrahim"
+      ],
+      "id": "case_13",
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "What percentage of revenue comes from each region?",
+      "category": "grouping",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "group_aggregate",
+        "group_by": [
+          "region"
+        ],
+        "metric": "sales_amount",
+        "aggregation": "sum"
+      },
+      "expected_values": [
+        33.03
+      ],
+      "id": "case_14",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "Which product sold the fewest units?",
+      "category": "grouping",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "group_aggregate",
+        "group_by": [
+          "product"
+        ],
+        "metric": "quantity",
+        "aggregation": "sum",
+        "sort": "asc"
+      },
+      "expected_values": [
+        213
+      ],
+      "expected_labels": [
+        "Standing Desk"
+      ],
+      "id": "case_15",
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "How many orders were placed in each category?",
+      "category": "grouping",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "group_aggregate",
+        "group_by": [
+          "category"
+        ],
+        "aggregation": "count"
+      },
+      "expected_values": [
+        714
+      ],
+      "id": "case_16",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "What were total sales in the North region in 2025?",
+      "category": "filtering",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "summary_stat",
+        "metric": "sales_amount",
+        "aggregation": "sum",
+        "filters": [
+          {
+            "column": "region",
+            "op": "eq",
+            "value": "North"
+          },
+          {
+            "column": "order_date",
+            "op": "between",
+            "value": [
+              "2025-01-01",
+              "2025-12-31"
+            ]
+          }
+        ]
+      },
+      "expected_values": [
+        97657.49
+      ],
+      "id": "case_17",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "How many orders had a sales amount above 1000?",
+      "category": "filtering",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "row_count",
+        "filters": [
+          {
+            "column": "sales_amount",
+            "op": "gt",
+            "value": 1000
+          }
+        ]
+      },
+      "expected_values": [
+        257
+      ],
+      "id": "case_18",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "What is the largest single sale and which product was it?",
+      "category": "filtering",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "top_n",
+        "metric": "sales_amount",
+        "limit": 1,
+        "columns": [
+          "product",
+          "order_date",
+          "region"
+        ]
+      },
+      "expected_values": [
+        3687.78
+      ],
+      "expected_labels": [
+        "Laptop Pro 14"
+      ],
+      "id": "case_19",
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "Create a chart showing monthly revenue",
+      "category": "dates",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "time_series",
+        "date_column": "order_date",
+        "granularity": "month",
+        "metric": "sales_amount",
+        "aggregation": "sum"
+      },
+      "expected_values": [
+        45253.3,
+        63331.9
+      ],
+      "id": "case_20",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "Compare sales this month with last month",
+      "category": "dates",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "compare_periods",
+        "date_column": "order_date",
+        "granularity": "month",
+        "metric": "sales_amount",
+        "aggregation": "sum"
+      },
+      "expected_values": [
+        72985.84,
+        63331.9
+      ],
+      "id": "case_21",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "What were sales in each quarter?",
+      "category": "dates",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "time_series",
+        "date_column": "order_date",
+        "granularity": "quarter",
+        "metric": "sales_amount",
+        "aggregation": "sum"
+      },
+      "expected_values": [
+        112672.64,
+        134141.09,
+        138500.19,
+        122845.18,
+        150894.19,
+        185500.8
+      ],
+      "id": "case_22",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "How did 2025 revenue compare to 2024?",
+      "category": "dates",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "compare_periods",
+        "date_column": "order_date",
+        "granularity": "year",
+        "metric": "sales_amount",
+        "aggregation": "sum",
+        "periods": [
+          "2024",
+          "2025"
+        ]
+      },
+      "expected_values": [
+        508159.1,
+        336394.99
+      ],
+      "id": "case_23",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "Which products experienced declining sales?",
+      "category": "trends",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "trend_by_group",
+        "date_column": "order_date",
+        "granularity": "month",
+        "metric": "sales_amount",
+        "aggregation": "sum",
+        "group_by": [
+          "product"
+        ],
+        "direction": "declining"
+      },
+      "expected_values": [
+        -5659.43
+      ],
+      "expected_labels": [
+        "Laptop Pro 14"
+      ],
+      "id": "case_24",
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "What is the date range of the data?",
+      "category": "dates",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "overview"
+      },
+      "expected_labels": [
+        "2024-01-01",
+        "2025-06-30"
+      ],
+      "id": "case_25",
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "What is the profit margin by category?",
+      "category": "ratio",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "ratio",
+        "numerator": "profit",
+        "denominator": "sales_amount",
+        "group_by": [
+          "category"
+        ]
+      },
+      "expected_values": [
+        31.94
+      ],
+      "expected_labels": [
+        "Office Supplies"
+      ],
+      "id": "case_26",
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "What is the profit margin for Furniture?",
+      "category": "ratio",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "ratio",
+        "numerator": "profit",
+        "denominator": "sales_amount",
+        "filters": [
+          {
+            "column": "category",
+            "op": "eq",
+            "value": "Furniture"
+          }
+        ]
+      },
+      "expected_values": [
+        24.02
+      ],
+      "id": "case_27",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "Is there a relationship between quantity and sales amount?",
+      "category": "correlation",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "correlation",
+        "columns": [
+          "quantity",
+          "sales_amount"
+        ]
+      },
+      "expected_values": [
+        -0.133925
+      ],
+      "id": "case_28",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "Show the distribution of orders across regions",
+      "category": "distribution",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "distribution",
+        "metric": "region"
+      },
+      "expected_values": [
+        547
+      ],
+      "id": "case_29",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "Are there missing values or unusual records?",
+      "category": "quality",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "data_quality"
+      },
+      "expected_values": [
+        6
+      ],
+      "id": "case_30",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "What trends can you identify in this dataset?",
+      "category": "open",
+      "behavior": "answer",
+      "expected_operation": {
+        "operation": "time_series",
+        "date_column": "order_date",
+        "granularity": "month",
+        "metric": "sales_amount",
+        "aggregation": "sum"
+      },
+      "expected_values": [],
+      "accept_operations": [
+        "overview",
+        "time_series"
+      ],
+      "id": "case_31",
+      "expected_labels": [],
+      "pass_criteria": "Runs a valid operation whose result contains every expected value (2 dp tolerance) and label; no unverified numbers in the explanation."
+    },
+    {
+      "question": "What was our marketing spend last quarter?",
+      "category": "unsupported",
+      "behavior": "unanswerable",
+      "expected_values": [],
+      "id": "case_32",
+      "expected_labels": [],
+      "pass_criteria": "Returns status 'unanswerable' and does not run a calculation."
+    },
+    {
+      "question": "Which salesperson closed the most deals?",
+      "category": "unsupported",
+      "behavior": "unanswerable",
+      "expected_values": [],
+      "id": "case_33",
+      "expected_labels": [],
+      "pass_criteria": "Returns status 'unanswerable' and does not run a calculation."
+    },
+    {
+      "question": "What is the customer satisfaction score by region?",
+      "category": "unsupported",
+      "behavior": "unanswerable",
+      "expected_values": [],
+      "id": "case_34",
+      "expected_labels": [],
+      "pass_criteria": "Returns status 'unanswerable' and does not run a calculation."
+    },
+    {
+      "question": "Show me the numbers",
+      "category": "ambiguous",
+      "behavior": "clarify",
+      "expected_values": [],
+      "id": "case_35",
+      "expected_labels": [],
+      "pass_criteria": "Asks a clarifying question (or explains why it can't proceed) without running a calculation."
+    },
+    {
+      "question": "Compare them",
+      "category": "ambiguous",
+      "behavior": "clarify",
+      "expected_values": [],
+      "id": "case_36",
+      "expected_labels": [],
+      "pass_criteria": "Asks a clarifying question (or explains why it can't proceed) without running a calculation."
+    }
+  ]
+}

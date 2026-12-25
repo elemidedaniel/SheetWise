@@ -1,0 +1,197 @@
+{
+  "mode": "engine",
+  "cases": [
+    {
+      "id": "case_01",
+      "question": "What were my total sales?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_02",
+      "question": "What is the average order value?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_03",
+      "question": "How many orders are in the dataset?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_04",
+      "question": "What is the total profit?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_05",
+      "question": "How many units did we sell in total?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_06",
+      "question": "What was the median sale amount?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_07",
+      "question": "How many different customers bought something?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_08",
+      "question": "Which product generated the highest revenue?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_09",
+      "question": "Which region performed best?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_10",
+      "question": "Show me the top five products by revenue",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_11",
+      "question": "Total revenue by product category",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_12",
+      "question": "What is the average sales amount by region?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_13",
+      "question": "Who are the top ten customers by spending?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_14",
+      "question": "What percentage of revenue comes from each region?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_15",
+      "question": "Which product sold the fewest units?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_16",
+      "question": "How many orders were placed in each category?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_17",
+      "question": "What were total sales in the North region in 2025?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_18",
+      "question": "How many orders had a sales amount above 1000?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_19",
+      "question": "What is the largest single sale and which product was it?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_20",
+      "question": "Create a chart showing monthly revenue",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_21",
+      "question": "Compare sales this month with last month",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_22",
+      "question": "What were sales in each quarter?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_23",
+      "question": "How did 2025 revenue compare to 2024?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_24",
+      "question": "Which products experienced declining sales?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_25",
+      "question": "What is the date range of the data?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_26",
+      "question": "What is the profit margin by category?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_27",
+      "question": "What is the profit margin for Furniture?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_28",
+      "question": "Is there a relationship between quantity and sales amount?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_29",
+      "question": "Show the distribution of orders across regions",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_30",
+      "question": "Are there missing values or unusual records?",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "id": "case_31",
+      "question": "What trends can you identify in this dataset?",
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "metrics": {
+    "cases": 31,
+    "numerical_accuracy": 1.0,
+    "passed": 31
+  },
+  "generated_at": "20261220-090459"
+}
