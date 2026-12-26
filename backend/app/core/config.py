@@ -1,12 +1,15 @@
 """Application settings, read from environment variables (and a local .env file)."""
 
+import os
 from functools import lru_cache
 from pathlib import Path
 
-from pydantic import Field, field_validator
+from pydantic import AliasChoices, Field, field_validator, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 BACKEND_DIR = Path(__file__).resolve().parents[2]
+# Vercel rejects request bodies over 4.5 MB, so uploads are capped just below that there.
+VERCEL_MAX_UPLOAD_MB = 4
 
 
 class Settings(BaseSettings):
@@ -38,6 +41,13 @@ class Settings(BaseSettings):
     max_columns: int = 300
     max_sheets: int = 20
 
+    # File storage in Supabase. Leave unset to keep uploads on the local disk.
+    supabase_url: str | None = None
+    supabase_service_role_key: str | None = Field(
+        default=None, validation_alias=AliasChoices("supabase_service_role_key", "supabase_secret_key")
+    )
+    supabase_bucket: str = "uploads"
+
     # AI provider
     ai_provider: str = "groq"
     groq_api_key: str | None = None
@@ -61,6 +71,37 @@ class Settings(BaseSettings):
         if isinstance(value, str) and not value.strip():
             return None
         return value
+
+    @field_validator("database_url")
+    @classmethod
+    def _use_psycopg3(cls, value: str) -> str:
+        # Neon hands out postgresql:// URLs; SQLAlchemy would look for psycopg2, which isn't installed.
+        value = value.strip().strip("'\"")
+        for prefix in ("postgres://", "postgresql://"):
+            if value.startswith(prefix):
+                return "postgresql+psycopg://" + value[len(prefix):]
+        return value
+
+    @model_validator(mode="after")
+    def _adjust_for_vercel(self):
+        if not self.on_vercel:
+            return self
+        if self.database_url.startswith("sqlite"):
+            raise ValueError("Set DATABASE_URL to your Neon connection string. SQLite can't be used on Vercel.")
+        if not self.remote_storage:
+            raise ValueError("Set SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY. Vercel has no permanent disk.")
+        self.environment = "production"
+        self.upload_dir = Path("/tmp/sheetwise-uploads")
+        self.max_upload_mb = min(self.max_upload_mb, VERCEL_MAX_UPLOAD_MB)
+        return self
+
+    @property
+    def on_vercel(self) -> bool:
+        return bool(os.environ.get("VERCEL"))
+
+    @property
+    def remote_storage(self) -> bool:
+        return bool(self.supabase_url and self.supabase_service_role_key)
 
     @property
     def cors_origin_list(self) -> list[str]:

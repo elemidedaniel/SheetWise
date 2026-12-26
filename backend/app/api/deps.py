@@ -2,6 +2,7 @@ from fastapi import Depends, Request
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from sqlalchemy.orm import Session
 
+from app.core.config import get_settings
 from app.core.database import get_db
 from app.core.errors import AuthError
 from app.core.security import decode_access_token
@@ -27,4 +28,8 @@ def get_current_user(
 
 
 def client_ip(request: Request) -> str:
+    # Vercel sets this header itself, so it can be trusted there (and only there).
+    forwarded = request.headers.get("x-forwarded-for")
+    if forwarded and get_settings().on_vercel:
+        return forwarded.split(",")[0].strip()
     return request.client.host if request.client else "unknown"

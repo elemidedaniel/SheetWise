@@ -4,6 +4,7 @@ from collections.abc import Generator
 
 from sqlalchemy import create_engine, event
 from sqlalchemy.orm import DeclarativeBase, Session, sessionmaker
+from sqlalchemy.pool import NullPool
 
 from app.core.config import get_settings
 
@@ -16,6 +17,12 @@ def _make_engine(url: str):
     kwargs = {"pool_pre_ping": True}
     if url.startswith("sqlite"):
         kwargs["connect_args"] = {"check_same_thread": False}
+    else:
+        # Neon's pooled endpoint (PgBouncer) doesn't mix well with server-side prepared statements.
+        kwargs["connect_args"] = {"prepare_threshold": None}
+        if get_settings().on_vercel:
+            # Serverless instances are frozen between requests; let Neon do the pooling.
+            kwargs["poolclass"] = NullPool
     engine = create_engine(url, **kwargs)
     if url.startswith("sqlite"):
         # SQLite ignores foreign keys unless asked; we rely on ON DELETE behaviour.
