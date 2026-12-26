@@ -42,7 +42,8 @@ def bucket(monkeypatch):
 
     def fake(method, url, headers, timeout, content=None, json=None):
         path = url.split("/storage/v1/object/", 1)[1]
-        assert headers["apikey"] == "sb_secret_test" and "Authorization" not in headers
+        assert headers["apikey"] == "sb_secret_test"
+        assert headers["Authorization"] == "Bearer sb_secret_test"
         if method == "POST" and path == "list/uploads":
             names = [{"name": k.split("/", 1)[1]} for k in files if k.startswith(json["prefix"] + "/")]
             return httpx.Response(200, json=names)

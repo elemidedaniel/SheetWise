@@ -12,16 +12,14 @@ _PAGE = 1000
 
 
 def _headers() -> dict[str, str]:
-    key = get_settings().supabase_service_role_key
-    headers = {"apikey": key}
-    # Legacy service_role keys are JWTs and also go in Authorization. New sb_secret_ keys must not.
-    if not key.startswith("sb_"):
-        headers["Authorization"] = f"Bearer {key}"
-    return headers
+    # Storage insists on an Authorization header. For sb_secret_ keys, which aren't JWTs,
+    # Supabase accepts it only when it exactly matches the apikey header.
+    key = get_settings().supabase_service_role_key.strip()
+    return {"apikey": key, "Authorization": f"Bearer {key}"}
 
 
 def _request(method: str, path: str, *, headers: dict | None = None, **kwargs) -> httpx.Response:
-    url = f"{get_settings().supabase_url.rstrip('/')}/storage/v1/{path}"
+    url = f"{get_settings().supabase_url.strip().rstrip('/')}/storage/v1/{path}"
     try:
         response = httpx.request(method, url, headers={**_headers(), **(headers or {})}, timeout=30.0, **kwargs)
     except httpx.HTTPError as exc:
